@@ -1,0 +1,2258 @@
+TITLE: Second Year B. Tech and M. Tech Integrated Electrical Engineering [wef 2026-27]
+SOURCE: https://dbatu.ac.in/wp-content/uploads/2026/06/NEP2020-SY-Affiliated-B.-Tech-and-M.-Tech-Integrated-Electrical-Engineering-AY-2026-27.pdf
+
+
+===== PAGE 1 =====
+1 
+ 
+DR. BABASAHEB AMBEDKAR TECHNOLOGICAL 
+UNIVERSITY, LONERE. 
+Dr. Babasaheb Ambedkar Technological University 
+(Established as a University of Technology in the State of Maharashtra) 
+(Under Maharashtra Act No. XXIX of 2014) 
+P.O. Lonere, Dist. Raigad, Pin 402 103, Maharashtra 
+Telephone and Fax. : 02140 -275142 
+www.dbatu.ac.in 
+ 
+ 
+ 
+National Education Policy (NEP) 2020 from the 
+session  2026-2027 
+For  
+Second Year (Affiliation Institutes) 
+(B. Tech and M. Tech Integrated Electrical Engineering Program) 
+With effect from the Academic Year 2026-2027 
+
+
+
+===== PAGE 2 =====
+2 
+ 
+DR. BABASAHEB AMBEDKAR TECHNOLOGICAL UNIVERSITY, LONERE. 
+B. Tech and M. Tech Integrated Electrical Engineering 
+A. Program Educational Objectives (PEOs) 
+Graduates will able to– 
+1. To equip graduates with a strong foundation in engineering sciences and Electrical 
+Engineering fundamentals to become effective collaborators, researchers and real-
+time problem solver with technical competencies. 
+2. Perceive the limitation and impact of engineering solutions in social, legal, 
+environmental, economic and multidisciplinary contexts. 
+3. Excel in Industry/technical profession, higher studies, and entrepreneurship 
+exhibiting global competitiveness. 
+B. Program Outcomes (POs) 
+Engineering Graduate will be able to – 
+1. Engineering knowledge: Apply the knowledge of mathematics, science, 
+engineering fundamentals, and an engineering specialization to the solution of 
+complex engineering problems. 
+2. Problem analysis: Identify, formulate, review research literature, and analyze 
+complex engineering problems reaching substantiated conclusions using first 
+principles of mathematics, natural sciences, and engineering sciences. 
+3. Design/development of solutions: Design solutions for complex engineering 
+problems and design system components or processes that meet the specified 
+needs with appropriate consideration for the public health and safety, and the 
+cultural, societal, and environmental considerations. 
+4. Conduct investigations of complex problems: Use research-based knowledge 
+and research methods including design of experiments, analysis, and interpretation 
+of data, and synthesis of the information to provide valid conclusions. 
+5. Modern tool usage: Create, select, and apply appropriate techniques, resources, 
+and modern engineering and IT tools including prediction and modelling to 
+complex engineering activities with an understanding of the limitations. 
+6. The engineer and society: Apply reasoning informed by the contextual 
+knowledge to assess societal, health, safety, legal and cultural issues and the 
+
+
+===== PAGE 3 =====
+3 
+ 
+consequent responsibilities relevant to the professional engineering practice. 
+7. Environment and sustainability: Understand the impact of the professional 
+engineering solutions in societal and environmental contexts, and demonstrate the 
+knowledge of, and need for sustainable development. 
+8. Ethics: Apply ethical principles and commit to professional ethics and 
+responsibilities and norms of the engineering practice. 
+9. Individual and team work: Function effectively as an individual, and as a member 
+or leader in diverse teams, and in multidisciplinary settings. 
+10. Communication: Communicate effectively on complex engineering activities 
+with the engineering community and with society at large, such as, being able to 
+comprehend and write effective reports and design documentation, make effective 
+presentations, and give and receive clear instructions. 
+11. Project management and finance: Demonstrate knowledge and understanding of 
+the engineering and management principles and apply these to one’s own work, as 
+a member and leader in a team, to manage projects and in multidisciplinary 
+environments. 
+12. Life-long learning: Recognize the need for, and have the preparation and ability 
+to engage in independent and life-long learning in the broadest context of 
+technological change. 
+ 
+C. Program Specific Outcomes (PSO) 
+Electrical Engineering graduates will specifically be able to do in their field. 
+ 
+1. Demonstrate the ability to apply fundamental knowledge of mathematics, science 
+and engineering to identify, formulate, analyze, investigate, and design complex 
+problems in the field of electrical engineering. 
+2. Demonstrate ability to apply the appropriate techniques and modern engineering 
+tools to manage and solve complex electrical engineering projects, adapt in multi-
+disciplinary environments, and engage in lifelong learning. 
+3.  Able to propose & implement engineering solutions in the context of the 
+environment, society, economy, and professional ethics and have good 
+communication skills
+
+
+===== PAGE 4 =====
+4 
+ 
+B. Tech Second Year Electrical Engineering (Affiliation Institutes) 
+ 
+ 
+SEMESTER III 
+ 
+Sr. 
+No. 
+ 
+Course Code 
+ 
+Course Title 
+Teaching 
+Scheme 
+Marking 
+Scheme  
+Total 
+Marks 
+ 
+ 
+CR 
+ 
+ 
+Category  
+L 
+ 
+T 
+ 
+P 
+ 
+CA 
+ 
+MSE 
+ 
+ESE 
+1 26AF1000BS301 Engineering Mathematics - III 3   20 20 60 100 3 BSC 
+2 26AF1937PC302 Electrical and Electronics  Measurements 3   20 20 60 100 3 PCC 
+3 26AF1937PC303 Network Theory  3   20 20 60 100 3 PCC 
+4 26AF1937PCL304 Electrical and Electronics  Measurements Lab   2 60  40 100 1 PCC 
+5 26AF1XXXOEM05 Open Elective - I 2   20 20 60 100   2 OE 
+6 26AF1937MD306 MDM Bucket* 2   20 20 60 100 2 MDM 
+7 26AF1000HM307B Innovation and Entrepreneurship 2   20 20 60 100 2 HSS M 
+8 
+ 26AF1000VE308A Life of Chhatrapati Shivaji Maharaj 1   50   50 1 VEC 
+9 26AF1937PCL309 Network Theory Lab   2 60  40 100 1 CEP 
+10 26AF1UHVVE310 Universal Human Values-II 3   20 20 60 100 3 VEC 
+11 26AF1937CP311 Community Engineering Project/Field Project    4 60 0 40 100 2 CEP 
+Total 19  8    1050 23  
+ 
+NOTE: * Refer to Multidisciplinary Minor Bucket 
+ 
+BSC/ESC: Basic Science Course/ Engineering Science Course, PCC: Programme Core Course PEC: 
+Programme Elective Course, Multidisciplinary (OE): Open Elective Other than particular programme, 
+VSEC: Vocational and Skill Enhancement Course, HSSM: Humanities Social Science and 
+Management, IKS: Indian Knowledge System, HSSM- VEC: Value Education Course, CCA: Co- 
+curricular &amp; Extracurricular Activities NPTEL Course: Online NPTEL Course 
+ 
+ 
+
+
+===== PAGE 5 =====
+5 
+ 
+SEMESTER IV 
+Sr. 
+No. 
+ 
+Course Code 
+ 
+Course Title 
+Teaching 
+Scheme 
+Marking 
+Scheme 
+ 
+Total 
+Marks 
+ 
+CR 
+ 
+Category 
+L T P CA MSE ESE 
+1 26AF1937PC401 Power System 3   20 20 60 100 3 PCC 
+2 26AF1937PC402 Electrical Machine I 3   20 20 60 100 3 PCC 
+3 26AF1937PC403 Analog and Digital Electronics 3   20 20 60 100 3 PCC 
+4 26AF1937PCL404 Power System Lab   2 60  40 100 1 PCC 
+5 26AF1XXXOEM05 A Open Elective II 3   20 20 60 100 3 OE 
+6 26AF1937MD406 MDM Bucket* 2   20 20 60 100 2 MDM 
+7 26AF1COIVE407 Constitution of India 2   50  50 100 0 VEC 
+8 26AF1000VE408B Life of Bharat Ratna Dr. Babasaheb Ambedkar 2   50   50 1 VEC 
+9 26AF1000HM409 Patents and IPR 2   20 20 60 100 2 
+Entrep
+reneur
+ship 
+10 26AF000AE410 
+A) Modern Indian 
+Language (Marathi) 
+2   20 20 60 100 2 HSSM B) Modern Indian Language (Hindi) 
+C) Modern Indian Language 
+(Sanskrit) 
+11 26AF1937VS411 Electrical Installation and Estimation 2   20 20 60 100 2 VSEC 
+12 26AF1937PCL412 Electrical Machine I Lab   2 60  40 100 1 PCC 
+13 26AF1937PCL413 Analog and Digital Electronics Lab   2 60  40 100 1 PCC 
+Total 24  6    1250 24  
+ 
+NOTE: * Refer to Multidisciplinary Minor Bucket 
+BSC/ESC: Basic Science Course/ Engineering Science Course, PCC: Programme Core Course PEC: 
+Programme Elective Course, Multidisciplinary (OE): Open Elective Other than particular programme, 
+VSEC: Vocational and Skill Enhancement Course, HSSM: Humanities Social Science and 
+Management, IKS: Indian Knowledge System, HSSM- VEC: Value Education Course, CCA: Co- 
+curricular &amp; Extracurricular Activities NPTEL Course: Online NPTEL Course 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 6 =====
+6 
+ 
+Semester III 
+26AF1000BS301            Engineering  Mathematics -III 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+ Examination Scheme 
+Internal Assessment: 20 Marks  
+Mid- Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objectives:  
+1. To provide a firm grounding in the basic physics principles and concept to resolve many 
+Engineering and technological problems.  
+2. To understand and study the Physics principles behind the developments of engineering 
+materials. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Solve higher order linear differential equations using appropriate techniques for modelling 
+and analyzing electrical circuits. 
+CO2. Solve problems related to Fourier transform, Laplace transform and applications to 
+Communication systems and Signal processing. 
+CO3. Obtain Interpolating polynomials, numerically differentiate and integrate functions,   
+numerical solutions of differential equations using single step and multi-step iterative 
+methods used in modern scientific computing. 
+CO4. Perform vector differentiation and integration, analyze the vector fields and apply to 
+Electromagnetic fields. 
+CO5. Analyze conformal mappings, transformations and perform contour integration of complex 
+functions in the study of electrostatics and signal processing. 
+Unit Contents Hrs. 
+1 Laplace Transform  
+Definition – conditions for existence ; Transforms of elementary functions ; Properties 
+of Laplace transforms - Linearity property, first shifting property, second shifting 
+property, transforms of functions multiplied by tn , scale change property, transforms 
+of functions divided by t, transforms of integral of functions, transforms of derivatives 
+; Evaluation of integrals by using Laplace transform ; Transforms of some special 
+functions- periodic function, Heaviside-unit step function, Dirac delta function. 
+ 
+6 
+2   Inverse Laplace Transform 
+Introductory remarks ; Inverse transforms of some elementary functions ; General 
+methods of finding inverse transforms ; Partial fraction method and Convolution 
+Theorem for finding inverse Laplace transforms ; Applications to find the solutions 
+of linear differential equations  and simultaneous linear differential equations with 
+constant coefficients. 
+ 
+ 
+6 
+3 Fourier Transform  
+Definitions – integral transforms ; Fourier integral theorem (without proof) ; Fourier 
+sine and  cosine integrals ; Complex form of Fourier integrals ; Fourier sine and cosine 
+transforms ; Properties of Fourier transforms; Parseval’s identity for Fourier 
+Transforms. 
+ 
+6 
+
+
+===== PAGE 7 =====
+7 
+ 
+4 Partial Differential Equations and Their Applications 
+Formation of Partial differential equations by eliminating arbitrary constants and 
+functions; Equations solvable by direct integration; Linear equations of first order 
+(Lagrange’s linear equations); Method of separation of variables – applications to 
+find solutions of one dimensional heat flow equation (), and one dimensional wave 
+equation. 
+ 
+6 
+5 Functions of Complex Variables  
+Analytic functions; Cauchy- Riemann equations in Cartesian and polar forms; 
+Harmonic functions in Cartesian form ;Cauchy’s integral theorem; Cauchy’s 
+integral formula; Residues; Cauchy’s residue theorem (All theorems without 
+proofs). 
+ 
+ 
+6 
+ Text Books: 
+1. Higher Engineering Mathematics by B. S. Grewal, Khanna Publishers, New 
+Delhi. 
+2. Higher Engineering Mathematics by H. K. Das and Er. Rajnish Verma, S. 
+Chand & CO. Pvt. Ltd., New Delhi. 
+3. A course in Engineering Mathematics (Vol III) by Dr. B. B. Singh, Synergy 
+Knowledge ware, Mumbai. 
+4. Higher Engineering Mathematics by B. V. Ramana, Tata McGraw-Hill 
+Publications, New Delhi. 
+Reference Books: 
+1. Advanced Engineering Mathematics by Erwin Kreyszig, John Wiley & Sons, 
+NewYork. 
+2. A Text Book of Engineering Mathematics by PeterO‟Neil, Thomson Asia Pte 
+Ltd., Singapore. 
+3. Advanced Engineering Mathematics by C. R. Wylie & L. C. Barrett, Tata 
+Mcgraw-Hill Publishing Company Ltd., NewDelhi. 
+4. Integral Transforms and their Engineering Applications by Dr. B. B. Singh, 
+Synergy Knowledge ware, Mumbai. 
+5. Integral Transforms by I. N. Sneddon, Tata McGraw-Hill , NewYork. 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+===== PAGE 8 =====
+8 
+ 
+26AF1937PC302     Electrical and Electronics Measurements 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objectives: 
+1. To understand the principles, construction, and applications of various analog and 
+digital measuring instruments used in electrical engineering. 
+2. To apply methods for measuring electrical parameters such as current, voltage, power, 
+and energy in single-phase and three-phase systems, with a focus on accuracy and error 
+analysis 
+3. To gain proficiency in the use and analysis of DC and AC electrical bridges for the 
+measurement of resistance, inductance, and capacitance. 
+4. To explore the working principles, construction, and applications of transducers and 
+sensors used in industrial and automation systems. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. define and explain key measurement concepts like accuracy, sensitivity, and 
+reproducibility, and their impact on electrical measurements. 
+CO2. Competence in analyzing and using analog instruments, such as ammeters, 
+voltmeters, and wattmeters, for accurate current, voltage, and power measurements. 
+CO3. Proficiency in using electrical bridges (DC and AC) for resistance, inductance, and 
+capacitance measurement, with understanding of each method's limitations. 
+CO4. explain the construction, functioning, and error characteristics of instrument 
+transformers and their applications in high-voltage systems. 
+CO5. Skill in operating digital and electronic measurement instruments, including CRO, 
+DSO, and digital energy meters, and applying them to real-world scenarios like power 
+monitoring and AMR systems. 
+Unit Contents Hrs. 
+ 
+ 
+ 
+1 
+Introduction: 
+Definitions- Accuracy, tolerance, sensitivity, reproducibility, absolute and 
+secondary measuring instruments, recording instruments. 
+Analog Ammeters and Voltmeters: 
+Permanent magnet Moving Coil (PMMC) & Moving Iron (MI) instruments: 
+construction, torque equation range extension, effect of temperature, 
+classification, errors, advantages, and disadvantages. (numerical) 
+ 
+ 
+ 
+7 
+ 
+ 
+ 
+2 
+Analog Wattmeter and Power Factor Meters: 
+Electrodynamometer type: wattmeter & power factor meter: construction, 
+working, torque equation, advantages and disadvantages; Measurement of 
+active and reactive power in single phase and in three phase with balanced 
+loads. (numerical) 
+Analog Energy Meter: Single phase induction type energy meters, 
+ construction, working, lag adjustments, errors; Maximum demand indicators. 
+ 
+ 
+ 
+7 
+
+
+===== PAGE 9 =====
+9 
+ 
+ 
+ 
+3 
+Electrical Bridges: 
+DC bridges: Wheatstone, Kelvin’s, Kelvin’s double bridge, Megger, Earth 
+resistance measurement, loss of charge method for measurement of high 
+resistance; 
+AC bridges: Maxwell’s bridges, De-Sauty, Anderson, Schering, Wien; for 
+measurement of inductance and capacitance and their limitations. (numerical) 
+ 
+ 
+6 
+ 
+ 
+ 
+4 
+Instrument Transformers: 
+Construction, working, ratio error and phase errors, testing & applications of 
+current transformer and potential transformer. 
+Transducers: Thermistor, RTD, thermocouple, LVDT, strain gauge, 
+piezoelectric transducers, digital shaft encoders, tachometer, Hall Effect 
+sensors. 
+ 
+ 
+ 
+6 
+ 
+5 
+  
+ 
+Electronic Instruments: 
+Digital voltmeters, Dual trace and dual beam Cathode Ray Oscilloscopes 
+(CRO), measurement of voltage and frequency, Lissajous patterns, Digital 
+Storage Oscilloscope – sampling of waveforms for understanding the 
+functioning of DSO wave analyzers, harmonic distortion analyzer, LCR meter 
+and Q-meter 
+Smart Energy Meter: Digital energy meter design components; circuit 
+diagram; Digital meter software algorithm; meter working principle; 
+Automatic Meter Reading (AMR). 
+ 
+6 
+ 
+ 
+ Reference Books: 
+1. Electrical Measurements and Measuring Instruments, E.W. Golding, F.C. 
+Widdis, Reem Publications,2011. 
+2. Electronic Instrumentation and Measurements, H S Kalsi, McGraw Hill, 
+Fourth Edition, 2019 
+3. Introduction to Measurements and Instrumentation, Arun K. Ghosh, 
+Fourth Edition, Eastern Economy Edition, PHI Learning, 2012. 
+4. Dr. Shashikant Bakre, Electricity Metering in Easy Steps: An outline book 
+on smart energy meters for everyone, 2015. 
+5. Ndinechi, M. C., O. A. Ogungbenro, and K. C. Okafor. "Digital metering 
+system: a better alternative for electromechanical energy meter in 
+Nigeria." International Journal of Academic Research 3.5 (2011): 189-
+192. 
+6.Sawhney   A.    K.,    Electrical    and    Electronic    Measurements    and 
+Instrumentation, Dhanpat Rai &Co.,2015 
+ 
+
+
+===== PAGE 10 =====
+10 
+ 
+26AF1937PC303 Network Theory 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. Understand and apply fundamental network topology concepts using graph theory 
+and matrix representations. 
+2. Analyze electrical circuits with network theorems and transient responses to various 
+inputs in time and frequency domains. 
+3. Examine three-phase systems, resonance behavior, and power calculations in 
+balanced and unbalanced circuits. 
+4. Design and analyze basic filters, exploring low-pass, high-pass, band-pass, and band-
+stop filters with elementary synthesis techniques. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Understand the concepts of basic circuit laws, mesh and Nodal analysis of circuits 
+and circuit theorems. 
+CO2. Apply the knowledge of basic circuit law to simplify the networks using network 
+theorems. 
+CO3. Solve circuit problems using Laplace transform. 
+CO4. Calculate frequency response of filter, and various parameters of two port networks. 
+CO5. Analyze the transient, steady state and resonating behavior of circuits. 
+Unit Contents Hrs. 
+   
+ 
+1 
+Network Topology: 
+Graph Theory, Incidence Matrix, and Fundamental Loop Matrix, and 
+Fundamental Cut set Matrix, Mesh and Nodal Analysis, Star-Delta 
+Transformation, source transformation, Duality. 
+ 
+6 
+ 
+2. 
+Network Theorems: 
+Superposition, Thevenin's, Norton's, Maximum power transfer. Tellengen's 
+Theorem (AC and DC). Time and Frequency domain analysis of circuits for 
+step, ramp, exponential and damped exponential inputs. 
+ 
+6 
+ 
+ 
+3 
+Transient Analysis: 
+Review of ordinary linear non-homogeneous first and second order differential 
+equations with constant coefficients. Transient analysis of de circuits by 
+classical method for unit step input only. Behaviour of circuit elements under 
+switching action. Evaluation of initial conditions, software 
+based simulation studies. 
+ 
+ 
+6 
+ 
+ 
+4 
+Three Phase System and Resonance: 
+Introduction to Balanced and Unbalanced Three phase systems, Analysis of 
+three phase systems, calculation of real and reactive powers. Resonant 
+Circuits: Analysis of simple series RLC and parallel RLC circuits under 
+resonances. Resonant frequency, Bandwidth, and Quality factor at resonance. 
+ 
+ 
+6 
+
+
+===== PAGE 11 =====
+11 
+ 
+ 
+5 
+Two port network: 
+Terminals& terminal pairs, Driving points & transfer admittance, Transfer 
+functions, Concept of poles & zeroes, Two port networks, Z, Y & the 
+transmission parameters relationship between parameter sets. 
+ 
+6 
+  Reference: 
+1. Alexander and Sadiku, Electric Circuits, McGraw Hill Education, M. E. 
+Van Valkenburg, Network Analysis, Prentice Hall,. 
+2. K.V.V. Publishing Murthy and M.S.Kamath,  Basic Circuit Analysis, 
+Jaico, 
+3. Mac.E Van Valkenburg, “Network Analysis”, 
+4. Franklin Fa-Kun. Kuo, “Network Analysis & Synthesis”, John Wiley & 
+Sons. 
+5. Mac.E Van Valkenburg, “Network Synthesis,” 
+ 
+ 
+ 
+ 
+ 
+  
+
+
+===== PAGE 12 =====
+12 
+ 
+26AF1937PCL304 Electrical and Electronics Measurement Lab 
+Teaching Scheme 
+Practical: 02 Hr / Week  
+Credit:01 
+Examination Scheme  
+Internal Assessment: 60 Marks  
+End Sem Exam: 40 Marks 
+Unit Contents Hrs. 
+1 Extension of range of ammeter/voltmeter using shunt/series resistance and calibration of the meter using standard ammeter/voltmeter. 2 
+2 Measurement of low/medium resistance using Kelvin’s double bridge and Wheatstone’s bridge. 2 
+3 Measurement of inductance and capacitance using Maxwell bridges. 2 
+4 Measurement of inductance using Anderson bridge. 2 
+5 Measurement of capacitance using Schering bridge. 2 
+6 Measurement of temperature using RTD and thermistor 2 
+7 Measurement of pressure and weight using piezoelectric transducer. 2 
+8 Measurement of displacement using LVDT & RVDT. 2 
+9 Measurement of active power in a balanced three phase system using two wattmeter method. 2 
+10 Measurement of reactive power in a balanced three phase system using single wattmeter method. 2 
+11 Determination of hysteresis loop of an iron ring specimen using DSO/CRO. 2 
+12 Calibration of single – phase energy meter by direct loading and phantom loading at various power factors. 2 
+ References: 
+1. Golding E.W, Electrical Measurements & Measuring Instruments, 5th ed. 
+Reem publications, 2009. 
+2. Cotton. H, Advanced Electrical Technology, Wheeler Publications, 2011. 
+3. Suresh Kumar K.S Electric Circuit and Networks, Pearson education, 2009. 
+4. Cooper W.D, Modern Electronics Instrumentation, Prentice Hall of India, 
+1986 
+ 
+  
+
+
+===== PAGE 13 =====
+13 
+ 
+26AF1000HM307B  Innovation and Entrepreneurship 
+Teaching Scheme 
+Lectures Theory: 02 Hr / Week  
+Credit:02 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective: 
+1. To cultivate an entrepreneurial mindset and leadership qualities through real-world 
+simulations, role-play, and industry case studies. 
+2. To develop skills in problem and customer identification using design thinking 
+principles, market analysis, and trend assessment. 
+3. To gain proficiency in solution design, prototyping, and iteration to create a strong 
+value proposition and align solutions with customer needs. 
+4. To understand and apply foundational business models, financial planning, and go-to-
+market strategies, including lean canvas and startup funding options. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Develop entrepreneurial mind-set and attributes  
+CO2. Apply process of problem-opportunity identification and feasibility assessment 
+through developing a macro perspective of the real market, industries, domains and 
+customers  
+CO3. Analyse Customer and Market segmentation, estimate Market size. 
+CO4. Initiate Solution design, Prototype for Proof of Concept. Understand MVP 
+development and validation techniques to determine Product-Market fit. 
+CO5. Craft initial Business and Revenue models, financial planning and pricing strategy for 
+profitability and financial feasibility of a venture. 
+Unit Contents Hrs. 
+ 
+1 
+Entrepreneurship Fundamentals & Context      
+Meaning and concept, attributes and mindset of entrepreneurial and 
+intrapreneurial leadership, role models in each and their role in economic 
+development. Gamified role play based exploration aligned to one’s short 
+term career aspiration and ambition. An understanding of how to build 
+entrepreneurial mindset, skillsets, attributes and networks while on campus. 
+Core Teaching Tool: Simulation, Game, Industry Case Studies (Personalized 
+for students – 16 industries to choose from), Venture Activity 
+ 
+6 
+ 
+2 
+Problem & Customer Identification     
+Understanding and analysing the macro Problem and Industry perspective, 
+technological, socio-economic and urbanization trends and their implication 
+on new opportunities. Identifying passion, identifying and defining problem 
+using Design thinking principles. Analysing problem and validating with the 
+potential customer. Iterating problem-customer fit. Understanding customer 
+segmentation, creating and validating customer personas. Competition and 
+Industry trends mapping and assessing initial opportunity. Core Teaching 
+Tool: Several types of activities including: Class, game, Gen AI, ‘Get out of 
+the Building’ and Venture Activity. 
+ 
+6 
+ 
+3 
+Solution design & Prototyping      
+Understanding Customer Jobs-to-be-done and crafting innovative solution 
+design to map to customer’s needs and create a strong value proposition. 
+Developing Problem-solution fit in an iterative manner. Understanding 
+ 
+6 
+
+
+===== PAGE 14 =====
+14 
+ 
+prototyping and MVP. Developing a feasibility prototype with differentiating 
+value, features and benefits. Initial testing for proof-of-concept and iterate on 
+the prototype. Core Teaching Tool: Venture Activity, nocode Innovation 
+tools, Class activity 
+ 
+4 
+ 
+ 
+Opportunity Assessment and Sizing     
+Assess relative market position via competition analysis, sizing the market 
+and assess scope and potential scale of the opportunity. Core Teaching Tool: 
+Class and Venture Activity 
+ 
+6 
+ 
+5 
+Business & Financial Model, Go-to-Market Plan    
+Introduction to Business model and types, Lean approach, 9 block lean 
+canvas model, riskiest assumptions to Business models. Importance of Build 
+-Measure – Lean approach Business planning: components of Business plan- 
+Sales plan, People plan and financial plan, Financial Planning: Types of 
+costs, preparing a financial plan for profitability using financial template, 
+understanding basics of Unit economics and analysing financial 
+performance. Introduction to Marketing and Sales, Selecting the Right 
+Channel, creating digital presence, building customer acquisition strategy. 
+Choosing a form of business organization specific to your venture, 
+identifying sources of funds: Debt & Equity, Map the Start-up Lifecycle to 
+Funding Options. Core Teaching Tool: Founder Case Studies – Sama and 
+Securely Share; Class activity and discussions; Venture Activities 
+ 
+6 
+ Reference Books 
+01. Robert D. Hisrich, Michael P. Peters, Dean A. Shepherd, Sabyasachi 
+Sinha (2020). Entrepreneurship, McGrawHill, 11th Edition. 
+02. Ries, E. (2011). The Lean Startup: How Today's Entrepreneurs Use 
+Continuous Innovation to Create Radically Successful Businesses. 
+Crown Business. 
+03. Osterwalder, A., & Pigneur, Y. (2010). Business Model Generation: A 
+Handbook for Visionaries, Game Changers, and Challengers. John 
+Wiley & Sons 
+04. Chowdhry Ajay, (2023) Just Aspire: Notes on Technology, 
+Entrepreneurship and the Future. 
+05. Simon Sinek (2011) Start With Why, Penguin Books limited 
+06. Brown Tim (2019) Change by Design Revised & Updated: How Design 
+Thinking Transforms Organizations and Inspires Innovation, Harper 
+Business 
+07. Namita Thapar (2022) The Dolphin and the Shark: Stories on 
+Entrepreneurship, Penguin Books Limited 
+08. Collins Jim, Porras Jerry, (2004) Built to Last: Successful Habits of 
+Visionary Companies 
+09. Burlington Bo, (2016) Small Giants: Companies That Choose to Be 
+Great Instead of Big 
+10. Saras D. Sarasvathy, (2008) Effectuation: Elements of Entrepreneurial 
+Expertise, Elgar Publishing Ltd 
+ 
+
+
+===== PAGE 15 =====
+15 
+ 
+ 
+ 
+26AF1937PCL309 Network Theory Lab 
+Teaching Scheme 
+Practical: 02 Hr / Week  
+Credit:01 
+Examination Scheme  
+Internal Assessment: 60 Marks  
+End Sem Exam: 40 Marks 
+Unit Contents Hrs. 
+1 Verification of Kirchhoff’s Current & Voltage Law 2 
+2 Verification of Thevenin’s Theorem 2 
+3 Verification of Superposition Theorem 2 
+4 Verification of Nortan’s Theorem 2 
+5 Verification of Maximum power Transfer Theorem 2 
+6 Determination of Transient Response of current in RL, RC, and RLC circuit with step input. 2 
+7 Determination of frequency Response of current RLC circuit sinusoidal input 2 
+8 Determination of characteristics of passive filters 2 
+9 Determination of Driving point and Transfer Function of two port ladder network and verify with theoretical values 2 
+  
+
+
+===== PAGE 16 =====
+16 
+ 
+ 
+26AF1UHVVE310 Universal Human Value-II 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+ Course Objective:  
+1. To understand the concept of value education and explore self-awareness as a 
+foundation for continuous happiness and prosperity. 
+2. To promote harmony within oneself and between the self and the body, fostering self-
+regulation and holistic well-being. 
+3. To develop an understanding of harmonious relationships in the family and society, 
+based on trust, respect, and universal values. 
+4. To gain insight into the interconnectedness and mutual fulfillment in nature, fostering 
+a holistic perception of existence and ethical professional practices. 
+ 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Students will demonstrate an understanding of value education and its role in 
+achieving happiness, prosperity, and self-exploration. 
+CO2. Students will be able to differentiate between the needs of the self and the body and 
+develop strategies for achieving harmony and self-regulation. 
+CO3. Students will understand the importance of trust, respect, and values in human 
+relationships, fostering harmony within the family and society. 
+CO4. Students will recognize the interconnectedness of nature, society, and existence, 
+promoting a holistic approach to life and mutual fulfillment. 
+CO5. Students will apply ethical principles in professional settings, utilizing humanistic 
+education and strategies for transitioning to a value-based life and profession. 
+Unit Contents Hrs. 
+ 
+ 
+ 
+ 
+1 
+Introduction to Value Education 
+- Understanding Value Education 
+- Self-exploration as the Process for Value Education 
+- Continuous Happiness and Prosperity – the Basic Human Aspirations 
+- Right Understanding, Relationship and Physical Facility 
+- Happiness and Prosperity – Current Scenario 
+- Method to Fulfil the Basic Human Aspirations 
+7 
+ 
+ 
+ 
+ 
+2 
+Harmony in the Human Being 
+- Understanding Human being as the Co-existence of the Self and the Body 
+- Distinguishing between the Needs of the Self and the Body 
+- The Body as an Instrument of the Self 
+- Understanding Harmony in the Self 
+- Harmony of the Self with the Body 
+- Programme to Ensure self-regulation and Health 
+7 
+
+
+===== PAGE 17 =====
+17 
+ 
+ 
+ 
+ 
+ 
+3 
+Harmony in the Family and Society 
+- Harmony in the Family – the Basic Unit of Human Interaction 
+- Values in Human-to-Human Relationship 
+- ‘Trust' – the Foundational Value in Relationship 
+- 'Respect' – as the Right Evaluation 
+- Understanding Harmony in the Society 
+- Vision for the Universal Human Order 
+7 
+  
+ 
+ 
+4 
+Harmony in the Nature (Existence) 
+- Understanding Harmony in the Nature 
+- Interconnectedness, self-regulation and Mutual Fulfilment among the Four 
+Orders of Nature 
+- Realizing Existence as Co-existence at All Levels 
+- The Holistic Perception of Harmony in Existence 
+7 
+ 
+ 
+ 
+ 
+ 
+5 
+Implications of the Holistic Understanding – a Look at Professional 
+Ethics 
+- Natural Acceptance of Human Values 
+- Definitiveness of (Ethical) Human Conduct 
+- A Basis for Humanistic Education, Humanistic Constitution and Universal 
+Human Order 
+- Competence in Professional Ethics 
+- Holistic Technologies, Production Systems and Management Models- 
+Typical Case Studies 
+- Strategies for Transition towards Value-based Life and Profession 
+7 
+ Text Book and Teachers Manual: 
+1. The Textbook A Foundation Course in Human Values and Professional 
+Ethics, R R Gaur, R Asthana, G P Bagaria, 2nd Revised Edition, Excel 
+Books, New Delhi, 2019. ISBN 978-93-87034-47-1 
+2. The Teachers’ Manual for A Foundation Course in Human Values and 
+Professional Ethics, R R Gaur, R Asthana, G P Bagaria, 2nd Revised 
+Edition, Excel Books, New Delhi, 2019. ISBN 978- 93-87034-53-2 
+3.2 Reference Books 
+1. Jeevan Vidya: Ek Parichaya, A Nagaraj, Jeevan Vidya Prakashan, 
+Amarkantak, 1999. 
+2. Human Values, A.N. Tripathi, New Age Intl. Publishers, New Delhi, 2004. 
+3. The Story of Stuff (Book). 
+4. The Story of My Experiments with Truth - by Mohandas Karamchand 
+Gandhi 
+5. Small is Beautiful - E. F Schumacher. 
+6. Slow is Beautiful - Cecile Andrews 
+7. Economy of Permanence - J C Kumarappa 
+8. Bharat Mein Angreji Raj - PanditSunderlal 
+9. Rediscovering India - by Dharampal 
+10. Hind Swaraj or Indian Home Rule - by Mohandas K. Gandhi 
+11. India Wins Freedom - Maulana Abdul Kalam Azad 
+12. Vivekananda - Romain Rolland (English) 
+Gandhi - Romain Rolland (English 
+ 
+
+
+===== PAGE 18 =====
+18 
+ 
+Semester IV 
+26AF1937PC401 Power System 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objectives: 
+1. To understand the evolution, structure, and layout of electrical power systems, 
+including various power generation sources and their operational principles. 
+2. To analyze variable load conditions on power stations and understand load curves, 
+diversity factors, and selection criteria for base and peak load generating units. 
+3. To learn the electrical and mechanical design principles of overhead transmission 
+lines, including inductance, capacitance, corona effects, and the choice of conductor 
+materials. 
+4. To explore AC and DC distribution systems, focusing on design considerations, load 
+calculations, and efficient power distribution strategies 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Ability to understand and explain the construction and working principles of different 
+types of power plants, including thermal, hydro, and nuclear, and their role in power 
+systems. 
+CO2. Ability to understand Line inductance, line conductance and Effects of Line 
+inductance and capacitance. 
+CO3. Capability to calculate the electrical parameters of transmission lines, such as 
+inductance and capacitance, and understand concepts like GMD, GMR, and corona 
+effects online performance. 
+CO4. Competence in mechanical design considerations for overhead transmission lines, 
+including conductor selection, insulator types, and sag calculation under varying 
+support and environmental conditions. 
+CO5. Understanding of AC and DC distribution systems, including system classifications, 
+load balancing, distribution calculations, and design considerations 
+Unit Contents Hrs. 
+ 
+ 
+ 
+1 
+Electrical Power Generation: 
+Evolution of Power Systems, Typical Layout of an Electrical Power System–
+Introduction to different sources of energy. Construction and working of 
+thermal power plants, Hydro power station, Nuclear Power Plant with neat 
+block diagram of major parts. Descriptive treatment of alternator exciter & 
+excitation systems, major electrical equipment’s in generating stations. 
+ 
+ 
+ 
+6 
+ 
+ 
+ 
+2 
+Electrical Design of Overhead Transmission Lines : 
+Line conductors, inductance, and capacitance of single phase and three phase 
+lines with symmetrical and unsymmetrical spacing, concept of GMD and 
+GMR, Composite conductors-transposition, bundled conductors, and effect of 
+earth on capacitance. Skin effect, proximity effect, Ferranti Effect. Corona: 
+Introduction, Factors affecting corona loss and methods of reducing corona 
+loss, Disadvantages of corona, Numerical. 
+ 
+ 
+ 
+6 
+
+
+===== PAGE 19 =====
+19 
+ 
+ 
+ 
+3 
+Mechanical Design of Transmission Lines: 
+Types of conductors, Choice of conductor materials, Stranded copper & ACSR 
+conductor, Insulation consideration, Different types of insulator, supports, 
+distribution of voltage across the insulator string, String efficiency, Effect of 
+wind & ice coating on transmission line, sag due to equal & unequal supports, 
+with their derivation, Numerical. 
+ 
+ 
+6 
+ 
+ 
+4 
+  
+Performance of Transmission Lines: 
+Classification of overhead transmission lines, performance of single phase 
+short transmission lines, three phase short transmission lines, effect of load 
+power factor on regulation and efficiency, different types of medium 
+transmission line, Analysis of long transmission lines, generalized constant 
+of transmission line, determination of generalized constant of 
+transmission lines, percentage regulation, Transmission efficiency, numerical 
+based on above. 
+ 
+ 
+6 
+ 
+ 
+5 
+AC & DC Distribution: 
+Classification of Distribution system, Requirement of distribution system, 
+design consideration in distribution system. AC Distribution: Calculations, 
+method of Solving AC Distribution problem, three phase unbalanced load, 
+four wire unbalanced star connected load, ground detector, DC Distribution: 
+types, DC distribution calculation, and three wire DC system. 
+ 
+ 
+6 
+ Reference Books: 
+1. Gupta B. R. ” Power Plant Engineering”.(Eurasia publications) 
+2. Nag P. K. “ Power Plant Engineering”,(Tata McGraw Hill Publications) 
+3. Kothari Nagrath, “Electric Power System”, (Tata McGraw Hill 
+Publications) 
+4. Wadhva S. L.,“Electric Power System”,(Tata McGraw Hill Publications) 
+5. Stevension W. B., “Power System”, (English Language Book Society 
+publications) 
+ 
+ 
+ 
+
+
+===== PAGE 20 =====
+20 
+ 
+26AF1937PC402          Electrical Machine I 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. Understand the construction, operating principles, and efficiency of single and three-
+phase transformers under different load conditions. 
+2. Analyze the characteristics, testing methods, and performance standards for 
+transformers and DC machines. 
+3. Explore the design, operation, and troubleshooting of various types of DC machines, 
+including special-purpose motors. 
+4. Apply Indian Standard specifications for testing, operation, and maintenance of 
+transformers and DC machines. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Identify transformer, dc machine and three phase and single phase induction motors. 
+CO2. Evaluate and analyze the steady state parameters, operating characteristics and 
+performance of transformers and dc machine 
+CO3. Analyze starting, speed control methods of dc and induction machines 
+CO4. Analyze and apply the energy conversion principles to rotating machines. 
+CO5. Select a suitable SRM, stepper motor, PMDC motor 
+Unit Contents Hrs. 
+ 
+ 
+1 
+Single Phase Transformers: 
+Single-phase Transformer-EMF equation, equivalent circuit refer to either 
+sides, transformer on different loads, pharos diagram, voltage regulation, 
+losses, efficiency, maximum efficiency, energy efficiency, performance 
+characteristics, auto transformers, variable frequency transformer, voltage & 
+current transformers, welding transformers, pulse transformer Numerical 
+ 
+ 
+7 
+ 
+2 
+Three Phase Transformers: 
+Construction, working principle, connections, factors affecting the choice of 
+connection, voltage pharos diagram, vector groups, open delta or V-V 
+connection, performance characteristics. 
+ 
+7 
+ 
+ 
+3 
+Applications, Standards and Troubleshooting of Transformers: 
+Applications of various transformers, Scott connections, auto transformers, 
+troubleshooting of various transformers and, study of relevant Indian Standard 
+Specifications, transformer cooling, parallel operation of transformer, testing 
+of transformer, three winding transformers, on load tap changing of 
+transformers 
+ 
+ 
+7 
+ 
+ 
+4 
+D.C. Machine: 
+Construction details, working principle, back EMF, generated EMF, methods 
+of excitation, types of DC Machines, armature reaction, effect of armature 
+reaction, commutation, magnetizing and demagnetizing ampere turns, torque 
+equation, speed equation, Numerical 
+ 
+ 
+6 
+
+
+===== PAGE 21 =====
+21 
+ 
+ 
+ 
+5 
+Characteristics and Testing of DC Machine: 
+Open circuit characteristics of DC generator, DC motor: break test, Swinburne 
+test, Hopkinson's test, losses and efficiency, condition for maximum 
+efficiency, types of starters, speed control and braking methods of DC Motors, 
+Numerical 
+ 
+ 
+6 
+  References: 
+1. Nasser Syed, “Electrical Machines and Transformers”, A New York, 
+Macmillon 1984. 
+2. Leinsdorf A. S., “Principles of DC Machines”, 6th Edition, McGraw Hill 
+Book Company 1959. 
+3. P. C. Sen., “Principles of Electric Machines and Power Electronics”, 2nd 
+edition, John Wiley and Sons Inc., 1997. 
+4. M. G. Say, “Alternating Current Machines”, 5th edition, Low price 
+edition, ELBS, Reprinted 1994 
+5. Bhag S. Guru and Huseyin R. Hiziroglu, “Electric Machinery and 
+Transformers”, 3rd Indian edition, Oxford University Press, Reprint 2014. 
+Text Books: 
+1. D. P. Kothari and I. J. Nagrath, “Electric Machines”, Tata Mc Graw 
+Hill Publication, 4th edition 2010, Reprint 2012. 
+2. P. S. Bimbhra: Electrical Machinery – Khanna Publishers, 7th edition, 
+2011. 
+ 
+ 
+  
+
+
+===== PAGE 22 =====
+22 
+ 
+26AF1937PC403            Analog and Digital Electronics 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objectives: 
+1. To understand the operation and analysis of transistor amplifiers, focusing on small 
+signal analysis, frequency response, and cascading effects. 
+2. To introduce operational amplifiers, their ideal properties, and applications in both 
+linear and nonlinear circuits. 
+3. To study different number systems and Boolean algebra for simplifying digital logic 
+expressions and designing circuits. 
+4. To explore different digital logic families, their characteristics, and interfacing 
+methods. 
+5. To cover the design and analysis of combinational and sequential circuits, including 
+flip-flops, counters, and registers. 
+Course Outcome: 
+CO1. Students will be able to analyze and design transistor amplifiers, determine 
+frequency response, and understand the impact of cascading on gain and bandwidth. 
+CO2. Students will be able to analyze and design Op-Amp circuits, including inverting 
+and non-inverting configurations, and understand key Op-Amp parameters. 
+CO3. Students will be able to convert between number systems, perform binary arithmetic, 
+and simplify Boolean expressions using K-map. 
+CO4. Students will understand the operation of TTL, CMOS, and other logic families and 
+how to interface them in digital circuits. 
+CO5. Students will be able to design and analyze various digital circuits like flip-flops, 
+counters, and shift registers. 
+Unit Contents Hrs. 
+ 
+1 
+Transistor as an Amplifier 
+Load line, small signal low frequency analysis of single stage amplifiers in 
+different configuration, High frequency equivalent circuit of transistor 
+(hybrid pi), Cascade amplifier, High input resistance circuits-C coupled 
+amplifier Frequency response, Definition of 3 db bandwidth, Effect of 
+cascading on gain & BW, Classification of amplifiers. 
+ 
+7 
+ 
+2 
+Operational Amplifiers 
+Block diagram of operational amplifier, Properties of ideal operational 
+amplifier, Explanation of different terms appearing in OP-Amp application 
+(offset, bias, quantities, PSRR, CMRR, Ad, AC, Slew rate etc.), Operation of 
+circuit diagram of OP-Amp using discrete components & I.C. diagram, 
+Different types of current of current sources in I.C. technology, frequency 
+response of OP-Amp, OP-Amp parameters & minimization technique of 
+temperature effect, Inverting & Non-inverting operation of Op-Amp & 
+analysis for AG, RI, RO, Linear & non-linear circuit application of OP-Amp 
+ 
+6 
+
+
+===== PAGE 23 =====
+23 
+ 
+ 
+3 
+Number system & Boolean’s Algebra 
+Numbering systems-binary, octal, decimal and hexadecimal and their 
+conversion, codes BCD, Grey and excess3, Binary arithmetic: - addition and 
+subtraction by 1’s and 2’s compliment. Booleans algebra, De-Morgan’s 
+theory etc. K-map: - structure for two, three and four Variables, SOP and POS 
+form reduction of Boolean expressions by K-map. 
+ 
+6 
+ 
+4 
+Logic Family 
+Digital Logic Gate Characteristics: TTL logic gate characteristics: Theory & 
+operation of TTL NAND gate circuitry. Open collector TTL. Three state 
+output logic. TTL subfamilies. MOS & CMOS logic families. Realization of 
+logic gates in RTL, DTL, ECL, and C-MOS & MOSFET. Interfacing logic 
+families to one another 
+ 
+6 
+ 
+5 
+  
+Combinational & Sequential circuits 
+Concept of Combinational & Sequential circuits, Flip flops – R-S, Clocked 
+S-R, D latches, Edge Triggered D flip-flops, Edge triggered JK flip flops, JK 
+Master - slave flip flop, Register- Buffer registers, shift registers, controlled 
+shift registers, ring counter, Counters – asynchronous Counters, synchronous 
+counter, up - down counter, twisted ring counters, N –module Counters. 
+ 
+6 
+ Reference Books: 
+1. Mandal, Digital Electronics: Principles and Applications, TMH 2009 
+2. Leach, Digital Principles and Applications, ed. 7, TMH 2008 
+3. M. Morris Mano, Digital Logic and Computer Design, Pearson Edu. 
+2014 
+4. Electronic Principles, Albert Malvino, David J. Bates, McGraw-Hill 
+Education 
+5. “Electronic Devices and Circuit Theory" by Robert L. Boylestad and 
+Louis Nashelsky 
+6. Microelectronic Circuits, Adel S. Sedra, Kenneth C. Smith,  Oxford 
+University Press 
+7. "Microelectronic Circuits" by Adel S. Sedra and Kenneth C. Smith 
+8. "Digital Principles and Applications" by Albert Paul Malvino and 
+Donald P. Leach 
+9. Digital Electronics: Principles, Devices, and Applications, Anil K. 
+Maini, Wiley 
+10. Principles of Electronics, V.K. Mehta, Rohit Mehta, S. Chand 
+Publishing 
+11. "Fundamentals of Digital Logic with Verilog Design" by Stephen 
+Brown and Zvonko Vranesic 
+ 
+  
+
+
+===== PAGE 24 =====
+24 
+ 
+26AF1937PCL404            Power System Lab 
+Teaching Scheme 
+Practical: 02 Hr / Week  
+Credit:01 
+Examination Scheme  
+Internal Assessment: 60 Marks  
+End Sem Exam: 40 Marks 
+Unit Contents Hrs. 
+1 Comprehensive Analysis of Thermal Power Plant Architecture and Functional 
+Units 
+2 
+2 Hydroelectric Power Station Configuration and Component-wise Functional 
+Assessment 
+2 
+3 In-Depth Examination of Nuclear Power Plant Structure and Key System 
+Components 
+2 
+4 Technical Study on Overhead Transmission System Conductors and Their 
+Applications 
+2 
+5 Analytical Survey of Insulator Types in Overhead Transmission Networks 2 
+6 Exploratory Study of Alternator Excitation Mechanisms and Control 
+Strategies 
+2 
+7 Determination of performance parameter of medium transmission line 2 
+8 Determination of performance parameter of long transmission line 2 
+9 Determination of ABCD parameters of transmission line 2 
+ 
+ 
+  
+
+
+===== PAGE 25 =====
+25 
+ 
+26AF1COIVE407 Constitution of India 
+Teaching Scheme 
+Lectures Theory: 02 Hr / Week  
+Credit: Audit 
+Examination Scheme  
+Internal Assessment: 50 Marks  
+ 
+Course Objective:  
+1. Understand the foundational aspects of the Indian Constitution, including its historical 
+context, key features, and amendment procedures. 
+2. Analyze the structure, powers, and functions of the Union and State Executives, 
+Legislatures, and Judiciary in India. 
+3. Examine the Indian legal system, including sources of law, court hierarchy, 
+arbitration, and essential laws related to contracts and torts. 
+4. Explore intellectual property laws, the Right to Information Act, e-governance, and 
+the role of engineers in governance and industrial development. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Identify and explore the basic features and modalities about Indian constitution. 
+CO2. Differentiate and relate the functioning of Indian parliamentary system at the center 
+and state level. 
+CO3. Differentiate different aspects of Indian Legal System and its related bodies. 
+CO4. Discover and apply different laws and regulations related to engineering practices. 
+CO5. Correlate role of engineers with different organizations and governance models. 
+ 
+Unit Contents Hrs. 
+ 
+1 
+Introduction and Basic Information about Indian Constitution: 
+Meaning of the constitution law and constitutionalism, Historical 
+Background of the Constituent Assembly, Government of India Act of 1935 
+and Indian Independence Act of 1947,Enforcement of the Constitution, 
+Indian Constitution and its Salient Features, The Preamble of the 
+Constitution, Fundamental Rights, Fundamental Duties, Directive 
+Principles of State Policy, Parliamentary System, Federal System, Centre-
+State Relations, Amendment of the Constitutional Powers and Procedure, 
+The historical perspectives of the constitutional amendments in India, 
+Emergency Provisions: National Emergency, President Rule, Financial 
+Emergency, and Local Self Government – Constitutional Scheme in India. 
+ 
+ 
+6 
+ 
+ 
+2 
+Union Executive and State Executive:                                      
+Powers of Indian Parliament Functions of Rajya Sabha, Functions of Lok 
+Sabha, Powers and Functions of the President, Comparison of powers of 
+Indian President with the United States, Powers and Functions of the Prime 
+Minister, Judiciary – The Independence of the Supreme Court, Appointment 
+of Judges, Judicial Review, Public Interest Litigation, Judicial Activism, 
+LokPal, Lok Ayukta, The Lokpal and Lok ayuktas Act 2013, State 
+Executives – Powers and Functions of the Governor, Powers and Functions 
+of the Chief Minister, Functions of State Cabinet, Functions of State 
+Legislature, Functions of High Court and Subordinate Courts. 
+ 
+ 
+6 
+ 
+3 
+Introduction and Basic Information about Legal System:                                          
+The Legal System: Sources of Law and the Court Structure: Enacted law -Acts 
+of Parliament are of primary legislation, Common Law or Case law, Principles 
+ 
+6 
+
+
+===== PAGE 26 =====
+26 
+ 
+taken from decisions of judges constitute binding legal rules. The Court 
+System in India and Foreign Courtiers (District Court, District Consumer 
+Forum, Tribunals, High Courts, Supreme Court). Arbitration: As an 
+alternative to resolving disputes in the normal courts, parties who are in 
+dispute can agree that this will instead be referred to arbitration. Contract law, 
+Tort, Law at workplace 
+ 
+ 
+ 
+4 
+Intellectual Property Laws and Regulation to Information:  
+Intellectual Property Laws- Introduction, Legal Aspects of Patents, Filing of 
+Patent Applications, Rights from Patents, Infringement of Patents, Copyright 
+and its Ownership, Infringement of Copyright, Civil Remedies for 
+Infringement, Regulation to Information- Introduction, Right to Information 
+Act, 2005, Information Technology Act, 2000, Electronic Governance, 
+Secure Electronic Records and Digital Signatures, Digital Signature 
+Certificates, Cyber Regulations Appellate Tribunal, Offences, Limitations of 
+the Information Technology Act. 
+ 
+ 
+ 
+6 
+ 
+ 
+5 
+Business Organizations and E-Governance:                                                                           
+Sole Traders, Partnerships: Companies: The Company’s Act: Introduction, 
+Formation of a Company, Memorandum of Association, Articles of 
+Association, Prospectus, Shares, Directors, General Meetings and 
+Proceedings, Auditor, Winding up. E-Governance and role of engineers in E-
+Governance, Need for reformed engineering serving at the Union and State 
+level, Role of I.T. professionals in Judiciary, Problem of Alienation and 
+Secessionism in few states creating hurdles in Industrial development. 
+ 
+ 
+6 
+ References: 
+1. Brij Kishore Sharma: Introduction to the Indian Constitution, PHI, New 
+Delhi, latest edition.  
+2. Granville Austin: The Indian Constitution: Cornerstone of a Nation. 1966, 
+Oxford Clarendon Press.  
+3. Subhash C. Kashyap: Our Constitution: An Introduction to India’s 
+Constitution and constitutional Law, NBT, 2018.  
+4. PM Bakshi: The Constitution of India, Latest Edition, Universal Law 
+Publishing.  
+5. V.K. Ahuja: Law Relating to Intellectual Property Rights (2007)  
+6. Suresh T. Viswanathan: The Indian Cyber Laws, Bharat Law House, New 
+Delhi‐88  
+7. P. Narayan: Intellectual Property Law, Eastern Law House, New Delhi  
+8. Prabudh Ganguli: Gearing up for Patents: The Indian Scenario, Orient 
+Longman.  
+9. BL Wadehra: Patents, Trademarks, Designs and Geological 
+Indications.Universal Law Publishing - LexisNexis.  
+10. Intellectual Property Rights: Law and Practice, Module III by ICSI (only 
+relevant sections)  
+11. Executive programme study material Company Law, Module II, by ICSI 
+(The Institute of Companies Secretaries of India) (Only relevant sections i.e., 
+Study 1, 4 and 36). 
+https://www.icsi.edu/media/webmodules/publications/Company%20Law.pd
+f 
+12. Handbook on e-Governance Project Lifecycle, Department of Electronics & 
+Information Technology, Government of India, 
+https://www.meity.gov.in/writereaddata/files/eGovernance_Project_Lifecyc
+le_Participant_Handbook-5Day_CourseV1_20412.pdf 
+13. Companies Act, 2013 Key highlights and analysis by PWC.  
+ 
+  
+
+
+===== PAGE 27 =====
+27 
+ 
+26AF1000HM409                    Patents and IPR 
+Teaching Scheme 
+Lectures Theory: 02 Hr / Week  
+Credit:02 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. Understand the fundamentals of patents, designs, and copyrights and the patent 
+classification system in India. 
+2. Analyze the scope of patent rights, including licensing, technology transfer, and the 
+use of patent databases. 
+3. Explore the evolution, significance, and administration of intellectual property rights 
+(IPR) in India and internationally. 
+4. Examine recent developments in IPR across biological systems, software, and 
+traditional knowledge through case studies. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Demonstrate proficiency in patent categorization and practical patent procedures. 
+CO2. Utilize patent databases effectively. 
+CO3. Grasp the significance of IPR and its historical context. 
+CO4. Stay updated on the latest IPR developments, especially in biological systems and 
+computer software 
+CO5. Apply acquired knowledge and problem-solving skills to real-world cases related to 
+patents and IPR 
+Unit Contents Hrs. 
+ 
+ 
+1 
+Patents                                                                                                         
+ Designs, Trade and Copyright, Classification of patents in India, Categories 
+of Patent, Special Patents, Patent document, Granting of patent, Rights of a 
+patent, Patent Searching, Patent Drafting, filing of a patent, different layers 
+of the international patent system, Utility models 
+ 
+ 
+5 
+2 
+Patent Rights                                                                                             
+Scope of Patent Rights. Licensing and transfer of technology. Patent information 
+and databases. Geographical Indications. 
+4 
+3 
+Overview of Intellectual Property                                                            
+Introduction of IPR, Need for intellectual property right (IPR), IPR in India – 
+Genesis and Development IPR in abroad. 
+4 
+ 
+4 
+New Developments in IPR                                                                         
+Administration of Patent System. New developments in IPR; IPR of Biological 
+Systems, Computer Software etc. Traditional knowledge, Case Studies 
+ 
+4 
+ 
+5 
+Case studies:                                                                                               
+ Case studies related to patents and IPR 
+ 
+4 
+ TEXT/REFERENCE BOOKS: 
+1. Feroz Ali, The Law of Patents, LexisNexis 
+2. Ronald D. Slusky, Invention Analysis and Claiming – A Patent 
+Lawyer’s Guide, Second Edition, American Bar Association, 2012. 
+3. Feroz Ali, The Touchstone Effect – The Impact of Pre-grant 
+Opposition on Patents, LexisNexis, 2009. 
+ 
+
+
+===== PAGE 28 =====
+28 
+ 
+26AF000AE410           A) उपयोवजत मराठी/ व्यावहाररक मराठी 
+Teaching Scheme 
+Lectures Theory: 02Hr / Week  
+Credit:02 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. मराठी भाषेचा ऐततहातसक प्रवास, ततच्या तनतममतीतील संस्कृ त, प्राकृ त आतण अपभ्रशं भाषांचा 
+प्रभाव समजनू घेणे.  
+2. मराठी लेखनाचेतनयम, व्याकरण व शद् धु लेखन यांची अचकू  ता आत्मसात करणे. 
+3. समजनशील आतण औपचाररक लेखन कौशल्येतवकतसत करणे.  
+4. भाषांतर तत्त्वे, प्रमतया आतण सांस्कृ ततक संदमभयांचा तवचार करून मराठीतनू इग्रं जी आतण इग्रं 
+जीतनू मराठी भाषांतर करण्याचेकौशल्य प्राप्त करणे. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. तवद्याथी मराठी भाषेच्या ऐततहातसक प्रवासाची समज वाढवतील आतण ततच्या तवकासातील 
+टप्पेस्पष्टपणे सांगूशकतील.  
+CO2. शद् धु व प्रमाणबद्ध लेखन करण्याची क्षमता प्राप्त होईल.  
+CO3. तवतवध प्रकारच्या लेखन शैली आत्मसात करून सजृ नशील, तवश्लेषणात्मक आतण औपचाररक 
+लेखन करू शकतील. 
+CO4. अचकू , स्पष्ट आतण भातषक-सांस्कृ ततक दृतष्टकोनातनू योग्य भाषांतर करू शकतील. 
+CO5. व्यावसातयक आतण सातहतत्यक भाषांतरात प्रावीण्य तमळवूशकतील. 
+Unit Contents Hrs. 
+ 
+ 
+1 
+मराठीचा उगम आणि णिकास 
+• मराठीचा उगम आणि विकास 
+• मराठी भाषेिर संत परंपरेचा प्रभाि- ज्ञानेश्िर, तुकाराम, नामदेि आणि 
+एकनाथ यांच्या रचनांचा अभ्यास 
+• मराठीत बखरी लेखन ि इततहासदर्शन. 
+• आधुतनक मराठी आणि सुधारिा चळिळी- टिळक, फुले, आणि आगरकर यांचे 
+योगदान 
+ 
+ 
+5 
+2 स्वातंत्र्यानंतरची मराठी भाषा 
+• महाराष्ट्र राज्य तनर्मशती ि मराठीचा अधधकृत दर्ाश 
+• डिजर्िल युगातील मराठी भाषा ब्लॉग, सोर्ल मीडिया आणि ई-साटहत्य. 
+• मराठी भाषा संरक्षिासाठी उपाययोर्ना 
+• र्र्क्षिव्यिस्थेतील मराठीचा िापर 
+• र्ागततक स्तरािर मराठी भाषेचा प्रभाि, 
+4 
+3 मराठी लेखनाचे ननयम आणि व्याकरि 
+• संधध 
+• िाक्यप्रकार (विधानाथी िाक्य, प्रश्नाथी िाक्य, आज्ञाथी िाक्य इ.) 
+• विरामधचन्हे आणि त्याचे उपयोग 
+• र्ुद्धलेखन 
+• समानाथी र्ब्द (पयाशयिाची र्ब्द), विरुद्धाथी र्ब्द 
+4 
+
+
+===== PAGE 29 =====
+29 
+ 
+ 
+4 
+लेखन कौशल्य 
+लेखन कौर्ल्याचा पररचय- लेखन कौर्ल्याचेमहत्त्ि आति आिश्यकता 
+• पत्रलेखन 
+• तनबंध लेखन 
+• ित्तृ लेखन (ित्तृ पत्रीय लेखन) 
+• इततित्तृ लेखन 
+• सारांर् लेखन 
+ 
+4 
+ 
+5 
+भाषांतर (मराठीतून इंग्रजी अणि इंग्रजीतून मराठी) 
+• भाषांतराचा मूलभूत पररचय- भाषांतराची व्याख्या आणि स्िरूप, महत्त्ि 
+आणि उपयोग, भाषांतराचे प्रकार इ.  
+• पाररभावषक र्ब्दािली 
+• मराठीतून इग्रर्ी आणि इंग्रर्ीतून मराठी भाषांतर, 
+ 
+4 
+ TEXT/REFERENCE BOOKS: 
+1. प्रर्ासतनक लेखन, भाषा संचालनालय, महाराष्ट्र र्ासन, मुंबई १९६६ 
+2. सुगम मराठी व्याकरि ि लेखन - मो.रा. िाळबे 
+3. "अनुिाद र्सद्धांत आणि प्रयोग" िॉ. भालचंद्र नेमािे (लोकिाक्य 
+गृह प्रकार्न) 
+4. मराठी भाषा आणि साटहत्याचा इततहास वि. का. रार्िािे प्रकार्क 
+रार्िािे संर्ोधन मंिल, धुळे 
+5. भाषांतर र्सद्धांत आणि प्रयोग िॉ अर्ोक केळकर प्रकार्क 
+लोकिाङ्गय गृह, मुंबई 
+ 
+ 
+  
+
+
+===== PAGE 30 =====
+30 
+ 
+ 
+26AF000AE410                   B) सामान्य हहिंदी  / व्यावहाररक हहिंदी 
+Teaching Scheme 
+Lectures Theory: 02Hr / Week  
+Credit:02 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. टहंदी भाषा के  उद्भि, विकास और ऐततहार्सक प्रिृवत्तयों को समझाना। 
+2. टहंदी व्याकरि और लेखन कौर्ल में दक्षता प्रदान करना। 
+3. प्रर्ासन, र्र्क्षा और संचार में टहंदी के  व्यािहाररक उपयोग को स्पष्ट्ि करना। 
+4. अनुिाद कौर्ल विकर्सत करना, जर्ससे तकनीकी एिं व्यािसातयक संचार सुगम हो। 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. विद्याथी टहंदी भाषा के  ऐततहार्सक और आधुतनक विकास को समझेंगे। 
+CO2. टहंदी व्याकरि और लेखन के  तनयमों में दक्षता प्राप्त करेंगे। 
+CO3. व्यािसातयक, प्रर्ासतनक और तकनीकी लेखन में टहंदी का प्रयोग कर सकें गे। 
+CO4. अनुिाद के  र्सद्धांतों को सीखकर अंग्रेर्ी और टहंदी के  बीच प्रभािी अनुिाद कर सकें गे। 
+Unit Contents Hrs. 
+ 
+ 
+1 
+ह ंदी भाषा का उद्भव और स्रोत 
+• टहंदी भाषा की उत्पवत्त और स्िरूप 
+• संस्कृत, प्राकृत और अपभ्रंर् से टहंदी का विकास 
+• टहंदी की प्रमुख बोर्लयााँ (ब्रर्, अिधी, खडी बोली, भोर्पुरी, रार्स्थानी आटद) 
+• टहंदी पर फारसी, अरबी और अंग्रेजी भाषाओं का प्रभाि 
+ 
+ 
+5 
+2 स्वातंत्र्योत्तर काल में ह ंदी भाषा 
+• प्रर्ासन, र्र्क्षा और संचार माध्यमों में टहंदी की भूर्मका 
+• रार्भाषा के  रूप में टहंदी संिैधातनक जस्थतत और व्यािहाररक उपयोग  
+• टहंदी का िैजश्िक विस्तार और डिजर्िल माध्यमों में टहंदी की उपजस्थतत 
+• प्रर्ासन और संचार माध्यमों में टहंदी 
+4 
+3 ह ंदी भाषा लेखन के  ननयम और व्याकरि 
+• ििशमाला 
+• र्ब्द-भेद 
+• संधध 
+• िाक्य रचना 
+• ितशनी 
+• उपसगश, प्रत्यय और र्ब्द तनमाशि की प्रक्रिया 
+• विराम धचन्हों का प्रयोग 
+• पयाशयिाची र्ब्द 
+• विलोम र्ब्द 
+4 
+
+
+===== PAGE 31 =====
+31 
+ 
+ 
+4 
+लेखन कौशल 
+• पत्र लेखन 
+• प्रततिेदन (ररपोिश) लेखन 
+• विज्ञर्म, नोटिस और पररपत्र लेखन 
+• तनबंध लेखन 
+• सार लेखन 
+ 
+4 
+ 
+5 
+अनुवाद (अंग्रेजी से ह ंदी और ह ंदी से अंग्रेजी) 
+• अनुिाद: र्सद्धांत और परंपरा 
+• अनुिाद: क्षेत्र, प्रकार 
+• पाररभावषक र्ब्दािली 
+• अंग्रेर्ी से टहंदी और टहंदी से अंग्रेर्ी अनुिाद 
+ 
+4 
+ TEXT/REFERENCE BOOKS: 
+"टहंदी भाषा का उद्भि और विकास िॉ. हरीर्चंद्र िमाश (लोकभारती 
+प्रकार्न) 
+"टहंदी भाषा का इततहास िॉ. रामविलास र्माश (रार्कमल प्रकार्न) 
+"भारत में रार्भाषा टहंदी" िॉ विसनराि प्रसाद (भारतीय रार्भाषा 
+पररषद) 
+"टहंदी व्याकरि और रचना” िॉ. हरीर्चंद्र िमाश (लोकभारती प्रकार्न) 
+ टहंदी लेखन कौर्ल िॉ. रमेर् गुप्ता (साटहत्य भिन) 
+"अनुबाद विज्ञान और र्सद्धांत िॉ. ओमप्रकार् (रार्कमल प्रकार्न) 
+ 
+ 
+ 
+  
+
+
+===== PAGE 32 =====
+32 
+ 
+26AF000AE410                                            c) संस्कृत 
+Teaching Scheme 
+Lectures Theory: 02Hr / Week  
+Credit:02 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. संस्कृत भाषेचा ऐततहार्सक प्रिास 
+2. संस्कृत लेखनाचे तनयम, व्याकरि आत्मसात करिे. 
+3. दैनंटदन संिादासाठी लागिारे काही र्ब्द यांचा अभ्यास करिे. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. विद्याथी संस्कृत भाषेच्या ऐततहार्सक प्रिासाची समर् िाढितील आणि ततच्या विकासातील 
+िप्पे स्पष्ट्िपिे सांगू र्कतील. 
+CO2. र्ुद्ध ि प्रमािबद्ध लेखन करण्याची क्षमता प्राप्त होईल. 
+CO3. विविध प्रकारच्या लेखन र्ैली आत्मसात करून लेखन करू र्कतील. 
+CO4. अचूक, स्पष्ट्ि आणि भावषक-सांस्कृततक दृजष्ट्िकोनातून योग्य भाषांतर करू र्कतील. 
+Unit Contents Hrs. 
+ 
+ 
+1 
+Introduction to Sanskrit  
+• Importance and history of Sanskrit  
+• Sanskrit alphabets (Varnamala)  
+• Swaras (Vowels)  
+• Vyanjanas (Consonants)  
+• Pronunciation and script (Devanagari) 
+ 
+ 
+5 
+2 Basic Grammar  • Nouns, pronouns, Grammatical numbers, Grammatical genders, 
+Grammatical person  
+• Verbs, Tenses, Sandhi (Combination of letters)  
+• Karaka (Case system) – Nominative, Accusative, Instrumental, etc. 
+• Vibhakti (Declensions of nouns and pronouns)  
+• Linga (Gender: Masculine, Feminine, Neuter)  
+• Vakya Rachana (Sentence construction) 
+4 
+3 
+Simple Vocabulary and Sentence Formation  
+• Basic words and their meanings (nature, family, animals, objects, etc.)  
+• Greetings and basic conversational phrases  
+• Formation of simple sentences 
+4 
+ 
+4 
+Selected Sanskrit Shlokas and Subhashitas  
+• Recitation and meaning of simple verses from Bhagavad Gita, 
+Hitopadesha, or Panchatantra  
+• Common proverbs (Subhashitas) 
+ 
+4 
+ 
+5 
+Reading and Writing Practice 
+• Reading simple Sanskrit texts  
+• Writing small paragraphs in Sanskrit 
+ 
+4 
+  
+
+
+===== PAGE 33 =====
+33 
+ 
+ 
+26AF1937VS411 Electrical Installation and Estimation 
+Teaching Scheme 
+Lectures Theory: 02 Hr / Week  
+Credit:01 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. Determine conductor sizes for internal wiring, overhead lines, and underground cables 
+considering voltage drop and load requirements. 
+2. Prepare accurate estimates for material quantities and labor costs in electrical wiring 
+and understand specifications for common accessories. 
+3. Understand contracting principles, including tendering, purchasing, and supplier 
+selection processes within electrical installations. 
+4. Analyze components of electrical distribution systems and evaluate wiring systems' 
+design, safety, and installation requirements. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Emphasize the estimating and costing aspects of all electrical equipment, installation 
+and designs to analyze the cost Aviability.  
+CO2. Exposure to design and estimation of wiring, design of overhead and underground 
+distribution lines, substations and illuminations design.  
+CO3. These techniques should help the students to successfully estimate costing of the 
+products/projects that are part of our everyday usage.  
+CO4. a basic knowledge on methods and types of estimation and its merits and demerits 
+CO5. To prepare the schedule of materials with specifications and estimates for different 
+types of electrical installations. 
+Unit Contents Hrs. 
+ 
+ 
+ 
+1 
+Estimating and Determination of conductor size for internal wiring, HT and 
+LT Overhead Lines and Underground Cables: Various steps to form an 
+estimate, Price catalogue, Schedule of labour rates, Schedule of rates and 
+estimating data, Conductor size, calculations for internal domestic wiring, 
+Permissible voltage drops for lighting and industrial load, simple numerical, 
+Conductor size calculation for underground cables: General considerations, 
+Simple numerical, Conductor size calculations for overhead lines with 
+A.C.S.R. conductors, simple numerical 
+ 
+ 
+ 
+6 
+ 
+ 
+2 
+Preparation of estimate of quantity of material required for wiring of a house 
+(typical plan of house including electric layout is to be given). Drawing of 
+electrical circuit for such electrification. Specification for accessories like AC 
+energy meter, main switch, Tumbler switch, Electric heater, Fluorescent tube, 
+Chokes for tubes, starters, bulbs, and Insulation tapes. 
+ 
+ 
+6 
+
+
+===== PAGE 34 =====
+34 
+ 
+ 
+ 
+ 
+ 
+3 
+Principles of Contracting: Purchasing techniques, Spot quotations, Floating 
+limited enquiry, Typical example of quotation form, preparation of 
+comparative statement, Analysis of comparative statement, Tenders types 
+(Single tender, Open tender), Earnest money, Security deposit, Various steps 
+involved in complete purchase, Typical order formats, various criteria for 
+selecting the supplier, General considerations in order form, Procedures to be 
+followed for submitting the tenders & quotations. Purchase Department, 
+Objective, activities, duties and functions, purchase organization, Centralized 
+and decentralized purchasing, relative advantages and disadvantages, 
+Applications 
+ 
+ 
+ 
+ 
+6 
+ 
+ 
+4 
+Study of different types of components in electrical distribution system: 
+Cables: Classification, general construction, types of cables, jointing of cables, 
+measurement of insulation resistance, Insulators: Requirements, materials 
+used, types (Pin, Suspension, Strain, Stay) Substation: Different types, 
+classification, design consideration, various symbols, complete arrangement 
+of substation (Single and double bus bar), key diagrams for typical substations. 
+ 
+ 
+6 
+ 
+ 
+5 
+ 
+ 
+Wiring systems: general, Fire performance of wiring systems, External 
+inﬂuences 
+Mechanical damage: general, concealed and buried cables, Damage by 
+fauna, ﬂora and mould growth, Building design considerations, Solar 
+radiation, Proximity to other services: general, Proximity of electrical wiring 
+systems to other electrical systems, Proximity of electrical wiring systems to 
+communications cables, Proximity of electrical wiring systems to 
+nonelectrical systems, Methods of installation of cables General, Current- 
+carrying capacities, cross-sectional area of conductors and conductor 
+operating temperatures, Voltage drop, Grouping. 
+ 
+ 
+6 
+ References: 
+1. Electrical Design Estimating and Costing, K.B. Raina, S.K. 
+Bhattacharya, New Age International Publisher. 
+2. Design of Electrical Installations, Dr. V.K. Jain, Dr. Amitabh Bajaj, 
+University Science Press. 
+3. Electricity pricing Engineering Principles and Methodologies, Lawrence 
+J. Vogt, P.E., CRC Press. 
+4. Guide for Electrical Layout in residential buildings, Indian Standard 
+Institution, IS:4648‐1968 
+5. Electrical Installation buildings Indian Standard Institution, IS:2032. 
+ 
+ 
+  
+
+
+===== PAGE 35 =====
+35 
+ 
+ 
+26AF1937PCL412 Electrical Machine I Lab 
+Teaching Scheme 
+Practical: 02 Hr / Week  
+Credit:01 
+Examination Scheme  
+Internal Assessment: 60 Marks  
+End Sem Exam: 40 Marks 
+Unit Contents Hrs. 
+ 
+1 
+To perform open circuit (OC) and short circuit (SC) test on single phase 
+transformer to estimate its core loss, copper loss and equivalent circuit 
+parameters. 
+ 
+2 
+ 
+2 
+To perform direct load test on single phase and three phase transformer to 
+btain its % efficiency and % voltage regulation at various loading conditions. 
+ 
+2 
+ 
+3 
+Parallel operation of two single-phase transformers to study their load sharing 
+under various operating conditions. 
+ 
+2 
+4 To perform open delta (V-V) connection of identical two single-phase 
+transformers to obtain three phase transformation. 
+2 
+5 Verification of Scott-connection of two single-phase transformers to obtain 2 
+phase to 3 phase transformation. 
+2 
+ 
+6 
+Verification and analysis of no load current waveform of single phase 
+transformer. 
+ 
+2 
+ Separation of transformer core loss into eddy current loss and hysteresis loss. 2 
+ 
+7 
+Determination of magnetization, external and internal characteristics of a DC 
+shunt generator. 
+ 
+2 
+ 
+8 
+Determination of efficiency of a dc shunt or compound generator at various 
+loading conditions. 
+ 
+2 
+ 
+9 
+Speed control of a separately dc Shunt motor by- (i) armature voltage control 
+and (ii) Field current control method. 
+ 
+2 
+ 
+10 
+Direct load test on separately excited dc shunt motor to obtain it’s on load 
+Efficiency. 
+ 
+2 
+ 
+11 
+Estimation of efficiency of a dc shunt or compound machine by performing 
+Swinburne’s test. 
+ 
+2 
+ 
+ 
+ 
+  
+
+
+===== PAGE 36 =====
+36 
+ 
+26AF1937PCL413        Analog and Digital Electronics Lab 
+Teaching Scheme 
+Practical: 02 Hr / Week  
+Credit:01 
+Examination Scheme  
+Internal Assessment: 60 Marks  
+End Sem Exam: 40 Marks 
+Unit Contents Hrs. 
+1 To measure input bias current, input offset current and input offset voltage of an Op-Amp. 2 
+2 To measure Slew rate and bandwidth of an Op-Amp. 2 
+3 Study of Two Bit Binary Half Subtractor. 2 
+4 Study of Binary to Gray Code Conversion. 2 
+5 Study of Gray Code to Binary Code Conversion. 2 
+6 Study of Binary to Excess-3 Code Conversion. 2 
+7 Study of Operation of all logic gates. 2 
+8 Study of binary adders. 2 
+9 To study the characteristics of J-K flip-flop. 2 
+10 To study the characteristics of R-S flip-flop. 2 
+ 
+ 
+
+
+===== PAGE 37 =====
+37 
+ 
+Department of Electrical Engineering 
+Credit Framework under Four-Years UG Engineering 
+Programme with Multiple Entry and Multiple Exit options: 
+● The Four-year Bachelor’s Multidisciplinary Engineering Degree Programme allows the students 
+to experience the full range of holistic and multidisciplinary education in addition to a focus on 
+the chosen major and minors as per their choices and the feasibility of exploring learning from 
+different institutions.  
+● The minimum and maximum credit structure for different levels under the Four-year Bachelor’s 
+Multidisciplinary Engineering UG Programme with multiple entry and multiple exit options are 
+as given below: 
+Credit Framework 
+ 
+● There are multiple exit options at each level. Student will be given a specific Qualification 
+mentioned in the table depending on the level at which he/she decide to have an exit. Ex. 
+If a student decides to exit after completion of two years (level 5.0) of the program, he will 
+be given a Diploma in Engineering with specific exit condition mentioned in the syllabus 
+of the specific branch. He/she can rejoin the program with the multiple entry option at the 
+level next where he/she chose to exit previously. (Student can join at level 5.5 if 
+successfully completed level 5.0 previously at the time of exit).  
+● Minimum credit requirements of each level are mentioned in the credit framework table.  
+● There are 4 distinct options available at level 6.0.  
+● First one is basic level 6.0 option where minimum 160-maximum 176 credits are 
+mandatory which can be completed as per the Semester-wise Credit distribution structure 
+mentioned in the table given below. 
+Here, the Bachelor’s Engineering Degree in chosen Engg./ Tech. Discipline  with 
+multidisciplinary minor (min.160-max.176 Credits) i.e. “B. Tech in Electronics and 
+Telecommunication Engineering with Computer Engineering” (160-176 credits) 
+enables students to take up five-six or required additional courses of 14 credits in the 
+
+
+
+===== PAGE 38 =====
+38 
+ 
+discipline other than Electronics and Telecommunication Engineering distributed over 
+semesters III to VIII. Here in the case of “B. Tech in Electronics and Telecommunication 
+Engineering with Computer Engineering” (160-176 credits) student is supposed to take 
+up 50% or more courses to complete the 50% or more credits (from assigned 14 credits) 
+from Computer Engineering minor bucket. The remaining courses to complete the 
+assigned 14 credits can be covered from other discipline’s minor buckets. 
+• Remaining three level 6.0 options are the advanced options where the student is given an 
+opportunity to get extra qualification by earning some extra credits (18-20 extra credits). 
+These three options are given below: 
+
+
+
+===== PAGE 39 =====
+39 
+ 
+• Level 6.0:  The Bachelor’s Engineering Degree with Honours in chosen Major Engg./ 
+Tech. Discipline i.e. in Electronics and Telecommunication Engineering with Honours 
+with Multidisciplinary Minor (180-194 credits) enables students of Electronics and 
+Telecommunication Engineering to take up five-six additional courses of 18 to 20 credits 
+in the Electronics and Telecommunication Engineering discipline distributed over 
+semesters III to VIII. The decision regarding the mechanism of distribution of these 18-20 
+credits over semesters III to VIII, which are over and above the min.160-max.176 Credits 
+prescribed for the duration of four years will be taken by Academic Authorities of 
+University. Student must have CGPA equal to or greater than 7.5 at the end of second 
+semester to go for this option. 
+• Level 6.0: The Bachelor’s Engineering Degree with Research in i.e. in Electronics and 
+Telecommunication Engineering with Research with Multidisciplinary Minor (180-194 
+credits) enables students of Electronics and Telecommunication Engineering to take up a 
+research project of 18 to 20 credits in the Electronics and Telecommunication Engineering 
+discipline distributed over semesters VII to VIII. Student must have CGPA equal to or 
+greater than 7.5 at the end of sixth semester to go for this option.  
+• Level 6.0: The Bachelor’s Engineering Degree in chosen Engg./ Tech. Discipline with 
+Double Minor (Multidisciplinary and Specialization Minor, 180-194 credits), i.e. “B. 
+Tech in Electronics and Telecommunication Engineering with other selected discipline 
+in Engineering (as MDM) with Specialization Minor in Computer Engineering” (180-
+194 credits) enables students to take up five-six additional courses of 14 credits in the 
+discipline other than Electronics and Telecommunication Engineering(for completion of 
+multidisciplinary minor) and 18 to 20 extra credits in the Computer Engineering 
+discipline distributed over semesters III to VIII.  Here, the other selected discipline in 
+Engineering should be different from Specialization Minor i.e. Computer 
+Engineering. This enables students to take up five-six or required additional courses of 18 
+to 20 credits in the Computer Engineering discipline distributed over semesters III to 
+VIII, which are over and above the min.160-max.176 Credits. The decision regarding the 
+mechanism of distribution of these 18-20 credits over semesters III to VIII, prescribed for 
+the duration of four years will be taken by Academic Authorities of University. Student 
+must have CGPA equal to or greater than 7.5 at the end of second semester to go for 
+this option. 
+• Students need to follow the Semester-wise Credit distribution structure for Four Year UG 
+Engineering Program as prescribed in the table given above.  
+● There are seven vertical categories with specific credits distributed in specific semesters.  
+● Student can choose a Program Elective Course (PEC) in that specific semester from the 
+given subjects.  
+● Multidisciplinary courses (MDM) and Open Elective (OE) courses can be chosen from the 
+MDM and OE Buckets depending on students choice. Completion of total credits given in 
+the last column of the table for each vertical is mandatory.  
+● Students can complete 40% of the courses through online platforms like 
+NPTEL/SWAYAM. The NPTEL SWAYAM course content should be at least 80% similar 
+to the course content in the syllabus 
+  
+
+
+===== PAGE 40 =====
+40 
+ 
+Semester-wise Credit distribution structure for Four Year UG Engineering 
+Program - One Major, One Minor 
+ 
+ 
+General Rules and Regulations 
+1. The normal duration of the course leading to B.Tech degree will be EIGHT semesters. 
+2. The normal duration of the course leading to M.Tech. degree will be FOUR semesters. 
+3. Each academic year shall be divided into 2 semesters, each   of 20   weeks duration, including 
+evaluation and grade finalization, etc. The Academic Session in each semester shall provide for at least 
+90 Teaching Days, with at least 40 hours of teaching contact periods in a five to six days session per 
+week. The semester that is typically from Mid-July to November is called the ODD SEMESTER, and 
+the one that is from January to Mid-May is called the EVEN SEMESTER. Academic Session may be 
+
+
+
+===== PAGE 41 =====
+41 
+ 
+scheduled for the Summer Session/Semester as well. For 1st year B. Tech and M. Tech the schedule 
+will be decided as per the admission schedule declared by Government of Maharashtra. 
+4. The schedule of academic activities for a Semester, including the dates of registration, mid-semester 
+examination, end-semester examination, inter-semester vacation, etc. shall be referred to as the 
+Academic Calendar of the Semester, which shall be prepared by the Dean (Academic), and announced 
+at least TWO weeks before the Closing Date of the previous Semester. 
+5. The Academic Calendar must be strictly adhered to, and all other activities including co-curricular 
+and/or extra -curricular activities must be scheduled so as not to interfere with the Curricular Activities 
+as stipulated in the Academic Calendar. 
+Registration: 
+1. Lower and Upper Limits for Course Credits Registered in a Semester, by a Full- Time Student 
+of a UG/PG Programme: 
+A full time student of a particular UG/PG programme shall register for the appropriate number 
+of course credits in each semester/session that is within the minimum and maximum limits 
+specific to that UG/PG programme as stipulated in the specific Regulations pertaining to that 
+UG/PG programme. 
+2. Mandatory Pre-Registration for higher semesters: In order to facilitate proper planning of the 
+academic activities of a semester, it is essential for the every institute to inform to Dean 
+(Academics) and COE regarding details of total no. of electives offered (Course-wise) along 
+with the number of students opted for the same. This information should be submitted within 
+two weeks from the date of commencement of the semester as per academic calendar. 
+3. PhD students can register for any of PG/PhD courses and the corresponding rules of evaluation 
+will apply. 
+4. Under Graduate students may be permitted to register for a few selected Post Graduate courses, 
+in exceptionally rare circumstances, only if the DUGC/DPGC is convinced of the level of the 
+academic achievement and the potential in a student. 
+Course Pre-Requisites: 
+1. In order to register for some courses, it may be required either to have exposure in, or to have 
+completed satisfactorily, or to have prior earned credits in, some specified courses. 
+2. Students who do not register on the day announced for the purpose may be permitted LATE 
+REGISTRATION up to the notified day in academic calendar on payment of late fee. 
+3. REGISTRATION IN ABSENTIA will be allowed only in exceptional cases with the approval 
+of the Dean (Academic) / Principal. 
+4. A student will be permitted to register in the next semester only if he fulfills the following 
+conditions: 
+i) Satisfied all the Academic Requirements to continue with the programme of Studies without 
+termination 
+ii) Cleared all Institute, Hostel and Library dues and fines (if any) of the previous semesters; 
+iii) Paid all required advance payments of the Institute and hostel for the current semester; 
+iv) Not been debarred from registering on any specific ground by the Institute. 
+Evaluation System: 
+1. Absolute grading system based on absolute marks as indicated below will be implemented 
+from academic year 2023-24,  from I year B. Tech. 
+
+
+===== PAGE 42 =====
+42 
+ 
+Percentage of marks Letter Grade Grade Point 
+91-100 EX 10.0 
+86-90 AA 9.0 
+81-85 AB 8.5 
+76-80 BB 8.0 
+71-75 BC 7.5 
+66-70 CC 7.0 
+61-65 CD 6.5 
+56-60 DD 6.0 
+51-55 DE 5.5 
+40-50 EE 5.0 
+<40 EF 0.0 
+ 
+2. Class is awarded based on CGPA of all eighth semester of B.Tech Program. 
+CGPA for pass is minimum 5.0 
+CGPA upto <5.50 Pass class 
+CGPA ≥ 5.50&<6.00 Second Class 
+CGPA ≥ 6.00&<7.5 First Class 
+CGPA >7.50 Distinction 
+[Percentage of Marks =CGPA*10.0] 
+ 
+3. A total of 100 Marks for each theory course are distributed as follows: 
+Mid Semester Exam (MSE) Marks 20 
+Continuous Assessment Marks 20 
+End Semester Examination(ESE)Marks 60 
+ 
+4. A total of 100 Marks for each practical course are distributed as follows 
+1. Continuous Assessment Marks 40 
+2. End Semester Examination (ESE)Marks 60 
+
+
+===== PAGE 43 =====
+43 
+ 
+ 
+● It is mandatory for every student of B. Tech to score a minimum of 40 marks out of 100, 
+M. Tech to score a minimum of 45 marks out of 100 with a minimum of 20 marks out 
+of 60 marks in End Semester Examination for theory course.  
+● This will be implemented from the first year of B. Tech starting from Academic Year 
+2023-24 
+ 
+5. Description of Grades 
+EX Grade: An ‘EX’ grade stands for outstanding achievement. 
+EE Grade: The ‘EE’ grade stands for minimum passing grade. 
+The students may appear for the remedial examination for the subjects he/she failed for the 
+current semester of admission only and his/her performance will be awarded with EE grade 
+only. 
+If any of the students remain absent for the regular examination due to genuine reason and the 
+same will be verified and tested by the Dean (Academics) or committee constituted by the 
+University Authority. 
+FF Grade: The ‘FF’ grade denotes very poor performance, i.e. failure in a course due to poor 
+performance .The students who have been awarded ‘FF’ grade in a course in any semester 
+must repeat the subject in next semester. 
+ 
+6. Evaluation of Performance 
+a. Semester Grade Point Average (SGPA)  
+The performance of a student in a semester is indicated by Semester Grade Point Average 
+(SGPA) which is a weighted average of the grade points obtained in all the courses taken by 
+the student   in the   semester and scaled to a maximum of 10. (SGPI is to be calculated up to 
+two decimal places). A Semester Grade Point Average (SGPA) will be computed for each 
+semester as follows: 
+𝑆𝐺𝑃𝐴 =  [∑𝑛 𝑖=1 𝑐𝑖𝑔𝑖] [∑𝑛 𝑖=1 𝑐𝑖]  
+  Where 
+‘n’ is the number of subjects for the semester, 
+   ‘ci’ is the number of credits allotted to a particular subject, and 
+‘gi’ is the grade-points awarded to the student for the subject based on his 
+performance as per the above table. 
+SGPA will be rounded off to the second place of decimal and recorded as such. 
+b. Cumulative Grade Point Average (CGPA):  
+An up to date assessment of the overall performance of a student from the time he entered the 
+Institute is obtained by calculating Cumulative Grade Point Average (CGPA) of a student. The 
+CGPA is weighted average of the grade points obtained in all the courses registered by the 
+student since s/he entered the Institute. CGPA is also calculated at the end of every semester 
+(upto two decimal places).Starting from the first semester at the end of each semester (S), a 
+Cumulative Grade Point Average (CGPA) will be computed as follows: 
+𝐶𝐺𝑃𝐴 =  [∑𝑚 𝑖=1 𝑐𝑖𝑔𝑖] [∑𝑚 𝑖=1 𝑐𝑖]  
+Where, 
+‘m’ is the total number of subjects from the first semester onwards up to and including 
+the semester S, 
+‘ci’ is the number of credits allotted to a particular subject, and 
+
+
+===== PAGE 44 =====
+44 
+ 
+‘gi’ is the grade-points awarded to the student for the subject based on his/her 
+performance as per the above table. 
+CGPA will be rounded off to the second place of decimal and recorded as such. 
+7. Attendance Requirements:  
+a. All students must attend every lecture, tutorial and practical classes. 
+b. To account for approved leave of absence (eg. representing the Institute in sports, games 
+or athletics; placement activities; NCC/NSS activities; etc.) and/or any other such 
+contingencies like medical emergencies, etc., the attendance requirement shall be a 
+minimum of 75% of the classes actually conducted. If the student failed to maintain 75% 
+attendance, he/she will be detained for appearing the successive examination. The Dean 
+(Academics)/ Principal is permitted to give 10% concession for the genuine reasons as such 
+the case may be. In any case the student will not be permitted for appearing the examination 
+if the attendance is less than 65%.  
+c. The course instructor handling a course must finalize the attendance 3 calendar days before 
+the last day of classes in the current semester and communicate clearly to the students by 
+displaying prominently in the department and also in report writing to the head of the 
+department concerned.  
+d. The attendance records are to be maintained by the course instructor and he shall show it 
+to the student, if and when required. 
+ 
+8. Transfer of Credits: 
+The courses credited elsewhere, in Indian or foreign University/Institutions/ 
+Colleges/Swayam Courses by students during their study period at DBATU may count 
+towards the credit requirements for the award of degree. The guidelines for such transfer of 
+credits are as follows:  
+a. 20 % of the total credit will be considered for respective calculations.  
+b. Credits transferred will be considered for overall credits requirements of the 
+programme.  
+c. Credits transfer can be considered only for the course at same level i.e UG, PG etc.  
+d. A student must provide all details (original or attested authentic copies) such as course 
+contents, number of contact hours, course instructor /project guide and evaluation 
+system for the course for which he is requesting a credits transfer. He shall also provide 
+the approval or acceptance letter from the other side. These details will be evaluated 
+by the concerned Board of Studies before giving approval. The Board of Studies will 
+then decide the number of equivalent credits the student will get for such course(s) in 
+DBATU. The complete details will then be forwarded to Dean for approval.  
+e. A student has to get minimum passing grades/ marks for such courses for which the 
+credits transfers are to be made.  
+f. Credits transfers availed by a student shall be properly recorded on academic record(s) 
+of the student.  
+g. In exceptional cases, the students may opt for higher credits than the prescribed. 
+ 

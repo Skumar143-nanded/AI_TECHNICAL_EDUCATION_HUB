@@ -1,0 +1,28 @@
+# Environment secrets
+.env
+.env.*
+!.env.example
+/backend/.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Flutter / Dart
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+
+# Local database backups - keep private
+/backend/database/
+/backend/backup_before_syllabus.sql
+
+# User uploaded files - keep local
+/backend/uploads/
+
+# Python cache
+/backend/__pycache__/

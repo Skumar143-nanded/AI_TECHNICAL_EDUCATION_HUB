@@ -1,0 +1,1975 @@
+TITLE: Second Year Syllabus Electrical and Computer Engineering [wef 2025-2026]
+SOURCE: https://dbatu.ac.in/wp-content/uploads/2025/08/NEP-2020-B.Tech-Second-Year-Syllabus_Electrical_and-Computer-Engineering.pdf
+
+
+===== PAGE 1 =====
+DR. BABASAHEB AMBEDKAR TECHNOLOGICAL 
+UNIVERSITY, LONERE. 
+Dr. Babasaheb Ambedkar Technological University 
+(Established as a University of Technology in the State of Maharashtra) 
+(Under Maharashtra Act No. XXIX of 2014) 
+P.O. Lonere, Dist. Raigad, Pin 402 103, Maharashtra 
+Telephone and Fax. : 02140 -275142 
+www.dbatu.ac.in 
+ 
+ 
+ 
+National Education Policy (NEP) 2020 for the session 
+2025-26 
+For  
+Second Year B. Tech. Electrical and Computer Engineering 
+(Affiliation Institute) 
+With effect from the Academic Year 2025-2026 
+ 
+ 
+ 
+ 
+ 
+
+
+
+===== PAGE 2 =====
+ 
+DR. BABASAHEB AMBEDKAR TECHNOLOGICAL UNIVERSITY, LONERE. 
+B. Tech Electrical and Computer Engineering 
+ 
+ 
+A) PROGRAMME EDUCATIONAL OBJECTIVES (PEOs) 
+ 
+Programme Educational Objectives are the broad statements which describe in detail about 
+the career and professional accomplishments after significant years of graduation, which the 
+programme prepares the graduands to achieve. 
+ 
+Electrical and Computer Engineering 
+ 
+1) Graduates will succeed as Engineering Professionals in Industry or as Entrepreneurs in Electrical 
+and Computer Engineering and the related disciplines and exhibit an urge for innovation. 
+2) Graduates will be able to adapt to the advances in Technology by acquiring knowledge and skills 
+manifested through continuous learning and higher qualifications. 
+3) Graduates will be serving community as socially committed individuals, exhibiting professional 
+ethics in addressing the technical and engineering challenges. 
+ 
+B) PROGRAMME OUTCOMES (POs) 
+ 
+Programme Outcomes are the statements as stated by NBA that declare the knowledge, skills and 
+attitudes the students should have at the end of a four-year engineering programme in India. 
+ 
+ Engineering graduates will be able to: 
+ 
+1) Engineering knowledge: Apply the knowledge of mathematics, science, engineering 
+fundamentals, and an engineering specialization to the solution of complex engineering 
+problems. 
+ 
+2) Problem analysis: Identify, formulate, review research literature, and analyze complex 
+engineering problems reaching substantiated conclusions using first principles of mathematics, 
+natural sciences, and engineering sciences. 
+ 
+3) Design/development of solutions: Design solutions for complex engineering problems and 
+design system components or processes that meet the specified needs with appropriate 
+consideration for the public health and safety, and the cultural, societal, and environmental 
+considerations. 
+ 
+4) Conduct investigations of complex problems: Use research-based knowledge and research 
+methods including design of experiments, analysis and interpretation of data, and synthesis of the 
+information to provide valid conclusions. 
+ 
+5) Modern tool usage: Create, select, and apply appropriate techniques, resources, and modern 
+engineering and IT tools including prediction and modeling to complex engineering activities 
+with an understanding of the limitations. 
+ 
+6) The engineer and society: Apply reasoning informed by the contextual knowledge to assess 
+societal, health, safety, legal and cultural issues and the consequent responsibilities relevant to 
+the professional engineering practice. 
+
+
+===== PAGE 3 =====
+ 
+ 
+7) Environment and sustainability: Understand the impact of the professional engineering 
+solutions in societal and environmental contexts, and demonstrate the knowledge of, and need 
+for sustainable development. 
+ 
+8) Ethics: Apply ethical principles and commit to professional ethics and responsibilities and 
+norms of the engineering practice. 
+ 
+9) Individual and team work: Function effectively as an individual, and as a member or leader in 
+diverse teams, and in multidisciplinary settings. 
+ 
+10) Communication: Communicate effectively on complex engineering activities with the 
+engineering community and with society at large, such as, being able to comprehend and write 
+effective reports and design documentation, make effective presentations, and give and receive 
+clear instructions. 
+ 
+11) Project management and finance: Demonstrate knowledge and understanding of the 
+engineering and management principles and apply these to one‟s own work, as a member and 
+leader in a team, to manage projects and in multidisciplinary environments. 
+ 
+12) Life-long learning: Recognize the need for, and have the preparation and ability to engage in 
+independent and life-long learning in the broadest context of technological change. 
+ 
+C) PROGRAMME SPECIFIC OUTCOMES (PSOs) 
+ 
+Programme Specific Outcomes are the statements that assert what the graduands of a specific 
+engineering programme should be able to do. 
+ 
+ Electrical and Computer Engineering 
+ 
+1)     To apply the knowledge in Electrical Engineering and Computer Engineering for the design, 
+development testing and operation of Power and Energy Systems in the areas of Generation, 
+Transmission, Conversion, Distribution and Utilization systems. 
+ 
+2)     To apply the knowledge in Electrical Engineering and Computer Engineering for the design, 
+development and operation of Industrial systems in the areas of Automation, Control, Energy 
+Management and Economic operation. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 4 =====
+ 
+B. Tech Second Year Electrical and Computer Engineering 
+(Affiliation Institute) 
+ 
+ 
+SEMESTER III 
+ 
+Sr. 
+No. 
+ 
+Course Code 
+ 
+Course Title 
+Teaching 
+Scheme 
+Marking 
+Scheme  
+Total 
+Marks 
+ 
+ 
+CR 
+ 
+ 
+Category  
+L 
+ 
+T 
+ 
+P 
+ 
+CA 
+ 
+MSE 
+ 
+ESE 
+1 25AF1000BS301 Engineering Mathematics -III 3 0 0 20 20 60 100 3 BSC 
+2 25AF1926PC302 Electrical and Electronics Measurement 3 0 0 20 20 60 100 3 PCC 
+3 25AF1926PC303 Data Structure using CPP 3 0 0 20 20 60 100 3 PCC 
+4 25AF1926PC304L Electrical and Electronics Measurement Lab 0 0 2 60  40 100 1 PCC 
+5 25AFXXXEM05 Open Elective I 2 0 0 20 20 60 100 2 OE 
+6 25AF1926MD306 MDM Bucket* 2 0 0 20 20 60 100 2 MDM 
+7 25AF1000HM307 Innovation and Entrepreneurship 2 0 0 20 20 60 100 2 HSSM 
+8 25AF1000VE308A Life of Chhatrapati Shivaji Maharaj 1 0 0 50   50 1 VEC 
+9 25AF1926PCL309 Data Structure using CPP Lab 0 0 2 60  40 100 1 PCC 
+10 25AFUHVVE310 Universal Human value-II 3 0 0 20 20 60 100 3 VEC 
+11 25AF466CP311 Community Mini project / Field Project 0 0 4 60  40 100 2 CEP 
+Total 19 0 8    1050 23  
+ 
+NOTE: * Refer to Multidisciplinary Minor Bucket 
+ 
+BSC/ESC: Basic Science Course/ Engineering Science Course, PCC: Programme Core Course PEC: 
+Programme Elective Course, Multidisciplinary (OE): Open Elective Other than particular programme, 
+VSEC: Vocational and Skill Enhancement Course, HSSM: Humanities Social Science and 
+Management, IKS: Indian Knowledge System, HSSM- VEC: Value Education Course, CCA: Co- 
+curricular &amp; Extracurricular Activities NPTEL Course: Online NPTEL Course 
+ 
+ 
+
+
+===== PAGE 5 =====
+SEMESTER IV 
+Sr. 
+No. 
+ 
+Course Code 
+ 
+Course Title 
+Teaching 
+Scheme 
+Marking 
+Scheme 
+ 
+Total 
+Marks 
+ 
+CR 
+ 
+Category 
+L T P CA MSE ESE 
+1 25AF1926PC401 Network Theory 3 0 0 20 20 60 100 3 PCC 
+2 25AF1926PC402 Electrical Machines-I 3 0 0 20 20 60 100 3 PCC 
+3 25AF1926PC403 Computer Architecture and Operating System 3 0 0 20 20 60 100 3 PCC 
+4 25AF1926PCL404 Network Theory Lab 0 0 2 60  40 100 1 PCC 
+5 25AFXXXOEM05 Open Elective II 3 0 0 20 20 60 100 3 OE 
+6 25AF1926MD406 MDM Bucket* 2 0 0 20 20 60 100 2 MDM 
+7 25AF1COIVE407 Constitution of India 2 0 0 20 20 60 100 AU VEC 
+8 25AF1000VE408 Life of Bharat Ratna Dr. Babasaheb Ambedkar 1 0 0 50   50 1 VEC 
+9 25AF1000HM409 Patents and IPR 2 0 0 20 20 60 100 2 
+Entrep
+reneur
+ship 
+10 25AF1000IK410 
+Modern Indian 
+Language 
+A. Marathi 
+B. Hindi 
+C. Sanskrit 
+2 0 0 20 20 60 100 2 HSSM 
+11 25AF1926VS411 Electrical Installation and Estimation 2 0 0 20 20 60 100 2 VSEM 
+12 25AF1926PCL412 Electrical Machines-I Lab 0 0 2 60  40 100 1 PCC 
+13 25AF1926PCL413 Python Programming Lab 0 0 2 60  40 100 1 PCC 
+Total 23 0 6    1250 24  
+ 
+NOTE: * Refer to Multidisciplinary Minor Bucket 
+BSC/ESC: Basic Science Course/ Engineering Science Course, PCC: 
+Programme Core Course PEC: Programme Elective Course, Multidisciplinary (OE): Open 
+Elective Other than particular programme, VSEC: Vocational and Skill Enhancement 
+Course, HSSM: Humanities Social Science and Management, IKS: Indian Knowledge 
+System, HSSM- VEC: Value Education Course, CCA: Co- curricular &amp; 
+Extracurricular Activities NPTEL Course: Online NPTEL Course. 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 6 =====
+Semester III 
+25AF1000BS301            Engineering Mathematics -III 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+ Examination Scheme 
+Internal Assessment: 20 Marks  
+Mid- Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objectives:  
+1. To provide a firm grounding in the basic physics principles and concept to resolve many 
+Engineering and technological problems.  
+2. To understand and study the Physics principles behind the developments of engineering 
+materials. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Solve higher order linear differential equations using appropriate techniques for modelling 
+and analyzing electrical circuits. 
+CO2. Solve problems related to Fourier transform, Laplace transform and applications to 
+Communication systems and Signal processing. 
+CO3. Obtain Interpolating polynomials, numerically differentiate and integrate functions,   
+numerical solutions of differential equations using single step and multi-step iterative 
+methods used in modern scientific computing. 
+CO4. Perform vector differentiation and integration, analyze the vector fields and apply to 
+Electromagnetic fields. 
+CO5. Analyze conformal mappings, transformations and perform contour integration of 
+complex functions in the study of electrostatics and signal processing. 
+Unit Contents Hrs. 
+1 Laplace Transform  
+Definition – conditions for existence ; Transforms of elementary functions ; 
+Properties of Laplace transforms - Linearity property, first shifting property, second 
+shifting property, transforms of functions multiplied by tn , scale change property, 
+transforms of functions divided by t, transforms of integral of functions, transforms 
+of derivatives ; Evaluation of integrals by using Laplace transform ; Transforms of 
+some special functions- periodic function, Heaviside-unit step function, Dirac delta 
+function. 
+ 
+6 
+2   Inverse Laplace Transform 
+Introductory remarks; Inverse transforms of some elementary functions; General 
+methods of finding inverse transforms; Partial fraction method and Convolution 
+Theorem for finding inverse Laplace transforms; Applications to find the 
+solutions of linear differential equations and simultaneous linear differential 
+equations with constant coefficients. 
+ 
+ 
+6 
+3 Fourier Transform  
+Definitions – integral transforms; Fourier integral theorem (without proof) ; Fourier 
+sine and  cosine integrals ; Complex form of Fourier integrals ; Fourier sine and 
+cosine transforms; Properties of Fourier transforms; Parseval‟s identity for Fourier 
+ 
+6 
+
+
+===== PAGE 7 =====
+Transforms. 
+4 Partial Differential Equations and Their Applications 
+Formation of Partial differential equations by eliminating arbitrary constants and 
+functions; Equations solvable by direct integration; Linear equations of first order 
+(Lagrange‟s linear equations); Method of separation of variables – applications to 
+find solutions of one-dimensional heat flow equation, and one-dimensional wave 
+equation. 
+ 
+6 
+5 Functions of Complex Variables  
+Analytic functions; Cauchy- Riemann equations in Cartesian and polar forms; 
+Harmonic functions in Cartesian form; Cauchy‟s integral theorem; Cauchy‟s 
+integral formula; Residues; Cauchy‟s residue theorem (All theorems without 
+proofs). 
+ 
+ 
+6 
+ Text Books: 
+1. Higher Engineering Mathematics by B. S. Grewal, Khanna Publishers, New 
+Delhi. 
+2. Higher Engineering Mathematics by H. K. Das and Er. Rajnish Verma, S. 
+Chand & CO. Pvt. Ltd., New Delhi. 
+3. A course in Engineering Mathematics (Vol III) by Dr. B. B. Singh, Synergy 
+Knowledge ware, Mumbai. 
+4. Higher Engineering Mathematics by B. V. Ramana, Tata McGraw-Hill 
+Publications, New Delhi. 
+ 
+Reference Books: 
+1. Advanced Engineering Mathematics by Erwin Kreyszig, John Wiley & Sons, 
+NewYork. 
+2. A Text Book of Engineering Mathematics by PeterO‟Neil, Thomson Asia Pte 
+Ltd., Singapore. 
+3. Advanced Engineering Mathematics by C. R. Wylie & L. C. Barrett, Tata 
+Mcgraw-Hill Publishing Company Ltd., NewDelhi. 
+4. Integral Transforms and their Engineering Applications by Dr. B. B. Singh, 
+Synergy Knowledge ware, Mumbai. 
+5. Integral Transforms by I. N. Sneddon, Tata McGraw-Hill , NewYork. 
+ 
+ 
+ 
+  
+
+
+===== PAGE 8 =====
+25AF1926PC302     Electrical and Electronics Measurements 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 
+Marks Mid-Sem Exam: 
+20 Marks 
+End Sem Exam: 60 Marks 
+Course Objectives: 
+1. To understand the principles, construction, and applications of various analog and digital 
+measuring instruments used in electrical engineering. 
+2. To apply methods for measuring electrical parameters such as current, voltage, power, and 
+energy in single-phase and three-phase systems, with a focus on accuracy and error analysis 
+3. To gain proficiency in the use and analysis of DC and AC electrical bridges for the 
+measurement of resistance, inductance, and capacitance. 
+4. To explore the working principles, construction, and applications of transducers and sensors 
+used in industrial and automation systems. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. define and explain key measurement concepts like accuracy, sensitivity, and 
+reproducibility, and their impact on electrical measurements. 
+CO2. Competence in analyzing and using analog instruments, such as ammeters, voltmeters, and 
+wattmeters, for accurate current, voltage, and power measurements. 
+CO3. Proficiency in using electrical bridges (DC and AC) for resistance, inductance, and 
+capacitance measurement, with understanding of each method's limitations. 
+CO4. explain the construction, functioning, and error characteristics of instrument transformers 
+and their applications in high-voltage systems. 
+CO5. Skill in operating digital and electronic measurement instruments, including CRO, DSO, 
+and digital energy meters, and applying them to real-world scenarios like power 
+monitoring and AMR systems. 
+Unit Contents Hrs 
+ 
+ 
+ 
+1 
+Introduction: 
+Definitions- Accuracy, tolerance, sensitivity, reproducibility, absolute and 
+secondary measuring instruments, recording instruments. 
+Analog Ammeters and Voltmeters: 
+Permanent magnet Moving Coil (PMMC) & Moving Iron (MI) instruments: 
+construction, torque equation range extension, effect of temperature, 
+classification, errors, advantages, and disadvantages. (numerical) 
+ 
+ 
+ 
+7 
+ 
+ 
+ 
+2 
+Analog Wattmeter and Power Factor Meters: 
+Electrodynamometer type: wattmeter & power factor meter: construction, 
+working, torque equation, advantages and disadvantages; Measurement of active 
+and reactive power in single phase and in three phase with balanced loads. 
+(numerical) 
+Analog Energy Meter: Single phase induction type energy meters, 
+ construction, working, lag adjustments, errors; Maximum demand indicators. 
+ 
+ 
+ 
+7 
+
+
+===== PAGE 9 =====
+ 
+ 
+3 
+Electrical Bridges: 
+DC bridges: Wheatstone, Kelvin‟s, Kelvin‟s double bridge, Megger, Earth 
+resistance measurement, loss of charge method for measurement of high 
+resistance; 
+AC bridges: Maxwell‟s bridges, De-Sauty, Anderson, Schering, Wien; for 
+measurement of inductance and capacitance and their limitations. (numerical) 
+ 
+ 
+6 
+ 
+ 
+ 
+4 
+Instrument Transformers: 
+Construction, working, ratio error and phase errors, testing & applications of 
+current transformer and potential transformer. 
+Transducers: Thermistor, RTD, thermocouple, LVDT, strain gauge, 
+piezoelectric transducers, digital shaft encoders, tachometer, Hall Effect sensors. 
+ 
+ 
+ 
+6 
+ 
+5 
+Electronic Instruments: 
+Digital voltmeters, Dual trace and dual beam Cathode Ray Oscilloscopes 
+(CRO), measurement of voltage and frequency, Lissajous patterns, Digital 
+Storage Oscilloscope – sampling of waveforms for understanding the 
+functioning of DSO wave analyzers, harmonic distortion analyzer, LCR meter 
+and Q-meter 
+Smart Energy Meter: Digital energy meter design components; circuit diagram; 
+Digital meter software algorithm; meter working principle; 
+Automatic Meter Reading (AMR). 
+ 
+6 
+ Reference Books: 
+1. Electrical Measurements and Measuring Instruments, E.W. Golding, F.C. 
+Widdis, Reem Publications,2011. 
+2. Electronic Instrumentation and Measurements, H S Kalsi, McGraw Hill, 
+Fourth Edition, 2019 
+3. Introduction to Measurements and Instrumentation, Arun K. Ghosh, Fourth 
+Edition, Eastern Economy Edition, PHI Learning, 2012. 
+4. Dr. Shashikant Bakre, Electricity Metering in Easy Steps: An outline book on 
+smart energy meters for everyone, 2015. 
+5. Ndinechi, M. C., O. A. Ogungbenro, and K. C. Okafor. "Digital metering 
+system: a better alternative for electromechanical energy meter in Nigeria." 
+International Journal of Academic Research 3.5 (2011): 189-192. 
+6.  Sawhney   A.    K.,    Electrical    and    Electronic    Measurements    and 
+Instrumentation, Dhanpat Rai &Co.,2015 
+ 
+  
+
+
+===== PAGE 10 =====
+25AF1926PC303     Data Structure using CPP (BTECC304) 
+Teaching Scheme 
+Lectures Theory: 03 Hr / 
+Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objectives: 
+1. Understand the principles of Object Oriented Programming (OOP) and differentiate it 
+from Procedural Programming. 
+2. Develop programs using C++ features such as classes, objects, constructors, 
+destructors, and operator overloading. 
+3. Apply OOP concepts like inheritance, polymorphism, and virtual functions in 
+software development. 
+ 
+Course Outcome: 
+CO1: Apply object-oriented programming concepts to develop efficient and reusable 
+C++ applications. 
+CO2: Demonstrate the use of constructors, destructors, operator overloading, 
+inheritance, and polymorphism in solving real-world problems. 
+CO3: Analyze and evaluate algorithm efficiency in terms of time and space complexity. 
+CO4: Implement linear data structures like stacks, queues, and linked lists using 
+appropriate programming techniques. 
+CO5: Construct and traverse non-linear data structures such as trees and graphs for 
+solving complex problems. 
+ 
+Unit Contents Hrs. 
+ 
+ 
+ 
+1 
+ Introduction to Object Oriented Programming  
+Object Oriented Concepts (difference between POP and OOP, concepts of 
+OOP), Basics of C++- (Structure of C++ program, Input and output streams), 
+Dynamic Memory allocation (New and Delete), this pointer, Classes and 
+objects, Access modifiers. 
+ 
+ 
+ 
+7 
+ 
+ 
+ 
+2 
+ OOP and Introduction to Data Structure  
+Constructors and Destructors, Operator overloading, Inheritance,   
+Polymorphism, virtual function, characteristics of algorithm, program, linear and 
+non-linear data structure, Space Complexity, Time Complexity, Searching, 
+Sorting 
+ 
+ 
+ 
+7 
+ 
+ 
+3 
+Stacks and Queue  
+Introduction, stack and queue as ADT, representation and implementation of 
+stack and queue using sequential allocation, Application of stack for expression 
+evaluation and expression conversion 
+ 
+ 
+6 
+ 
+4 
+Linked list  
+Introduction, Terminologies, Types of Linked List-Single Double, Operations 
+on Single linked list 
+6 
+ 
+5 
+Trees and Graphs  
+Tree – Introduction, Terminologies, Types – General tree, Binary tree, Binary 
+ 
+6 
+
+
+===== PAGE 11 =====
+Search tree, Binary tree traversal, Graphs - Introduction, Terminologies, 
+representation of graphs using adjacency matrix 
+ Reference Books: 
+1. Weiss, “Data structures and algorithms analysis in C++,” Pearson 
+Edu., 4th Edition, 2013  
+2.E. Balagurusamy, “Object Oriented Programming with C++,” 
+McGraw-Hill Publications, 6 th Edition, 2013. 
+ 
+Reference Books: 
+ 1. S. Lipschutz, “Data Structures,” McGraw-Hill Publication, Revised 
+1st Edition, 2014.  
+2. Y. Langsm, M. Augenstin, A. Tanenbaum, “Data Structure using C 
+and C++,” Prentice Hall India Learning Private Limited, 2nd edition, 
+1998. 
+ 3. Horowitz and Sahani, “Fundamentals of Data Structures,” 
+Universities Press, 2nd Edition, 2008.  
+4. Robert Lafore, “Object Oriented Programming in C++,” Sams 
+Publishing, 4th Edition, 2001.  
+5. Dr. B. B. Meshram, “Object Oriented Paradigms with C++ Beginners 
+Guide for C and C++,” SPD Publication, 1st Edition, 2016. 
+ 6. Rajesh R. Shukla, “Object-Oriented Programming in C++,” Wiley 
+India Publication, 1stEditio,2008 7. Bjarne Stroustrup, “The C++ 
+Programming Language,” Addison-Wesley Publication, 4th Edition, 
+2013. 
+ 
+ 
+  
+
+
+===== PAGE 12 =====
+25AF1926PC304L Electrical and Electronics Measurement Lab 
+Teaching Scheme 
+Practical: 02 Hr / Week  
+Credit:01 
+ Examination Scheme 
+Internal Assessment: 60 Marks  
+End Sem Exam: 40 Marks 
+Unit Contents Hrs. 
+1 Extension of range of ammeter/voltmeter using shunt/series resistance and 
+calibration of the meter using standard ammeter/voltmeter. 
+2 
+2 Measurement of low/medium resistance using Kelvin‟s double bridge and 
+  Wheatstone‟s bridge. 
+ 
+2 
+3 Measurement of inductance and capacitance using Maxwell bridges. 2 
+4 Measurement of inductance using Anderson bridge. 2 
+5 Measurement of capacitance using Schering bridge.  
+2 
+6 Measurement of temperature using RTD and thermistor 2 
+7 Measurement of pressure and weight using piezoelectric transducer. 2 
+8 Measurement of displacement using LVDT & RVDT. 2 
+9 Measurement of active power in a balanced three phase system using two 
+wattmeter method. 
+2 
+10 Measurement of reactive power in a balanced three phase system using single 
+wattmeter method. 
+2 
+11 Determination of hysteresis loop of an iron ring specimen using DSO/CRO. 2 
+12 Calibration of single – phase energy meter by direct loading and phantom 
+loading at various power factors. 
+2 
+ References: 
+1. Golding E.W, Electrical Measurements & Measuring Instruments, 5th ed. Reem   
+publications, 2009. 
+2. Cotton. H, Advanced Electrical Technology, Wheeler Publications, 2011. 
+3. Suresh Kumar K.S Electric Circuit and Networks, Pearson education, 2009. 
+4. Cooper W.D, Modern Electronics Instrumentation, Prentice Hall of India, 1986  
+ 
+  
+
+
+===== PAGE 13 =====
+ 
+25AF1000HM307           Innovation and Entrepreneurship 
+Teaching Scheme 
+Lectures Theory: 02 Hr / Week  
+Credit:02 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective: 
+1. To cultivate an entrepreneurial mindset and leadership qualities through real-world 
+simulations, role-play, and industry case studies. 
+2. To develop skills in problem and customer identification using design thinking 
+principles, market analysis, and trend assessment. 
+3. To gain proficiency in solution design, prototyping, and iteration to create a strong 
+value proposition and align solutions with customer needs. 
+4. To understand and apply foundational business models, financial planning, and go-to-
+market strategies, including lean canvas and startup funding options. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Develop entrepreneurial mind-set and attributes  
+CO2. Apply process of problem-opportunity identification and feasibility assessment 
+through developing a macro perspective of the real market, industries, domains 
+and customers  
+CO3. Analyse Customer and Market segmentation, estimate Market size. 
+CO4. Initiate Solution design, Prototype for Proof of Concept. Understand MVP 
+development and validation techniques to determine Product-Market fit. 
+CO5. Craft initial Business and Revenue models, financial planning and pricing strategy 
+for profitability and financial feasibility of a venture. 
+Unit Contents Hrs. 
+ 
+1 
+Entrepreneurship Fundamentals & Context      
+Meaning and concept, attributes and mindset of entrepreneurial and 
+intrapreneurial leadership, role models in each and their role in economic 
+development. Gamified role plays based exploration aligned to one‟s short-
+term career aspiration and ambition. An understanding of how to build 
+entrepreneurial mindset, skillsets, attributes and networks while on campus. 
+Core Teaching Tool: Simulation, Game, Industry Case Studies 
+(Personalized for students – 16 industries to choose from), Venture Activity 
+ 
+6 
+ 
+2 
+Problem & Customer Identification     
+Understanding and analysing the macro-Problem and Industry perspective, 
+technological, socio-economic and urbanization trends and their implication 
+on new opportunities. Identifying passion, identifying and defining problem 
+using Design thinking principles. Analysing problem and validating with 
+the potential customer. Iterating problem-customer fit. Understanding 
+customer segmentation, creating and validating customer personas. 
+Competition and Industry trends mapping and assessing initial opportunity. 
+Core Teaching Tool: Several types of activities including: Class, game, Gen 
+AI, „Get out of the building‟ and Venture Activity. 
+ 
+6 
+
+
+===== PAGE 14 =====
+ 
+3 
+Solution design & Prototyping      
+Understanding Customer Jobs-to-be-done and crafting innovative solution 
+design to map to customer‟s needs and create a strong value proposition. 
+Developing Problem-solution fit in an iterative manner. Understanding 
+prototyping and MVP. Developing a feasibility prototype with 
+differentiating value, features and benefits. Initial testing for proof-of-
+concept and iterate on the prototype. Core Teaching Tool: Venture Activity, 
+nocode Innovation tools, Class activity 
+ 
+6 
+ 
+4 
+ 
+ 
+Opportunity Assessment and Sizing     
+Assess relative market position via competition analysis, sizing the market 
+and assess scope and potential scale of the opportunity. Core Teaching 
+Tool: Class and Venture Activity 
+ 
+6 
+ 
+5 
+Business & Financial Model, Go-to-Market Plan    
+Introduction to Business model and types, Lean approach, 9 block lean 
+canvas model, riskiest assumptions to Business models. Importance of 
+Build -Measure – Lean approach Business planning: components of 
+Business plan- Sales plan, People plan and financial plan, Financial 
+Planning: Types of costs, preparing a financial plan for profitability using 
+financial template, understanding basics of Unit economics and analysing 
+financial performance. Introduction to Marketing and Sales, Selecting the 
+Right Channel, creating digital presence, building customer acquisition 
+strategy. Choosing a form of business organization specific to your venture, 
+identifying sources of funds: Debt & Equity, Map the Start-up Lifecycle to 
+Funding Options. Core Teaching Tool: Founder Case Studies – Sama and 
+Securely Share; Class activity and discussions; Venture Activities 
+ 
+6 
+ Reference Books 
+01. Robert D. Hisrich, Michael P. Peters, Dean A. Shepherd, Sabyasachi 
+Sinha (2020). Entrepreneurship, Mc. GrawHill, 11th Edition. 
+02. Ries, E. (2011). The Lean Startup: How Today's Entrepreneurs Use 
+Continuous Innovation to Create Radically Successful Businesses. 
+Crown Business. 
+03. Osterwalder, A., & Pigneur, Y. (2010). Business Model Generation: A 
+Handbook for Visionaries, Game Changers, and Challengers. John 
+Wiley & Sons 
+04. Chowdhry Ajay, (2023) Just Aspire: Notes on Technology, 
+Entrepreneurship and the Future. 
+05. Simon Sinek (2011) Start With Why, Penguin Books limited 
+06. Brown Tim (2019) Change by Design Revised & Updated: How 
+Design Thinking Transforms Organizations and Inspires Innovation, 
+Harper Business 
+07. Namita Thapar (2022) The Dolphin and the Shark: Stories on 
+Entrepreneurship, Penguin Books Limited 
+ 
+
+
+===== PAGE 15 =====
+08. Collins Jim, Porras Jerry, (2004) Built to Last: Successful Habits of 
+Visionary Companies 
+09. Burlington Bo, (2016) Small Giants: Companies That Choose to Be 
+Great Instead of Big 
+10. Saras D. Sarasvathy, (2008) Effectuation: Elements of Entrepreneurial 
+Expertise, Elgar Publishing Ltd 
+ 
+  
+
+
+===== PAGE 16 =====
+25AF1926PCL309                  Data Structure using CPP Lab 
+Teaching Scheme 
+Practical: 02 Hr / Week  
+Credit:01 
+Examination Scheme  
+Internal Assessment: 60 Marks  
+End Sem Exam: 40 Marks 
+Unit Contents Hrs. 
+1 Programs on class and array of objects.  2 
+2 Programs on Inheritance and Polymorphism. 2 
+3 Programs on Dynamic Memory Management. 2 
+4 Programs on function overloading, pointer to object. 2 
+5 Write a program to implement stack using arrays (with all operations). 2 
+6  Write a program to implement queue using arrays (with all operations). 2 
+7 Write a program to implement linear search. 2 
+8 Write a program to implement binary search. 2 
+9 Write a program to implement Insertion sort, Merge sort, Quick sort. 2 
+10 Write a program to implement Bubble sort, Selection sort. 2 
+11 Write a program to perform operations on singly linked list. 2 
+12 Write a program to evaluate a given postfix expression using stacks. 2 
+13 
+Write a program to convert a given infix expression to postfix form using 
+stacks. 2 
+  
+
+
+===== PAGE 17 =====
+ 25AFUHVVE310                        Universal Human Value-II 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+ Course Objective:  
+1. To understand the concept of value education and explore self-awareness as a 
+foundation for continuous happiness and prosperity. 
+2. To promote harmony within oneself and between the self and the body, fostering self-
+regulation and holistic well-being. 
+3. To develop an understanding of harmonious relationships in the family and society, 
+based on trust, respect, and universal values. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Students will demonstrate an understanding of value education and its role in achieving 
+happiness, prosperity, and self-exploration. 
+CO2. Students will be able to differentiate between the needs of the self and the body and 
+develop strategies for achieving harmony and self-regulation. 
+CO3. Students will understand the importance of trust, respect, and values in human 
+relationships, fostering harmony within the family and society. 
+CO4. Students will recognize the interconnectedness of nature, society, and existence, 
+promoting a holistic approach to life and mutual fulfillment. 
+CO5. Students will apply ethical principles in professional settings, utilizing humanistic 
+education and strategies for transitioning to a value-based life and profession. 
+Unit Contents Hrs. 
+ 
+ 
+ 
+ 
+1 
+Introduction to Value Education 
+- Understanding Value Education 
+- Self-exploration as the Process for Value Education 
+- Continuous Happiness and Prosperity – the Basic Human Aspirations 
+- Right Understanding, Relationship and Physical Facility 
+- Happiness and Prosperity – Current Scenario 
+- Method to Fulfil the Basic Human Aspirations 
+6 
+ 
+ 
+ 
+ 
+2 
+Harmony in the Human Being 
+- Understanding Human being as the Co-existence of the Self and the Body 
+- Distinguishing between the Needs of the Self and the Body 
+- The Body as an Instrument of the Self 
+- Understanding Harmony in the Self 
+- Harmony of the Self with the Body 
+- Programme to Ensure self-regulation and Health 
+6 
+ 
+ 
+ 
+ 
+3 
+Harmony in the Family and Society 
+- Harmony in the Family – the Basic Unit of Human Interaction 
+- Values in Human-to-Human Relationship 
+- „Trust' – the Foundational Value in Relationship 
+- 'Respect' – as the Right Evaluation 
+- Understanding Harmony in the Society 
+- Vision for the Universal Human Order 
+7 
+
+
+===== PAGE 18 =====
+  
+ 
+ 
+4 
+Harmony in the Nature (Existence) 
+- Understanding Harmony in the Nature 
+- Interconnectedness, self-regulation and Mutual Fulfilment among the Four 
+Orders of Nature 
+- Realizing Existence as Co-existence at All Levels 
+- The Holistic Perception of Harmony in Existence 
+7 
+ 
+ 
+ 
+ 
+ 
+5 
+Implications of the Holistic Understanding – a Look at Professional Ethics 
+- Natural Acceptance of Human Values 
+- Definitiveness of (Ethical) Human Conduct 
+- A Basis for Humanistic Education, Humanistic Constitution and Universal 
+Human Order 
+- Competence in Professional Ethics 
+- Holistic Technologies, Production Systems and Management Models- 
+Typical Case Studies 
+- Strategies for Transition towards Value-based Life and Profession 
+7 
+ Text Book and Teachers Manual: 
+The Textbook 
+1) A Foundation Course in Human Values and Professional Ethics, R R 
+Gaur, R Asthana, G P Bagaria,2nd Revised Edition, Excel Books, New 
+Delhi, 2019. ISBN 978-93-87034-47- 
+2) The Teacher‟s ManualTeachers‟ Manual for A Foundation Course in 
+Human Values and Professional Ethics, R R Gaur, R Asthana, G P 
+Bagaria, 
+3) 2nd Revised Edition, Excel Books, New Delhi, 2019. ISBN 978- 93-
+87034-53-2 
+Reference Books 
+1. Jeevan Vidya: Ek Parichaya, A Nagaraj, Jeevan Vidya Prakashan,   
+Amarkantak, 1999. 
+2. Human Values, A.N. Tripathi, New Age Intl. Publishers, New Delhi, 2004. 
+3. The Story of Stuff (Book). 
+4. The Story of My Experiments with Truth - by Mohandas K.Gandhi 
+5. Small is Beautiful - E. F Schumacher. 
+6. Slow is Beautiful - Cecile Andrews 
+7. Economy of Permanence - J C Kumarappa 
+8. Bharat Mein Angreji Raj - PanditSunderlal 
+9. Rediscovering India - by Dharampal 
+10. Hind Swaraj or Indian Home Rule - by Mohandas K. Gandhi 
+11. India Wins Freedom - Maulana Abdul Kalam Azad 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 19 =====
+Semester IV 
+25AF1926PC401                     Network Theory 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objectives: 
+1. Understand and apply fundamental network topology concepts using graph theory 
+and matrix representations. 
+2. Analyze electrical circuits with network theorems and transient responses to various 
+inputs in time and frequency domains. 
+3. Examine three-phase systems, resonance behavior, and power calculations in 
+balanced and unbalanced circuits. 
+4. Design and analyze basic filters, exploring low-pass, high-pass, band-pass, and band-
+stop filters with elementary synthesis techniques. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Understand the concepts of basic circuit laws, mesh and Nodal analysis of circuits and 
+circuit theorems. 
+CO2. Apply the knowledge of basic circuit law to simplify the networks using network 
+theorems. 
+CO3. Solve circuit problems using Laplace transform. 
+CO4. Calculate frequency response of filter, and various parameters of two port networks. 
+Analyze the transient, steady state and resonating behavior of circuits. 
+ 
+Unit Contents Hrs. 
+ 
+1 
+ 
+ 
+Network Topology: 
+Graph Theory, Incidence Matrix, and Fundamental Loop Matrix, and 
+Fundamental Cut set Matrix, Mesh and Nodal Analysis, Star-Delta 
+Transformation, source transformation, Duality. 
+7 
+ 
+ 
+ 
+2 
+Network Theorems: 
+Superposition, Thevenin's, Norton's, Maximum power transfer. 
+Tellengen's Theorem (AC and DC). Time and Frequency domain analysis 
+of circuits for step, ramp, exponential and damped exponential inputs. 
+ 
+ 
+ 
+7 
+ 
+ 
+3 
+Transient Analysis: 
+Review of ordinary linear non-homogeneous first and second order 
+differential equations with constant coefficients. Transient analysis of de 
+circuits by classical method for unit step input only. Behaviour of circuit 
+elements under switching action. Evaluation of initial conditions, 
+software 
+based simulation studies. 
+ 
+ 
+6 
+ 
+4 
+Three Phase System and Resonance: 
+Introduction to Balanced and Unbalanced Three phase systems, Analysis of 
+three phase systems, calculation of real and reactive powers. Resonant 
+Circuits: Analysis of simple series RLC and parallel RLC circuits 
+ 
+6 
+
+
+===== PAGE 20 =====
+under 
+resonances. Resonant frequency, Bandwidth, and Quality factor at 
+resonance. 
+ 
+5 
+Three Phase System and Resonance: 
+Introduction to Balanced and Unbalanced Three phase systems, Analysis 
+of three phase systems, calculation of real and reactive powers. Resonant 
+Circuits: Analysis of simple series RLC and parallel RLC circuits 
+under 
+ resonances. Resonant frequency, Bandwidth, and Quality factor at  
+resonance. 
+Elements of Filter Design: 
+Low-Pass, high pass, band-pass and band stop filters; Butter worth and 
+Chebyshev approximations; Design of 1st order and 2nd order low-
+pass filters; Elementary synthesis techniques. 
+ 
+6 
+ Reference: 
+1. Alexander and Sadiku, Electric Circuits, McGraw Hill Education, M. E. 
+Van Valkenburg, Network Analysis, Prentice Hall,. 
+2. K.V.V. Publishing Murthy and M.S.Kamath,  Basic Circuit 
+Analysis, Jaico, 
+3. Mac.E Van Valkenburg, “Network Analysis”, 
+4. Franklin Fa-Kun. Kuo, “Network Analysis & Synthesis”, John Wiley 
+& Sons. Mac.E Van Valkenburg, “Network Synthesis,” 
+ 
+ 
+  
+
+
+===== PAGE 21 =====
+25AF1926PC402         Electrical Machine I 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 
+Marks Mid-Sem Exam: 20 
+Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. Understand the construction, operating principles, and efficiency of single and three-phase 
+transformers under different load conditions. 
+2. Analyze the characteristics, testing methods, and performance standards for transformers 
+and DC machines. 
+3. Explore the design, operation, and troubleshooting of various types of DC machines, 
+including special-purpose motors. 
+4. Apply Indian Standard specifications for testing, operation, and maintenance of 
+transformers and DC machines. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Identify transformer, dc machine and three phase and single phase induction motors. 
+CO2. Evaluate and analyze the steady state parameters, operating characteristics and 
+performance of transformers and dc machine 
+CO3. Analyze starting, speed control methods of dc and induction machines 
+CO4. Analyze and apply the energy conversion principles to rotating machines. 
+CO5. Select a suitable SRM, stepper motor, PMDC motor 
+Unit Contents Hrs. 
+ 
+ 
+1 
+Single Phase Transformers: 
+Single-phase Transformer-EMF equation, equivalent circuit refer to either sides, 
+transformer on different loads, pharos diagram, voltage regulation, losses, 
+efficiency, maximum efficiency, energy efficiency, performance characteristics, 
+auto transformers, variable frequency transformer, voltage & 
+current transformers, welding transformers, pulse transformer Numerical 
+ 
+ 
+7 
+ 
+2 
+Three Phase Transformers: 
+Construction, working principle, connections, factors affecting the choice of 
+connection, voltage pharos diagram, vector groups, open delta or V-V connection, 
+performance characteristics. 
+ 
+7 
+ 
+ 
+3 
+Applications, Standards and Troubleshooting of Transformers: Applications 
+of various transformers, Scott connections, auto transformers, troubleshooting of 
+various transformers and, study of relevant Indian Standard Specifications, 
+transformer cooling, parallel operation of transformer, testing of transformer, three 
+winding transformers, on load tap changing of 
+transformers 
+ 
+ 
+7 
+
+
+===== PAGE 22 =====
+ 
+ 
+4 
+D.C. Machine: 
+Construction details, working principle, back EMF, generated EMF, methods of 
+excitation, types of DC Machines, armature reaction, effect of armature reaction, 
+commutation, magnetizing and demagnetizing ampere turns, torque            equation, 
+speed equation, characteristics of DC generator and motor Numerical 
+ 
+ 
+6 
+ 
+ 
+5 
+Testing of DC Machine: 
+break test, Swinburne test, Hopkinson's test, losses and efficiency, condition for 
+maximum efficiency, types of starters, speed control and braking methods of DC 
+Motors, Numerical 
+Trouble Shooting of DC Machines and Special purpose machines: 
+Various equipment's used to diagnose fault, troubleshooting of various DC motors 
+and study of relevant Indian Standard. Permanent Magnet DC Motor (PMDC), 
+Brushless DC Motor (BLDC), Steeper Motor, Servo Motor, SRM, Universal 
+motor 
+ 
+ 
+7 
+  References: 
+1. Nasser Syed, “Electrical Machines and Transformers”, A New York, 
+Macmillon 1984. 
+2. Leinsdorf A. S., “Principles of DC Machines”, 6th Edition, McGraw Hill Book 
+Company 1959. 
+3. P. C. Sen., “Principles of Electric Machines and Power Electronics”, 2nd 
+edition, John Wiley and Sons Inc., 1997. 
+4. M. G. Say, “Alternating Current Machines”, 5th edition, Low price edition, 
+ELBS, Reprinted 1994 
+5. Bhag S. Guru and Huseyin R. Hiziroglu, “Electric Machinery and 
+Transformers”, 3rd Indian edition, Oxford University Press, Reprint 2014. 
+Text Books: 
+1. D. P. Kothari and I. J. Nagrath, “Electric Machines”, Tata Mc Graw Hill 
+Publication, 4th edition 2010, Reprint 2012. 
+2. P. S. Bimbhra: Electrical Machinery – Khanna Publishers, 7th edition, 
+2011. 
+ 
+  
+
+
+===== PAGE 23 =====
+25AF1926PC403         Computer Architecture and Operating System 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:03 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objectives: 
+1. Understand the fundamentals of control systems, including open and closed-loop 
+systems. 
+2. Learn system modeling, transfer functions, and stability analysis techniques. 
+3. Apply state-space analysis and frequency domain methods for system evaluation. 
+ 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1: Explain open-loop and closed-loop control systems with real-world applications. 
+CO2: Derive transfer functions for mechanical and electrical systems. 
+CO3: Apply block diagram algebra and signal flow graph techniques. 
+CO4: Analyze system stability using Routh-Hurwitz, Bode plots, and Nyquist criteria. 
+CO5: Implement state variable analysis for system controllability and observability. 
+ 
+Unit Contents Hrs. 
+1 
+Introduction, Arithmetic and Instruction Sets. 
+Introduction: Concept of computer organization and architecture, 
+Fundamental unit, Computer function and interconnection, CPU structure 
+and function. Computer Arithmetic: The arithmetic and logic Unit, Integer 
+representation, Floating point representation, Introduction of arithmetic co-
+processor. Instruction Sets: Characteristics, Types of operands, Types of 
+operations, Assembly language, Addressing modes, Instruction format, 
+Types of instruction, Instruction execution, Machine state and processor 
+status, Structure of program, Introduction to RISC and CISC architecture. 
+ 
+ 
+ 
+10 
+ 
+ 
+ 
+2 
+Control Unit & Input/ Output Organization 
+Control Unit: Control unit operation: Micro-operations, Control of the 
+processor, Hardwired implementation, Micro-programmed Control Unit, 
+Basic concepts, Micro-instruction sequencing, Micro-instruction 
+execution, Applications of micro-programming. Input/ Output 
+Organization: External devices, I/O module, Programmed I/O, Interrupt 
+driven I/ O, Direct memory access, I/O channels and processors, External 
+interface. Instruction pipe-lining: Concepts. Parallel processing: Multiple 
+processor organization, Symmetric multiprocessor. Memory Organization: 
+Internal Memory: Semiconductor main memory, Advanced DRAM 
+organization, Virtual memory systems and cache memory systems. 
+External Memory: Organization and characteristics of magnetic disk, 
+Magnetic tape, Optical memory, RAID, Memory controllers. 
+ 
+ 
+ 
+7 
+ 
+ 
+3 
+Introduction OS & Processes and CPU Scheduling 
+Introduction and Operating system structures: Definition, Types of 
+Operating system, Real Time operating system, System Components- 
+System Services, Systems Calls, System Programs, System structure. 
+Virtual Machines, Processes and CPU Scheduling: Process Concept, 
+Process Scheduling, Operation on process, Cooperating processes. 
+ 
+ 
+6 
+
+
+===== PAGE 24 =====
+Threads, Interprocess Communication, Scheduling criteria, scheduling 
+Algorithms, Multiple-Processor Scheduling, Scheduling Algorithms and 
+performance evaluation. 
+ 
+4 
+Process Synchronization & Deadlocks  
+Process Synchronization: The critical-section problem, Critical regions, 
+Synchronization Hardware, Semaphores, Classical Problems of 
+synchronization. Deadlocks: Systems Model, Deadlock characterization, 
+Methods for handling Deadlocks, Deadlock Prevention, Deadlock 
+Avoidance, Deadlock Detection, Recovery from Deadlock, Combined 
+approach to deadlock Handling. 
+ 
+6 
+5 
+ Memory Management  
+Memory Management: Basic concept, Logical and Physical address map, 
+Memory allocation: Continuous Memory Allocation, Fixed and variable 
+partition, Internal and external fragmentation and compaction, Paging: 
+Principle of operation, Page allocation – Hardware support for paging, 
+Protection and sharing, Disadvantages of paging. Virtual Memory: Basics 
+of Virtual Memory ––Page fault, Working Set, Dirty page/Dirty bit – 
+Demand paging, Page Replacement algorithms: Optimal, First in First Out 
+(FIFO), Second Chance (SC), Not recently used (NRU) and Least 
+Recently used (LRU). 
+ 
+6 
+ Text Books: 
+1. William Stalling, Computer Organization and Architecture: Designing for 
+Performance, Prentice Hall Publication, 8th Edition, 2009. 
+2. Hayes, Computer Architecture and Organization, McGraw-Hill Publication, 
+3rd Ed., 2012. 
+3. Zaky, Computer Organization, McGraw-Hill Publication, 5th Edition, 2011. 
+4. Andrew S. Tanenbaum, Modern Operating System, PHI Publication, 4th 
+Edition, 2015. 
+Reference Books: 
+1. Hennessy and Patterson, Computer Architecture: A Quantitative Approach, 
+Morgan and Kaufman Publication, 4th Edition, 2007. 
+2. Morris Mano, Computer System Architecture, Pearson Education India, 3rd 
+Edition, 2007. 
+3. Mostafa Abd-El-Barr, Hesham El-Rewini, Fundamentals of Computer 
+Organization and Architecture, Wiley Publication, 1st Edition, 2004. 
+ 
+ 
+  
+
+
+===== PAGE 25 =====
+25AF1926PCL404   Network Theory Lab 
+Teaching Scheme 
+Practical: 02Hr / Week  
+Credit:01 
+Examination Scheme  
+Internal Assessment: 60 Marks  
+End Sem Exam: 40 Marks 
+Expt. No Title of Experiment Hrs. 
+1 Verification of Thevenin‟s Theorem 2 
+2 Verification of Superposition Theorem 2 
+3 Verification of Nortan‟s Theorem 2 
+4 Verification of Maximum power Transfer Theorem 2 
+5 Determination of Transient Response of current in RL, RC, and RLC 
+circuit with step input. 
+2 
+6 Determination of frequency Response of current RLC circuit sinusoidal 
+input 
+2 
+7 Verification of Kirchhoff‟s Current & Voltage Law 2 
+8 Determination of Driving point and Transfer Function of two port 
+ladder network and verify with theoretical values 
+2 
+  
+
+
+===== PAGE 26 =====
+25AF1COIVE407                  Constitution of India 
+Teaching Scheme 
+Lectures Theory: 02 Hr / Week  
+Credit: Audit 
+Examination Scheme  
+Internal Assessment: 50  
+End Sem Exam: 50 Marks 
+Course Objective:  
+1. Understand the foundational aspects of the Indian Constitution, including its historical 
+context, key features, and amendment procedures. 
+2. Analyze the structure, powers, and functions of the Union and State Executives, 
+Legislatures, and Judiciary in India. 
+3. Examine the Indian legal system, including sources of law, court hierarchy, arbitration, and 
+essential laws related to contracts and torts. 
+4. Explore intellectual property laws, the Right to Information Act, e-governance, and the role 
+of engineers in governance and industrial development. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Identify and explore the basic features and modalities about Indian constitution. 
+CO2. Differentiate and relate the functioning of Indian parliamentary system at the center and 
+state level. 
+CO3. Differentiate different aspects of Indian Legal System and its related bodies. 
+CO4. Discover and apply different laws and regulations related to engineering practices. 
+CO5. Correlate role of engineers with different organizations and governance models. 
+ 
+Unit Contents Hrs. 
+ 
+1 
+Introduction and Basic Information about Indian Constitution: 
+Meaning of the constitution law and constitutionalism, Historical Background of 
+the Constituent Assembly, Government of India Act of 1935 and Indian 
+Independence Act of 1947,Enforcement of the Constitution, Indian Constitution 
+and its Salient Features, The Preamble of the Constitution, Fundamental Rights, 
+Fundamental Duties, Directive Principles of State Policy, Parliamentary System, 
+Federal System, Centre-State Relations, Amendment of the Constitutional 
+Powers and Procedure, The historical perspectives of the constitutional 
+amendments in India, Emergency Provisions: National Emergency, President 
+Rule, Financial Emergency, and Local Self Government – Constitutional 
+Scheme in India. 
+ 
+ 
+6 
+ 
+ 
+2 
+Union Executive and State Executive:                                      
+Powers of Indian Parliament Functions of Rajya Sabha, Functions of Lok Sabha, 
+Powers and Functions of the President, Comparison of powers of Indian 
+President with the United States, Powers and Functions of the Prime Minister, 
+Judiciary – The Independence of the Supreme Court, Appointment of Judges, 
+Judicial Review, Public Interest Litigation, Judicial Activism, LokPal, Lok 
+Ayukta, The Lokpal and Lok ayuktas Act 2013, State Executives – Powers and 
+Functions of the Governor, Powers and Functions of the Chief Minister, 
+Functions of State Cabinet, Functions of State Legislature, Functions of High 
+Court and Subordinate Courts. 
+ 
+ 
+6 
+
+
+===== PAGE 27 =====
+ 
+3 
+Introduction and Basic Information about Legal System:                                          
+The Legal System: Sources of Law and the Court Structure: Enacted law -Acts of 
+Parliament are of primary legislation, Common Law or Case law, Principles taken 
+from decisions of judges constitute binding legal rules. The Court System in India 
+and Foreign Courtiers (District Court, District Consumer Forum, Tribunals, High 
+Courts, Supreme Court). Arbitration: As an alternative to resolving disputes in the 
+normal courts, parties who are in dispute can agree that this will instead be referred 
+to arbitration. Contract law, Tort, Law at workplace 
+ 
+6 
+ 
+ 
+ 
+4 
+Intellectual Property Laws and Regulation to Information:  
+Intellectual Property Laws- Introduction, Legal Aspects of Patents, Filing of 
+Patent Applications, Rights from Patents, Infringement of Patents, Copyright and 
+its Ownership, Infringement of Copyright, Civil Remedies for Infringement, 
+Regulation to Information- Introduction, Right to Information Act, 2005, 
+Information Technology Act, 2000, Electronic Governance, Secure Electronic 
+Records and Digital Signatures, Digital Signature Certificates, Cyber Regulations 
+Appellate Tribunal, Offences, Limitations of the Information Technology Act. 
+ 
+ 
+ 
+6 
+ 
+ 
+5 
+Business Organizations and E-Governance:                                                                           
+Sole Traders, Partnerships: Companies: The Company‟s Act: Introduction, 
+Formation of a Company, Memorandum of Association, Articles of Association, 
+Prospectus, Shares, Directors, General Meetings and Proceedings, Auditor, 
+Winding up. E-Governance and role of engineers in E-Governance, Need for 
+reformed engineering serving at the Union and State level, Role of I.T. 
+professionals in Judiciary, Problem of Alienation and Secessionism in few states 
+creating hurdles in Industrial development. 
+ 
+ 
+6 
+ References: 
+1. Brij Kishore Sharma: Introduction to the Indian Constitution, PHI, New Delhi, 
+latest edition.  
+2. Granville Austin: The Indian Constitution: Cornerstone of a Nation. 1966, Oxford 
+Clarendon Press.  
+3. Subhash C. Kashyap: Our Constitution: An Introduction to India‟s Constitution 
+and constitutional Law, NBT, 2018.  
+4. PM Bakshi: The Constitution of India, Latest Edition, Universal Law Publishing.  
+5. V.K. Ahuja: Law Relating to Intellectual Property Rights (2007)  
+6. Suresh T. Viswanathan: The Indian Cyber Laws, Bharat Law House, New Delhi‐
+88  
+7. P. Narayan: Intellectual Property Law, Eastern Law House, New Delhi  
+8. Prabudh Ganguli: Gearing up for Patents: The Indian Scenario, Orient Longman.  
+9. BL Wadehra: Patents, Trademarks, Designs and Geological Indications.Universal 
+Law Publishing - LexisNexis.  
+10. Intellectual Property Rights: Law and Practice, Module III by ICSI (only relevant 
+sections)  
+11. Executive programme study material Company Law, Module II, by ICSI (The 
+Institute of Companies Secretaries of India) (Only relevant sections i.e., Study 1, 4 
+and 36). 
+https://www.icsi.edu/media/webmodules/publications/Company%20Law.pdf 
+12. Handbook on e-Governance Project Lifecycle, Department of Electronics & 
+ 
+
+
+===== PAGE 28 =====
+Information Technology, Government of India, 
+https://www.meity.gov.in/writereaddata/files/eGovernance_Project_Lifecycle_Par
+ticipant_Handbook-5Day_CourseV1_20412.pdf 
+ 
+25AF1000HM409                    Patents and IPR 
+
+
+===== PAGE 29 =====
+Teaching Scheme 
+Lectures Theory: 02Hr / Week  
+Credit:02 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. Understand the fundamentals of patents, designs, and copyrights and the patent 
+classification system in India. 
+2. Analyze the scope of patent rights, including licensing, technology transfer, and the 
+use of patent databases. 
+3. Explore the evolution, significance, and administration of intellectual property 
+rights (IPR) in India and internationally. 
+4. Examine recent developments in IPR across biological systems, software, and 
+traditional knowledge through case studies. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Demonstrate proficiency in patent categorization and practical patent procedures. 
+CO2. Utilize patent databases effectively. 
+CO3. Grasp the significance of IPR and its historical context. 
+CO4. Stay updated on the latest IPR developments, especially in biological systems and 
+computer software 
+CO5. Apply acquired knowledge and problem-solving skills to real-world cases related to 
+patents and IPR 
+Unit Contents Hrs. 
+ 
+ 
+1 
+Patents                                                                                                         
+ Designs, Trade and Copyright, Classification of patents in India, 
+Categories of Patent, Special Patents, Patent document, Granting of patent, 
+Rights of a patent, Patent Searching, Patent Drafting, filing of a patent, 
+different layers of the international patent system, Utility models 
+ 
+ 
+5 
+2 
+Patent Rights                                                                                             
+Scope of Patent Rights. Licensing and transfer of technology. Patent 
+information and databases. Geographical Indications. 
+4 
+3 
+Overview of Intellectual Property                                                            
+Introduction of IPR, Need for intellectual property right (IPR), IPR in India – 
+Genesis and Development IPR in abroad. 
+4 
+ 
+4 
+New Developments in IPR                                                                         
+Administration of Patent System. New developments in IPR; IPR of 
+Biological Systems, Computer Software etc. Traditional knowledge, Case 
+Studies 
+ 
+4 
+ 
+5 
+Case studies:                                                                                               
+ Case studies related to patents and IPR 
+ 
+4 
+ TEXT/REFERENCE BOOKS: 
+1. Feroz Ali, The Law of Patents, LexisNexis 
+2. Ronald D. Slusky, Invention Analysis and Claiming – A Patent 
+Lawyer‟s Guide, Second Edition, American Bar Association, 2012. 
+3. Feroz Ali, The Touchstone Effect – The Impact of Pre-grant 
+Opposition on Patents, LexisNexis, 2009. 
+ 
+
+
+===== PAGE 30 =====
+  
+
+
+===== PAGE 31 =====
+ 
+25AF1000IK410A   Modern Indian Language (उपयोवजत मराठी/ व्यावहाररक मराठी) 
+Teaching Scheme 
+Lectures Theory: 02Hr / Week  
+Credit:02 
+Examination Scheme  
+Internal Assessment: 20 
+Marks Mid-Sem Exam: 
+20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. मराठी भाषेचा ऐततहातसक प्रवास, ततच्या तनतममतीतील संस्कृ त, प्राकृ त आतण अपभ्रशं भाषांचा प्रभाव 
+समजनू घेणे.  
+2.  मराठी लेखनाचेतनयम, व्याकरण व शद् धु लेखन यांची अचकू  ता आत्मसात करणे. 
+3. समजनशील आतण औपचाररक लेखन कौशल्येतवकतसत करणे.  
+4. भाषांतर तत्त्वे, प्रमतया आतण सांस्कृ ततक संदमभयांचा तवचार करून मराठीतनू इग्रं जी आतण इग्रं जीतनू 
+मराठी भाषांतर करण्याचेकौशल्य प्राप्त करणे. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. तवद्याथी मराठी भाषेच्या ऐततहातसक प्रवासाची समज वाढवतील आतण ततच्या तवकासातील 
+टप्पेस्पष्टपणे सांगूशकतील.  
+CO2. शद् धु व प्रमाणबद्ध लेखन करण्याची क्षमता प्राप्त होईल.  
+CO3. तवतवध प्रकारच्या लेखन शैली आत्मसात करून सजृ नशील, तवश्लेषणात्मक आतण औपचाररक लेखन 
+करू शकतील. 
+CO4. अचकू , स्पष्ट आतण भातषक-सांस्कृ ततक दृतष्टकोनातनू योग्य भाषांतर करू शकतील. 
+CO5. व्यावसातयक आतण सातहतत्यक भाषांतरात प्रावीण्य तमळवूशकतील. 
+Unit Contents Hrs. 
+ 
+ 
+1 
+मराठीचा उगम आणि णिकास 
+ मराठीचा उगम आणि णिकास 
+ मराठी भाषेिर संत परंपरेचा प्रभाि- ज्ञानेश्वर, तुकाराम, नामदेि आणि एकनाथ 
+यांच्या रचनांचा अभ्यास 
+ मराठीत बखरी लेखन ि इणतहासदर्शन. 
+ आधुणनक मराठी आणि सुधारिा चळिळी- टिळक, फु ले, आणि आगरकर यांचे 
+योगदान 
+ 
+ 
+5 
+2 स्िातंत्र्यानंतरची मराठी भाषा  महाराष्ट्र राज्य णनर्ममती ि मराठीचा अणधकृ त दर्ाश 
+ णिणर्िल युगातील मराठी भाषा ब्लॉग, सोर्ल मीणिया आणि ई-साणहत्य. 
+ मराठी भाषा संरक्षिासाठी उपाययोर्ना 
+ णर्क्षिव्यिस्थेतील मराठीचा िापर 
+ र्ागणतक स्तरािर मराठी भाषेचा प्रभाि, 
+4 
+
+
+===== PAGE 32 =====
+3 मराठी लेखनाचे णनयम आणि व्याकरि  संणध 
+ िाक्यप्रकार (णिधानाथी िाक्य, प्रश्नाथी िाक्य, आज्ञाथी िाक्य इ.) 
+ णिरामणचन्हे आणि त्याचे उपयोग 
+ र्ुद्धलेखन 
+ समानाथी र्ब्द (पयाशयिाची र्ब्द), णिरुद्धाथी र्ब्द 
+4 
+ 
+4 
+लेखन कौशल्य 
+लेखन कौर्ल्याचा पररचय- लेखन कौर्ल्याचेमहत्त्ि आति आिश्यकता 
+ पत्रलेखन 
+ तनबंध लेखन 
+ ित्तृ लेखन (ित्तृ पत्रीय लेखन) 
+ इततित्तृ लेखन 
+ सारांर् लेखन 
+ 
+4 
+ 
+5 
+भाषांतर (मराठीतून इंग्रर्ी अणि इंग्रर्ीतून मराठी) 
+ भाषांतराचा मूलभूत पटरचय- भाषांतराची व्याख्या आणि स्िरूप, महत्त्ि आणि 
+उपयोग, भाषांतराचे प्रकार इ.  
+ पाटरभाणषक र्ब्दािली 
+ मराठीतून इग्रर्ी आणि इंग्रर्ीतून मराठी भाषांतर, 
+ 
+4 
+ TEXT/REFERENCE BOOKS: 
+1. प्रर्ासणनक लेखन, भाषा संचालनालय, महाराष्ट्र र्ासन, मुंबई १९६६ 
+2. सुगम मराठी व्याकरि ि लेखन - मो.रा. िाळबे 
+3. "अनुिाद णसद्धांत आणि प्रयोग" िॉ. भालचंद्र नेमािे (लोकिाक्य गृह 
+प्रकार्न) 
+4. मराठी भाषा आणि साणहत्याचा इणतहास णि. का. रार्िािे प्रकार्क 
+रार्िािे संर्ोधन मंिल, धुळे 
+5. भाषांतर णसद्धांत आणि प्रयोग िॉ अर्ोक के ळकर प्रकार्क लोकिाङ्गय 
+गृह, मुंबई 
+ 
+ 
+  
+
+
+===== PAGE 33 =====
+25AF1000IK410B   Modern Indian Language (सामान्य  हहदी  / व्यावहाररक  हहदी) 
+Teaching Scheme 
+Lectures Theory: 02Hr / Week  
+Credit:02 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. हहदी भाषा के  उद्भि, णिकास और ऐणतहाणसक प्रिृणत्तयों को समझाना। 
+2. हहदी व्याकरि और लेखन कौर्ल में दक्षता प्रदान करना। 
+3. प्रर्ासन, णर्क्षा और संचार में हहदी के  व्यािहाटरक उपयोग को स्पष्ट करना। 
+4. अनुिाद कौर्ल णिकणसत करना, णर्ससे तकनीकी एिं व्यािसाणयक संचार सुगम हो। 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. णिद्याथी हहदी भाषा के  ऐणतहाणसक और आधुणनक णिकास को समझेंगे। 
+CO2. हहदी व्याकरि और लेखन के  णनयमों में दक्षता प्राप्त करेंगे। 
+CO3. व्यािसाणयक, प्रर्ासणनक और तकनीकी लेखन में हहदी का प्रयोग कर सकें गे। 
+CO4. अनुिाद के  णसद्धांतों को सीखकर अंग्रेर्ी और हहदी के  बीच प्रभािी अनुिाद कर सकें गे। 
+Unit Contents Hrs. 
+ 
+ 
+1 
+हहदी भाषा का उद्भि और स्रोत 
+ हहदी भाषा की उत्पणत्त और स्िरूप 
+ संस्कृ त, प्राकृ त और अपभ्रंर् से हहदी का णिकास 
+ हहदी की प्रमुख बोणलयााँ (ब्रर्, अिधी, खडी बोली, भोर्पुरी, रार्स्थानी 
+आदद) 
+ हहदी पर फारसी, अरबी और अंग्रेजी भाषाओं का प्रभाि 
+ 
+ 
+5 
+2 स्िातंत्र्योत्तर काल में हहदी भाषा  प्रर्ासन, णर्क्षा और संचार माध्यमों में हहदी की भूणमका 
+ रार्भाषा के  रूप में हहदी संिैधाणनक णस्थणत और व्यािहाटरक उपयोग  
+ हहदी का िैणश्वक णिस्तार और णिणर्िल माध्यमों में हहदी की उपणस्थणत 
+ प्रर्ासन और संचार माध्यमों में हहदी 
+4 
+3 हहदी भाषा लेखन के  णनयम और व्याकरि  ििशमाला 
+ र्ब्द-भेद 
+ संणध 
+ िाक्य रचना 
+ ितशनी 
+ उपसगश, प्रत्यय और र्ब्द णनमाशि की प्रदिया 
+ णिराम णचन्हों का प्रयोग 
+ पयाशयिाची र्ब्द 
+ णिलोम र्ब्द 
+4 
+ 
+4 
+लेखन कौर्ल 
+ पत्र लेखन 
+ प्रणतिेदन (टरपोिश) लेखन 
+ 
+4 
+
+
+===== PAGE 34 =====
+ 
+ 
+  
+ णिज्ञणम, नोटिस और पटरपत्र लेखन 
+ णनबंध लेखन 
+ सार लेखन 
+ 
+5 
+अनुिाद (अंग्रेर्ी से हहदी और हहदी से अंग्रेर्ी) 
+ अनुिाद: णसद्धांत और परंपरा 
+ अनुिाद: क्षेत्र, प्रकार 
+ पाटरभाणषक र्ब्दािली 
+ अंग्रेर्ी से हहदी और हहदी से अंग्रेर्ी अनुिाद 
+ 
+4 
+ TEXT/REFERENCE BOOKS: 
+"हहदी भाषा का उद्भि और णिकास िॉ. हरीर्चंद्र िमाश 
+(लोकभारती प्रकार्न) 
+"हहदी भाषा का इणतहास िॉ. रामणिलास र्माश (रार्कमल 
+प्रकार्न) 
+"भारत में रार्भाषा हहदी" िॉ णिसनराि प्रसाद (भारतीय रार्भाषा 
+पटरषद) 
+"हहदी व्याकरि और रचना” िॉ. हरीर्चंद्र िमाश (लोकभारती 
+प्रकार्न) 
+ हहदी लेखन कौर्ल िॉ. रमेर् गुप्ता (साणहत्य भिन) 
+"अनुबाद णिज्ञान और णसद्धांत िॉ. ओमप्रकार् (रार्कमल प्रकार्न) 
+ 
+
+
+===== PAGE 35 =====
+ 
+  
+25AF1000IK410C Modern Indian Language (संस्कृ त) 
+Teaching Scheme 
+Lectures Theory: 02Hr / Week  
+Credit:02 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objective:  
+1. संस्कृ त भाषेचा ऐणतहाणसक प्रिास 
+2. संस्कृ त लेखनाचे णनयम, व्याकरि आत्मसात करिे. 
+3. दैनंददन संिादासाठी लागिारे काही र्ब्द यांचा अभ्यास करिे. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. णिद्याथी संस्कृ त भाषेच्या ऐणतहाणसक प्रिासाची समर् िाढितील आणि णतच्या णिकासातील 
+िप्पे स्पष्टपिे सांगू र्कतील. 
+CO2. र्ुद्ध ि प्रमािबद्ध लेखन करण्याची क्षमता प्राप्त होईल. 
+CO3. णिणिध प्रकारच्या लेखन र्ैली आत्मसात करून लेखन करू र्कतील. 
+CO4. अचूक, स्पष्ट आणि भाणषक-सांस्कृ णतक दृणष्टकोनातून योग्य भाषांतर करू र्कतील. 
+Unit Contents Hrs. 
+ 
+ 
+1 
+Introduction to Sanskrit  
+ Importance and history of Sanskrit  
+ Sanskrit alphabets (Varnamala)  
+ Swaras (Vowels)  
+ Vyanjanas (Consonants)  
+ Pronunciation and script (Devanagari) 
+ 
+ 
+5 
+2 Basic Grammar   Nouns, pronouns, Grammatical numbers, Grammatical genders, 
+Grammatical person  
+ Verbs, Tenses, Sandhi (Combination of letters)  
+ Karaka (Case system) – Nominative, Accusative, Instrumental, etc. 
+ Vibhakti (Declensions of nouns and pronouns)  
+ Linga (Gender: Masculine, Feminine, Neuter)  
+ Vakya Rachana (Sentence construction) 
+4 
+3 
+Simple Vocabulary and Sentence Formation  
+ Basic words and their meanings (nature, family, animals, objects, etc.)  
+ Greetings and basic conversational phrases  
+ Formation of simple sentences 
+4 
+ 
+4 
+Selected Sanskrit Shlokas and Subhashitas  
+ Recitation and meaning of simple verses from Bhagavad Gita, 
+Hitopadesha, or Panchatantra  
+ Common proverbs (Subhashitas) 
+ 
+4 
+ 
+5 
+Reading and Writing Practice 
+ Reading simple Sanskrit texts  
+ Writing small paragraphs in Sanskrit 
+ 
+4 
+
+
+===== PAGE 36 =====
+25AF1926VS411              Electrical Installation and Estimation 
+Teaching Scheme 
+Lectures Theory: 03 Hr / Week  
+Credit:02 
+Examination Scheme  
+Internal Assessment: 20 Marks 
+Mid-Sem Exam: 20 Marks 
+End Sem Exam: 60 Marks 
+Course Objectives: 
+1. Determine conductor sizes for internal wiring, overhead lines, and underground cables 
+considering voltage drop and load requirements. 
+2. Prepare accurate estimates for material quantities and labor costs in electrical wiring 
+and understand specifications for common accessories. 
+3. Understand contracting principles, including tendering, purchasing, and supplier 
+selection processes within electrical installations. Analyze components of electrical 
+distribution systems and evaluate wiring systems' design, safety, and installation 
+requirements. 
+Course Outcome: 
+After completion of this course, students will be able to: 
+CO1. Emphasize the estimating and costing aspects of all electrical equipment, installation and 
+designs to analyze the cost Aviability.  
+CO2. Exposure to design and estimation of wiring, design of overhead and underground 
+distribution lines, substations and illuminations design.  
+CO3. These techniques should help the students to successfully estimate costing of the 
+products/projects that are part of our everyday usage.  
+CO4. a basic knowledge on methods and types of estimation and its merits and  
+CO5. demeritsTo prepare the schedule of materials with specifications and estimates for 
+different types of electrical installations. 
+ 
+Unit Contents Hrs. 
+1 
+Estimating and Determination of conductor size for internal wiring, HT and 
+LT Overhead Lines and Underground Cables: Various steps to form an 
+estimate, Price catalogue, Schedule of labour rates, Schedule of rates and 
+estimating data, Conductor size, calculations for internal domestic wiring, 
+Permissible voltage drops for lighting and industrial load, simple 
+numerical, Conductor size calculation for underground cables: General 
+considerations, Simple numerical, Conductor size calculations for 
+overhead lines with 
+A.C.S.R. conductors, simple numerical 
+ 
+ 
+ 
+7 
+2 
+Preparation of estimate of quantity of material required for wiring of a 
+house (typical plan of house including electric layout is to be given). 
+Drawing of electrical circuit for such electrification. Specification for 
+accessories like AC energy meter, main switch, Tumbler switch, Electric 
+heater, Fluorescent tube, 
+Chokes for tubes, starters, bulbs, and Insulation tapes. 
+ 
+ 
+ 
+7 
+
+
+===== PAGE 37 =====
+3 
+Principles of Contracting: Purchasing techniques, Spot quotations, Floating 
+limited enquiry, Typical example of quotation form, preparation of 
+comparative statement, Analysis of comparative statement, Tenders types 
+(Single tender, Open tender), Earnest money, Security deposit, Various 
+steps involved in complete purchase, Typical order formats, various criteria 
+for selecting the supplier, General considerations in order form, Procedures 
+to be followed for submitting the tenders & quotations. Purchase 
+Department, Objective, activities, duties and functions, purchase 
+organization, Centralized and decentralized purchasing, relative advantages 
+and disadvantages, Applications. 
+ 
+ 
+6 
+ 
+4 
+Study of different types of components in electrical distribution system: 
+Cables: Classification, general construction, types of cables, jointing of 
+cables, measurement of insulation resistance, Insulators: Requirements, 
+materials used, types (Pin, Suspension, Strain, Stay) Substation: Different 
+types, classification, design consideration, various symbols, complete 
+arrangement of substation (Single and double bus bar), key diagrams for 
+typical substations. 
+ 
+6 
+ 
+5 
+Wiring systems: general, Fire performance of wiring systems, External 
+inﬂuences Mechanical damage: general, concealed and buried cables, 
+Building design considerations, Solar radiation, Proximity to other 
+services: general, Proximity of electrical wiring systems to other electrical 
+systems, Proximity of electrical wiring systems to communications cables, 
+Proximity of electrical wiring systems to nonelectrical systems, Methods 
+of installation of cables General, Current- carrying capacities, cross-
+sectional area of conductors and conductor operating temperatures, 
+Voltage drop, Grouping. Resistances of copper conductors, Electrical 
+connections, Cable supports and cable management. 
+ 
+7 
+  
+ References: 
+1. Electrical Design Estimating and Costing, K.B. Raina, S.K. 
+Bhattacharya, New Age International Publisher. 
+2. Design of Electrical Installations, Dr. V.K. Jain, Dr. Amitabh Bajaj, 
+University Science Press. 
+3. Electricity pricing Engineering Principles and Methodologies, Lawrence 
+J. Vogt, P.E., CRC Press. 
+4. Guide for Electrical Layout in residential buildings, Indian Standard 
+Institution, IS:4648‐1968 
+5. Electrical Installation buildings Indian Standard Institution, IS:2032. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 38 =====
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+25AF1926PCL412 Electrical Machine I Lab 
+Teaching Scheme 
+Practical: 02 Hr / Week  
+Credit:01 
+Examination Scheme  
+Internal Assessment: 60 Marks  
+End Sem Exam: 40 Marks 
+Sr.No Name of Experiment Hrs. 
+ 
+1 
+To perform open circuit (OC) and short circuit (SC) test on single 
+phase transformer to estimate its core loss, copper loss and equivalent 
+circuit parameters. 
+ 
+2 
+ 
+2 
+To perform direct load test on single phase and three phase 
+transformer to btain its % efficiency and % voltage regulation at various 
+loading conditions. 
+ 
+2 
+ 
+3 
+Parallel operation of two single-phase transformers to study their load 
+sharing under various operating conditions. 
+ 
+2 
+4 To perform open delta (V-V) connection of identical two single-
+phase transformers to obtain three phase transformation. 
+2 
+5 Verification of Scott-connection of two single-phase transformers to 
+obtain 2 phase to 3 phase transformation. 
+2 
+ 
+6 
+Verification and analysis of no Load current waveform of single 
+phase transformer. 
+ 
+2 
+ Separation of transformer core loss into eddy current loss and hysteresis 
+loss. 
+2 
+ 
+7 
+Determination of magnetization, external and internal characteristics of a 
+DC shunt generator. 
+ 
+2 
+ 
+8 
+Determination of efficiency of a dc shunt or compound generator at 
+various loading conditions. 
+ 
+2 
+ 
+9 
+Speed control of a separately dc Shunt motor by- (i) armature voltage 
+control and (ii) Field current control method. 
+ 
+2 
+ 
+10 
+Direct load test on separately excited dc shunt motor to obtain it‟s on 
+load Efficiency. 
+ 
+2 
+ 
+11 
+Estimation of efficiency of a dc shunt or compound machine by 
+performing Swinburne‟s test. 
+ 
+2 
+  
+
+
+===== PAGE 39 =====
+ 25AF1926PCL413      Python Programming Lab 
+Teaching Scheme 
+Practical: 02Hr / Week  
+Credit:01 
+Examination Scheme  
+Internal Assessment: 60 Marks  
+External Assessment: 40 Marks 
+Expt. No Title of Experiment Hrs. 
+1 Program to calculate area of triangle, rectangle, circle. 2 
+2 Program to find the union of two lists. 2 
+3 Program to find the intersection of two lists. 2 
+4 Program to remove the ―i‖ th occurrence of the given word in a list where 
+words repeat. 
+2 
+5 Program to count the occurrences of each word in a given string sentence. 2 
+6 Program to check if a substring is present in a given string. 2 
+7 Program to map two lists into a dictionary. 2 
+8 Program to count the frequency of words appearing in a string using a 
+dictionary. 
+2 
+9 Program to create a dictionary with key as first character and value as words 
+starting with that character. 
+2 
+10 Program to find the length of a list using recursion. 2 
+11 Compute the diameter, circumference, and volume of a sphere using class 2 
+12 Program to read a file and capitalize the first letter of every word in the file. 2 
+ 
+ 

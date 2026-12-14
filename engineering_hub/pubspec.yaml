@@ -1,0 +1,31 @@
+
+name: engineering_hub
+description: Gramin AI Engineering Hub
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+dependencies:
+  flutter:
+    sdk: flutter
+
+  http: ^1.2.2
+  url_launcher: ^6.3.2
+  cupertino_icons: ^1.0.8
+  file_picker: ^13.6.1
+  flutter_code_editor: ^0.3.5
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/videos/

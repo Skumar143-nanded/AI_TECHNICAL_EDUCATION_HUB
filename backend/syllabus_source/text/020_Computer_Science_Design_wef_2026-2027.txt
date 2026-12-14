@@ -1,0 +1,4222 @@
+TITLE: Computer Science & Design [wef 2026-2027]
+SOURCE: https://dbatu.ac.in/wp-content/uploads/2026/09/CSD_Affiliated_NEP_Third_Year_Syllabus.pdf
+
+
+===== PAGE 1 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+B. Tech. in Computer Science and Design Syllabus 
+In aligned with National Education Policy 2020 
+Effective from 2025 - 2026 
+(Second and Third Year) 
+ 
+(Affiliated Colleges) 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Engineering 
+Dr. Babasaheb Ambedkar Technological University, Lonere - 402103 
+www.cse.dbatu.ac.in 
+ 
+Department of Computer Science and Design                                                                                                                1 
+
+
+
+===== PAGE 2 =====
+Dr. Babasaheb Ambedkar Technological University 
+B.Tech in Computer Engineering and Allied Programs 
+Course Curriculum Aligned with National Education Policy 2020 
+(Effective from Academic Year 2024 - 2025) 
+First Semester 
+ 
+Course 
+Category 
+Course  
+Code Course Name 
+Weekly 
+Hours 
+Examination 
+Scheme Credit 
+L P CA MSE ESE 
+BSC 24AF1000BS101  Engineering Mathematics - I 3 - 20 20 60 3 
+BSC 24AF1CHEBS102  Engineering  Chemistry 3 - 20 20 60 3 
+BSC 24AF1CHEBS103L  Engineering  Chemistry Lab - 2 60 - 40* 1 
+ESC  24AF1EMES104  Engineering Mechanics  3 - 20 20 60 3 
+ESC  24AF1EMES105L  Engineering Mechanics Lab - 2 60 - 40* 1 
+ESC  24AF1000ES106  Programming for Problem Solving  2 - 20 20 60 2 
+ESC  24AF1000ES107L  Programming for Problem Solving Lab - 2 60 - 40* 1 
+VSEC 24AF1000VS108L  Workshop Practices  - 4 60 - 40* 2 
+AEC-01 24AF1000VS109  Communication Skills 2 - 20 20 60 2 
+AEC-01 24AF1000VS110L  Communication Skills Lab  - 2 60 - 40* 1 
+CC  24AF1000CC111 
+A. Yoga Education  
+B. NSS-I  
+C. NCC  
+1 2 60 - 40† 2 
+Total 14 14 460 100 540 21 
+ 
+*Practical/Oral evaluation of 40 marks at the end of the semester.  
+†Presentation/Oral evaluation of 40 marks at the end of the semester.  
+Department of Computer Science and Design                                                                                                                2 
+
+
+===== PAGE 3 =====
+Dr. Babasaheb Ambedkar Technological University 
+B.Tech in Computer Engineering and Allied Programs 
+Course Curriculum Aligned with National Education Policy 2020 
+(Effective from Academic Year 2024 - 2025) 
+Second Semester 
+ 
+Course 
+Category 
+Course  
+Code Course Name 
+Weekly 
+Hours 
+Examination 
+Scheme Credit 
+L P CA MSE ESE 
+BSC 24AF1000BS201  Engineering Mathematics - II 3 - 20 20 60 3 
+BSC 24AF2PHYBS202 Engineering Physics  3 - 20 20 60 3 
+BSC 24AF2PHYBS203L  Engineering Physics Lab - 2 60 - 40* 1 
+ESC  24AF2EGRES204 Engineering Graphics 2 - 20 20 60 2 
+ESC  24AF2EGRES205L  Engineering Graphics Lab - 2 60 - 40* 1 
+ESC  24AF1000ES206 Basic Electrical and Electronics Engineering  3 - 20 20 60 3 
+ESC  24AF1000ES207L  Basic Electrical and Electronics Engineering Lab - 2 60 - 40* 1 
+ESC  24AF2CMEES208  Basic Civil and Mechanical Engineering  3 - 20 20 60 3 
+BSC 24AF1EEEES209  Energy and Environmental Engineering  2 - 20 20 60 AU 
+IKS 24AF1000IK210  IKS Bucket#  2 - 20 20 60 2 
+VSEC  24AF1000VS211  Design Thinking  2 - 20 20 60 2 
+CC  24AF1000CC212  
+A. Integrated Personality 
+Development 
+B. NSS-II 
+C. Health and Wellness  
+1 2 60 - 40† 2 
+ Total 21 08 510 100 540 23 
+ 
+*Practical/Oral evaluation of 40 marks at the end of the semester.  
+†Presentation/Oral evaluation of 40 marks at the end of the semester.  
+# Refer to the University website for the subjects under IKS bucket  
+ 
+Note: Students can complete online courses of 40% of total credits through online platform 
+NPTEL/SWAYAM/Sector Skill council of India and other online platforms identified by the University time 
+to time. At least 80% contents of the NPTEL/SWAYAM/Sector Skill council of India course should match 
+with syllabus contents of the subject prescribed by the university.  
+ 
+Exit Option I: After completion of first year in engineering  
+Qualifier for One Year UG Certificate  
+Students opting for this option, should undergo the well-defined training/internship of 4-6 weeks which is 
+equivalent to 4 Credits (120hrs) in the appropriate /relevant industry or organization.  
+Department of Computer Science and Design                                                                                                                3 
+
+
+===== PAGE 4 =====
+Dr. Babasaheb Ambedkar Technological University 
+B.Tech in Computer Science and Design 
+Course Curriculum Aligned with National Education Policy 2020 
+(Effective from Academic Year 2025 - 2026) 
+Third Semester 
+ 
+Course 
+Category 
+Course  
+Code Course Name 
+Weekly 
+Hours 
+Examination 
+Scheme Credit 
+L P CA MSE ESE 
+BSC 25AF2000BS301 Engineering Mathematics-III 3 - 20 20 60 3 
+PCC1 25AF1257PC302 Fundamentals of Data Structures   3 - 20 20 60 3 
+PCC2 25AF1245PC303 Discrete Mathematics 3 - 20 20 60 3 
+PCC3 25AF1257PC304 Computer Graphics 2 - 20 20 60 2 
+OE 25AF1XXXOEM05X Any Course from the Open Elective Bucket 2 - 20 20 60 2 
+MDM 25AF1257MD306 MDM Bucket* - - 20 20 60 - 
+PCC Lab 25AF1257PCL307 Fundamentals of Data Structures Laboratory - 2 60 - 40 1 
+VEC 25AF1000VE308A Life of Chhatrapati Shivaji Maharaj 1 - 50 - - 1 
+PCC Lab 25AF1257PCL309 Computer Graphics Laboratory - 2 60 - 40 1 
+VSEC 25AF1000VE310 UHV - II 3 - 20 20 60 3 
+ Total 17 4 310 140 500 19 
+ 
+Course Type and Acronyms used 
+1. Basic Science Course (BSC) 
+2. Engineering Science Course (ESC) 
+3. Program Core Course (PCC) 
+4. Vocational Skill Enhancement Course (VSEC) 
+5. Co-curricular Course (CC) 
+6. Ability Enhancement Course (AEC)  
+7. Indian Knowledge System (IKS)  
+L - Lecture,  
+P / PR - Practical,  
+CA - Continuous Assessment,  
+TH - Theory,  
+MSE - Mid Semester Examination,  
+ESE - End Semester Examination, 
+CR - Credit 
+ 
+Department of Computer Science and Design                                                                                                                4 
+
+
+===== PAGE 5 =====
+Dr. Babasaheb Ambedkar Technological University 
+B.Tech in Computer Science and Design 
+Course Curriculum Aligned with National Education Policy 2020 
+(Effective from Academic Year 2025 - 2026) 
+Fourth Semester 
+ 
+Course 
+Category Course Code Course Name 
+Weekly 
+Hours 
+Examination 
+Scheme Credit 
+L P CA MSE ESE 
+PCC1 25AF1245PC401 Design and Analysis of Algorithms 3 - 20 20 60 3 
+PCC2 25AF1245PC402 Computer Architecture and Organization 3 - 20 20 60 3 
+PCC3 25AF1245PC403 Probability and Statistics 3 - 20 20 60 3 
+HSSM 25AF1257AE404 Operating Systems 3 - 20 20 60 3 
+Open 
+Elective 25AF1XXXOEM05X Any Course from the Open Elective Bucket 2 - 20 20 60 2 
+MDM 25AF1257MD406 MDM Bucket* - - 20 20 60 - 
+VSEC 25AF1COIVE407 Constitution of India 2 - 50 - - Audit 
+VSEC 25AF1000VE408B Life of Bharat Ratna Dr. Babasaheb Ambedkar  1 - 50 - - 1 
+PCC Lab 25AF1245PC409 Design and Analysis of Algorithms Laboratory - 2 60 - 40 1 
+AEC 25AF1000AE410 
+Modern Indian Languages 
+A) Marathi 
+B) Hindi 
+C) Sanskrit 
+2 - 20 20 60 2 
+PCC Lab 25AF1257PCL411 Object-Oriented Modelling Laboratory 1 2 60 - 40 2 
+PCC Lab 25AF1257PCL412 Operating Systems Laboratory - 2 60 - 40 1 
+Total 20 6 420 140 540 21 
+ Exit Requirements for Certificate Program 
+VSEC 25AF1245VE414 Full Stack Development Project - 16 60 - 40 8 
+ 
+Course Type and  Acronyms used 
+1. Basic Science Course (BSC) 
+2. Engineering Science Course (ESC) 
+3. Program Core Course (PCC) 
+4. Vocational Skill Enhancement Course (VSEC) 
+5. Co-curricular Course (CC) 
+6. Ability Enhancement Course (AEC) 
+8. Indian Knowledge System (IKS)  
+ 
+ 
+L - Lecture, TH - Theory, 
+P / PR - Practical,  
+CA - Continuous Assessment, 
+MSE - Mid Semester Examination,  
+ESE - End Semester Examination, 
+CR - Credit. 
+Department of Computer Science and Design                                                                                                                5 
+
+
+===== PAGE 6 =====
+Dr. Babasaheb Ambedkar Technological University 
+Third Year in B.Tech in Computer Science and Design 
+Course Curriculum Aligned with National Education Policy 2020 
+(Effective from Academic Year 2026 - 2027) 
+Fifth Semester 
+ 
+Course 
+Category Course Code Course Name 
+Weekly 
+Hours 
+Examination 
+Scheme Credit 
+L P CA MSE ESE 
+PCC1 26AF1245PC501 Machine Learning 3 - 20 20 60 3 
+PCC2 26AF1245PC502 Theory of Computations 3 - 20 20 60 3 
+PCC3 26AF1257PC503 Software Engineering and Project Management 3 - 20 20 60 3 
+PCC4 26AF1257PC504 Database  System Design 3 - 20 20 60 3 
+Open 
+Elective 25AF1XXXOEM05X Open Elective Bucket 2 - 20 20 60 2 
+MDM 26AF1257MD506 MDM Bucket* - - 20 20 60 - 
+PEC 26AF1257PE507 
+Elective I: 
+A. Pattern Recognition 
+B. Data Mining and 
+Warehousing 
+C. Internet of Things 
+3 - 20 20 60 3 
+PCC Lab 26AF1257PCL508 Machine Learning Laboratory - 2 60 - 40 1 
+PCC Lab 26AF1257PCL509 Full Stack Development (SE Lab) 1 2 60 - 40 2 
+PCC Lab 26AF1257PCL509 Database System Design Laboratory - 2 60 - 40 1 
+AEC 26AF1257AE510 Seminar - 2 60 - 40 1 
+Total 18 8 380 140 580 22 
+ 
+ 
+Course Type and  Acronyms used 
+1. Basic Science Course (BSC) 
+2. Engineering Science Course (ESC) 
+3. Program Core Course (PCC) 
+4. Vocational Skill Enhancement Course (VSEC) 
+5. Co-curricular Course (CC) 
+6. Ability Enhancement Course (AEC)  
+7. Indian Knowledge System (IKS)  
+L - Lecture,  
+P / PR - Practical,  
+CA - Continuous Assessment, TH - Theory,  
+MSE - Mid Semester Examination,  
+ESE - End Semester Examination, 
+CR - Credit 
+ 
+Department of Computer Science and Design                                                                                                                6 
+
+
+===== PAGE 7 =====
+Dr. Babasaheb Ambedkar Technological University 
+Third Year in B.Tech in Computer Science and Design 
+Course Curriculum Aligned with National Education Policy 2020 
+(Effective from Academic Year 2026 - 2027) 
+Sixth Semester 
+ 
+Course 
+Category Course Code Course Name 
+Weekly 
+Hours 
+Examination 
+Scheme Credit 
+L P CA MSE ESE 
+PCC1 26AF1245PC601 Compiler Design 3 - 20 20 60 3 
+PCC2 26AF1257PC602 Computer Networks 3 - 20 20 60 3 
+PCC3 26AF1257PC603 Information Security and Privacy  3 - 20 20 60 3 
+PEC 26AF1257PE604 
+Elective II: 
+A. Game Design and 
+Development 
+B. Artificial Intellegence  
+3 - 20 20 60 3 
+PEC 26AF1257PE605 
+Elective III: 
+A. Web Technology and 
+Application Design 
+B. UI/UX Design 
+4 -  20 20 60 4 
+MDM 26AF1257MD606 MDM Bucket* - - 20 20 60 - 
+PCC Lab 26AF1257PCL607 Compiler Design and Game Design Laboratory - 2 60 - 40 1 
+PCC Lab 26AF1257PCL608 UI/UX and Computer Networks Laboratory - 2 60 - 40 1 
+VSEC 26AF1257VE609 Mini Project - 4 60 - 40 2 
+Total 15 8 300 120 480 20 
+Exit Requirements for Certificate program (any two courses from following courses) 
+VSEC 26AF1257VE610 A Data Analysis Project  - 16 60 - 40 8 
+ 
+ 
+Course Type and  Acronyms used 
+1. Basic Science Course (BSC) 
+2. Engineering Science Course (ESC) 
+3. Program Core Course (PCC) 
+4. Vocational Skill Enhancement Course (VSEC) 
+5. Co-curricular Course (CC) 
+6. Ability Enhancement Course (AEC)  
+7. Indian Knowledge System (IKS)  
+L - Lecture,  
+P / PR - Practical,  
+CA - Continuous Assessment, TH - Theory,  
+MSE - Mid Semester Examination,  
+ESE - End Semester Examination, 
+CR - Credit 
+ 
+Department of Computer Science and Design                                                                                                                7 
+
+
+===== PAGE 8 =====
+Dr. Babasaheb Ambedkar Technological University 
+Fourth Year in B.Tech in Computer Science and Design 
+Course Curriculum Aligned with National Education Policy 2020 
+(Effective from Academic Year 2027 - 2028) 
+Seventh  Semester 
+ 
+Course 
+Code Course Name 
+Weekly 
+Hours 
+Examination 
+Scheme Credit 
+L P CA MSE ESE 
+PCC1  Artificial Intelligence 3 - 20 20 60 3 
+PCC2  Cloud Computing 3 - 20 20 60 3 
+PEC 
+ Elective IV: 
+A. Natural Language Processing 
+B. Research Methodology 
+C. Software Testing 
+2 - 20 20 60 2 
+MDM Deep Learning 2 - 20 20 60 2 
+Internship / 
+OJT  Project Phase - I - 24 60 - 40 12 
+Total 10 24 140 80 280 22 
+ 
+ 
+Course Type and  Acronyms used 
+8. Basic Science Course (BSC) 
+9. Engineering Science Course (ESC) 
+10. Program Core Course (PCC) 
+11. Vocational Skill Enhancement Course (VSEC) 
+12. Co-curricular Course (CC) 
+13. Ability Enhancement Course (AEC)  
+14. Indian Knowledge System (IKS)  
+L - Lecture,  
+P / PR - Practical,  
+CA - Continuous Assessment, TH - Theory,  
+MSE - Mid Semester Examination,  
+ESE - End Semester Examination, 
+CR - Credit 
+ 
+Department of Computer Science and Design                                                                                                                8 
+
+
+===== PAGE 9 =====
+Dr. Babasaheb Ambedkar Technological University 
+Fourth Year in B.Tech in Computer Science and Design 
+Course Curriculum Aligned with National Education Policy 2020 
+(Effective from Academic Year 2027 - 2028) 
+Eighth Semester 
+ 
+Course Code Course Name 
+Weekly 
+Hours 
+Examination 
+Scheme Credit 
+L P CA MSE ESE 
+PCC1 Software Architecture 3 - 20 20 60 3 
+PCC2 Cryptography and Network Security 3 - 20 20 60 3 
+PEC 
+ Elective V: 
+A. Blockchain Technology 
+B. Virtual Reality 
+C. Social Network Analysis  
+3 - 20 20 60 3 
+MDM System Administration 2 - 40 - 60 2 
+Open Elective Information Theory & Coding 3 2 20 20 60 4 
+Entrepreneurship 
+/ Economics / 
+Management 
+Intellectual Property Rights 2 - 40 - 60 2 
+VSEC  Foreign Language Studies - 2 40 - 60 1 
+AEC Project Phase - II - 4 40 - 60 2 
+Total 16 8 240 80 480 20 
+ 
+ 
+ 
+Course Type and  Acronyms used 
+15. Basic Science Course (BSC) 
+16. Engineering Science Course (ESC) 
+17. Program Core Course (PCC) 
+18. Vocational Skill Enhancement Course (VSEC) 
+19. Co-curricular Course (CC) 
+20. Ability Enhancement Course (AEC)  
+21. Indian Knowledge System (IKS)  
+L - Lecture,  
+P / PR - Practical,  
+CA - Continuous Assessment, TH - Theory,  
+MSE - Mid Semester Examination,  
+ESE - End Semester Examination, 
+CR - Credit 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                9 
+
+
+===== PAGE 10 =====
+Dr. Babasaheb Ambedkar Technological University 
+MDM Bucket list for Minor in B. Tech (Computer Science and Design) 
+A student wishing to pursue a Minor program in B. Tech. (Computer Science and Design) needs  
+to complete a minimum 14 credits from the below list of courses. 
+ 
+Sem Course Code Course Name 
+Weekly 
+Hours 
+Examination 
+Scheme CR 
+L P CA MSE ESE 
+III 
+25AF1257MD306A Computer Graphics 2 2 20 20 60 3 
+25AF1257MD306B Python Programming 2 2 20 20 60 3 
+IV 
+25AF1257MD406A Data Analytics 3 -- 20 20 60 3 
+25AF1257MD406B Object-Oriented Modelling and Design 2 2 20 20 60 3 
+V 
+26AF1257MD506A Software Engineering and Project Management 3 – 20 20 60 3 
+26AF1257MD506B Database System Design 3 – 20 20 60 3 
+VI 
+26AF1257MD606A Computer Networks 3 – 20 20 60 3 
+26AF1257MD606B Artificial Intelligence 3 – 20 20 60 3 
+  
+  
+  
+  
+  
+List of Open Electives (OE) 
+In the vertical of Multidisciplinary courses, students need to cover Open Elective Courses (OE) of 08 credits. 
+These 08 credits over semesters III to V are included in the basic minimum of 160-max.176 Credits. It is offered 
+in the Second and/or Third year. Refer to the wise credit distribution table given below. Faculty-wise baskets of 
+OE are prepared by the university. They are chosen from faculty other than that of the Major Faculty, i.e., in this 
+case, the Major Faculty is the Faculty of Engineering. Other Faculties considered are as follows: 
+1. Faculty of Management and Commerce 
+2. Faculty of Law 
+3. Faculty of Humanities and Arts 
+4. Faculty of Architecture and Planning 
+5. Faculty of Health Sciences 
+Department of Computer Science and Design                                                                                                                10 
+
+
+===== PAGE 11 =====
+Dr. Babasaheb Ambedkar Technological University 
+6. Faculty of Science 
+Students must take up three courses of 08 credits over semesters III to V. 
+ 
+Department of Computer Science and Design                                                                                                                11 
+
+
+===== PAGE 12 =====
+Dr. Babasaheb Ambedkar Technological University 
+List of Open Electives for Faculty of Management and Commerce 
+ 
+Sr. 
+No. Course Name Teaching Scheme Duration (Weeks) Credits Institute Offering Course Name of Professor/ Resource Person Link 
+1 Advanced 
+Algorithmic 
+Trading and 
+Portfolio  
+Management 
+4 Hrs / 
+Week 
+8 2 IIT, Kanpur Prof. 
+Abhinava 
+Tripathi 
+https://nptel.ac.in/cour
+ses/110104169 
+2
+ 
+Business 
+Analytics & Text 
+Mining Modeling 
+using Python 
+4 Hrs / 
+Week 
+8 2 IIT, Roorkee Prof. Gaurav 
+Dixit 
+https://nptel.ac.in/cour
+ses/110107129  
+3 
+ 
+ 
+Commodity 
+Derivative & 
+Risk 
+Management 
+4 Hrs / 
+Week  
+12 3 IIT, Kharagpur Prof. Prabina 
+Rajib 
+https://nptel.ac.in/cour
+ses/110105168 
+4 E-Business 4 Hrs / 
+Week 
+12 3 IIT,  
+Kharagpur 
+Prof. Mamata 
+Jenamani 
+https://nptel.ac.in/cour
+ses/110105083 
+5 
+ 
+Econometric 
+Modelling 
+4 Hrs / 
+Week 
+8 2 IIT, Roorkee Prof. Sujata 
+Kar 
+https://nptel.ac.in/cour
+ses/110107153 
+6
+ 
+Introduction to 
+Marketing 
+Essentials 
+4 Hrs / 
+Week 
+  
+12 3 IIT, Roorkee Prof. Zillur 
+Rahman 
+https://nptel.ac.in/cour
+ses/110107147 
+7
+ 
+Security 
+Analysis & 
+Portfolio 
+Management 
+4 Hrs / 
+Week 
+12 3 IIT, Roorkee Prof. J. P. 
+Singh 
+https://nptel.ac.in/cour
+ses/110107154 
+8
+ 
+Equity  Stock 
+Market 
+ 
+ 
+  
+6 3 Indian 
+Institute  of 
+Management, 
+Bangalore 
+(IIB) 
+P. C. Narayan https://onlinecourses.s
+wayam2.ac.in/imb23_
+mg59/preview 
+ 
+Department of Computer Science and Design                                                                                                                12 
+
+
+===== PAGE 13 =====
+Dr. Babasaheb Ambedkar Technological University 
+List of Open Electives for Faculty of Law 
+ 
+Sr. 
+No. Course Name Teaching Scheme Duration (Weeks) Credits Institute Offering Course Name of Professor / Resource Person Link 
+1
+ 
+Introduction to 
+Law on 
+Electricity 
+4 Hrs / 
+Week 
+8    2  IIT, Kharagpur Prof. Uday 
+Shankar 
+https://nptel.ac.in/co
+urses/129105004 
+2
+ 
+New Labour 
+Codes of India 
+4 Hrs / 
+Week 
+12 3 IIT, Kharagpur Prof. K. D. 
+Raju 
+https://nptel.ac.in/co
+urses/129105006 
+3
+ 
+Right to 
+Information and 
+Good 
+Governance 
+4 Hrs / 
+Week 
+12 3 National Law 
+School of India 
+University 
+Prof. Sairam 
+Bhat 
+https://nptel.ac.in/co
+urses/129106001 
+4
+ 
+Conflict  
+Management 
+through Mediation 
+4 Hrs / 
+Week 
+8 2 Vice-Chancell
+or, National 
+University of 
+Study and 
+Research in 
+Law, Ranchi 
+(NUSRL) 
+Prof. (Dr.) 
+Ashok R. 
+Patil 
+https://nptel.ac.in/co
+urses/129106008 
+5 
+ 
+ 
+Biodiversity 
+Protection, 
+Farmers and 
+Breeders Rights 
+4 Hrs / 
+Week 
+8 2 IIT, 
+Kharagpur 
+Prof. Padmavati 
+Manchikanti 
+Prof. Narendran 
+Thiruthy 
+https://nptel.ac.in/co
+urses/129105008 
+ 
+Department of Computer Science and Design                                                                                                                13 
+
+
+===== PAGE 14 =====
+Dr. Babasaheb Ambedkar Technological University 
+List of Open Electives for Faculty of Humanities and Arts 
+ 
+Sr. 
+No. Course Name Teaching Scheme Duration (Weeks) Credits Institute Offering Course Name of Professor / Resource person Link 
+1 Developing Soft 
+Skills and 
+Personality 
+4 Hrs / 
+Week 
+8 2 IIT, Kanpur Prof. T. 
+Ravichandran 
+https://nptel.ac.in/cour
+ses/109104107 
+2 
+ 
+ 
+Folk  and 
+Minor Art in 
+India 
+4 Hrs / 
+Week 
+8 2 IIT, Kanpur Prof.  
+Shatarupa 
+Thakurta Roy 
+https://nptel.ac.in/cour
+ses/109104106 
+3 
+ 
+Sustainable  
+Happiness 
+4 Hrs / 
+Week 
+8 2 IIT, 
+Kharagpur 
+Prof. Atasi 
+Mohanty 
+https://nptel.ac.in/cour
+ses/109105493 
+4
+ 
+Soft Skill 
+Development  
+4 Hrs / 
+Week 
+8 2 IIT, 
+Kharagpur 
+Prof.  
+Priyadarshi 
+Patnaik,  
+Prof. V. N. Giri,  
+Prof. D. Suar 
+https://nptel.ac.in/cour
+ses/109105110 
+5
+ 
+Introduction  
+to Market  
+Structures  
+4 Hrs / 
+Week 
+12 3 IIT, Guwahati Prof. Amarjyoti 
+Mahanta  
+https://nptel.ac.in/cour
+ses/109103187  
+6 
+ 
+Human  Resource 
+Development 
+4 Hrs / 
+Week 
+12 3 IIT, 
+Kharagpur 
+Prof. KBL 
+Srivastava 
+https://nptel.ac.in/cour
+ses/109105121 
+7
+ 
+Educational  
+Leadership 
+4 Hrs / 
+Week 
+12 3 IIT, 
+Kharagpur 
+Prof. Atasi 
+Mohanty 
+https://nptel.ac.in/cour
+ses/109105122  
+ 
+Department of Computer Science and Design                                                                                                                14 
+
+
+===== PAGE 15 =====
+Dr. Babasaheb Ambedkar Technological University 
+List of Open Electives for Faculty of Architecture and Planning 
+ 
+Sr. 
+No. Course Name Teaching Scheme Duration (Weeks) Credits Institute Offering Course Name of Professor / Resource person Link 
+1
+ 
+Architectural 
+Approaches to 
+Decarbonization 
+of Buildings 
+4 Hrs / 
+Week 
+12 3 School of 
+Planning and 
+Architecture, 
+Vijayawada, 
+An Institute of 
+National 
+Importance 
+under the 
+Ministry of 
+Education 
+Govt. of India 
+Prof.  Iyer 
+Vijayalaxmi 
+Kasinath 
+https://nptel.ac.in/cour
+ses/124106454 
+2
+ 
+Building 
+Materials and 
+Composites 
+4 Hrs / 
+Week 
+8 2 IIT, Kharagpur Prof. Sumana 
+Gupta 
+https://nptel.ac.in/cour
+ses/124105013  
+3
+ 
+Building 
+Materials as a 
+Cornerstone to 
+Sustainability 
+4 Hrs / 
+Week 
+12 3 School of 
+Planning and 
+Architecture, 
+Vijayawada, 
+An Institute of 
+National 
+Importance 
+under the 
+Ministry of 
+Education 
+Govt. of India 
+Prof.  Iyer 
+Vijayalaxmi 
+Kasinath 
+https://nptel.ac.in/cour
+ses/124106455 
+4
+ 
+Modern  Indian 
+Architecture  
+4 Hrs / 
+Week 
+8 2 IIT, Roorkee Prof. P. S. Chani https://nptel.ac.in/cour
+ses/124107161 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                15 
+
+
+===== PAGE 16 =====
+Dr. Babasaheb Ambedkar Technological University 
+List of Open Electives for Faculty of Science 
+ 
+Sr. 
+No. Course Name Teaching Scheme Duration (Weeks) Credits Institute Offering Course Name of Professor / Resource Person Link 
+1
+ 
+Quantum  
+Computing  
+4 Hrs / 
+Week 
+12 3 IIT, Kanpur Prof. 
+Debabrata 
+Goswami 
+https://onlinecourses.npte
+l.ac.in/noc19_cy31/previe
+w#:~:text=Building%20u
+p%20on%20the%20digit
+al,the%20laws%20of%20
+quantum%20mechanics. 
+2
+ 
+Introduction to 
+Quantum 
+Computing: 
+Quantum 
+Algorithms and 
+Qiskit 
+4 Hrs / 
+Week 
+4 1 IIT Madras, 
+IBM 
+Research, 
+IBM Systems 
+Prof. Prabha 
+Mandayam,  
+Prof. Anupama 
+Ray, 
+Prof. 
+Sheshashayee 
+Raghunathan 
+https://onlinecourses.n
+ptel.ac.in/noc24_cs67/
+preview 
+3
+ 
+Quantum 
+Information 
+and Computing 
+   
+4 Hrs / 
+Week 
+8 2 IIT, Bombay 
+ 
+  
+Prof. Dipan 
+Ghosh 
+Department of  
+Physics 
+https://archive.nptel.a
+c.in/courses/115/101/
+115101092/ 
+4
+ 
+Dynamics of 
+Classical and 
+Quantum Fields 
+4 Hrs / 
+Week 
+12 3 IIT, Guwahati Prof.  Girish S. 
+Setlur  
+https://onlinecourses.n
+ptel.ac.in/noc22_ph29/
+preview 
+ 
+Department of Computer Science and Design                                                                                                                16 
+
+
+===== PAGE 17 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester III 
+Engineering Mathematics - III 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1. Able to comprehend the fundamental knowledge of the Laplace 
+and inverse Laplace transforms and their derivatives for 
+elementary functions  
+2. Able to apply the properties of Laplace and inverse Laplace 
+transforms to solve simultaneous linear and linear differential 
+equations with constant coefficients. 
+3. Able to conceptualize the definitions and properties of Fourier 
+transforms and to solve boundary value problems using Fourier 
+transforms. 
+4. Able to find the solutions of partial differential equations 
+governing real-world problems. 
+5. Able to conceptualize limit, continuity, derivative and 
+integration of complex functions, complex integrals useful in 
+real-world problems. 
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+ 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 Laplace Transform: Definition – conditions for existence; Transforms of 
+elementary functions; Properties of Laplace transforms - Linearity property, first 
+shifting property, second shifting property, transforms of functions multiplied by 
+tn, scale change property, transforms of functions divided by t, transforms of 
+integral of functions, transforms of derivatives;  Evaluation of integrals by using 
+Laplace transform; Transforms of some special functions- periodic function,  
+Heaviside-unit step function, Dirac delta function. 
+07 Hrs 
+2 Inverse Laplace Transform:  Introductory remarks; Inverse transforms of some 
+elementary functions; General methods of finding inverse transforms; Partial 
+fraction method and Convolution Theorem for finding inverse Laplace 
+transforms; Applications to find the solutions of linear differential equations and 
+simultaneous linear differential equations with constant coefficients. 
+07 Hrs 
+3 Fourier Transform: Definitions – integral transforms; Fourier integral theorem 
+(without proof); Fourier sine and cosine integrals; Complex form of Fourier 
+integrals; Fourier sine and cosine transforms; Properties of Fourier transforms; 
+Parseval’s identity for Fourier Transforms. 
+07 Hrs 
+4 Partial Differential Equations and Their Applications: Formation of Partial 
+differential equations by eliminating arbitrary constants and functions; heat 
+Equations solvable by direct integration;  Linear equations of first order 
+(Lagrange’s linear equations);  Method of separation of variables – applications 
+to find solutions of one-dimensional flow equation and (𝑖𝑒.  𝛛𝑢 𝛛𝑡 = 𝐶 2 𝛛 2 𝑢 𝛛𝑡 2 ),  
+one-dimensional wave equation  (𝑖𝑒.  𝛛
+2
+𝑦
+𝛛𝑡
+2 =  𝐶
+2
+ 𝛛
+2
+𝑦
+𝛛𝑥
+2 ).
+07 Hrs 
+Department of Computer Science and Design                                                                                                                17 
+
+
+===== PAGE 18 =====
+Dr. Babasaheb Ambedkar Technological University 
+5 Functions of Complex Variables: Analytic functions; Cauchy-Riemann 
+equations in Cartesian and polar forms; Harmonic functions in Cartesian form; 
+Cauchy’s integral theorem; Cauchy’s integral formula; Residues; Cauchy’s 
+residue theorem (All theorems without proofs). 
+07 Hrs 
+ Text Books: 
+1. Higher Engineering Mathematics by B. S. Grewal, Khanna Publishers, 
+New Delhi. 
+2. Higher Engineering Mathematics by H. K. Das and Er. Rajnish Verma, S. 
+Chand & Co. Pvt. Ltd., New Delhi. 
+3. Higher Engineering Mathematics by B. V. Ramana, Tata McGraw-Hill 
+Publications, New Delhi. 
+ 
+Reference Books: 
+1. Advanced Engineering Mathematics by Erwin Kreyszig, John Wiley & 
+Sons, New York. 
+2. A Text Book of Engineering Mathematics by Peter O’ Neil, Thomson 
+Asia Pte Ltd., Singapore. 
+3. Advanced Engineering Mathematics by C. R. Wylie & L. C. Barrett, 
+McGraw-Hill Publishing Company Ltd., New Delhi. 
+4. Integral Transforms by I. N. Sneddon, Tata McGraw-Hill , New York. 
+ 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                18 
+
+
+===== PAGE 19 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester III 
+Fundamentals of Data Structures 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1. To understand the standard and abstract data representation 
+methods. 
+2. To acquaint with the structural constraints and advantages in 
+usage of the data. 
+3. To understand various data structures, operations on it and the 
+memory requirements 
+4. To understand various data searching and sorting methods. 
+5. To understand various algorithmic strategies to approach the 
+problem solution.  
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+ 
+COURSE CONTENT 
+ 
+Unit 
+No. Topic Hours 
+1 Introduction to Algorithms and Data Structures 
+Introduction: From Problem to Program (Problem, Solution, Algorithm, Data 
+Structure, and Program). 
+Data Structures: Data, Information, Knowledge, and Data Structure, Abstract 
+Data Types (ADT), Data Structure Classification (Linear and Non-linear, Static 
+and Dynamic, Persistent and Ephemeral data structures). 
+Algorithms: Problem Solving, Introduction to Algorithm, Characteristics of 
+algorithm, Algorithm design tools: Pseudo-code and flowchart.  
+06 Hrs 
+2 Linear Data Structure Using Sequential Organization 
+Concept of Sequential Organization, Overview of Array, Array as an Abstract 
+Data Type, Operations on Array, Merging of two arrays, Storage Representation 
+and their Address Calculation: Row major and Column Major, Multidimensional 
+Arrays: Two-dimensional arrays, n-dimensional arrays. Concept of Ordered List. 
+Single Variable Polynomial: Representation using arrays, Polynomial as array 
+of structure, Polynomial addition, Polynomial multiplication. 
+Sparse Matrix: Sparse matrix representation using array, Sparse matrix 
+addition, Transpose of sparse matrix- Simple and Fast Transpose, Time and 
+Space tradeoff. 
+06 Hrs 
+3 Searching and Sorting 
+Searching: Search Techniques-Sequential Search/Linear Search, Binary Search, 
+Fibonacci Search, and Indexed Sequential Search. 
+Sorting: Types of Sorting-Internal and External Sorting, General Sort 
+Concepts-Sort Order, Stability, Efficiency, and Number of Passes, Comparison 
+Based Sorting Methods-Bubble Sort, Insertion Sort, Selection Sort, Quick Sort, 
+Shell Sort, Non-comparison Based Sorting Methods-Radix Sort, Comparison of 
+All Sorting Methods and their complexities. 
+ 
+ 
+06 Hrs 
+Department of Computer Science and Design                                                                                                                19 
+
+
+===== PAGE 20 =====
+Dr. Babasaheb Ambedkar Technological University 
+4 Linked List 
+Introduction to Static and Dynamic Memory Allocation, Linked List: 
+Introduction, of Linked Lists, Realization of linked list using dynamic memory 
+management, operations, Linked List as ADT, Types of Linked List: singly 
+linked, linear and Circular Linked Lists, Doubly Linked List, Doubly Circular 
+Linked List, Primitive Operations on Linked List Create, Traverse, Search, 
+Insert, Delete, Sort, Concatenate. 
+07 Hrs 
+5 Stack and Queue 
+Basic concept stack Abstract Data Type Representation of Stacks Using 
+Sequential Organization, stack operations, Multiple Stacks, Applications of 
+Stack Expression Evaluation and Conversion, Polish notation and expression 
+conversion, Need for prefix and postfix expressions, Postfix expression 
+evaluation, Linked Stack and Operations Basic concept Queue as Abstract Data 
+Type Representation of Queue using Sequential organization, Queue Operations, 
+Circular Queue and its advantages, Multi-queues, Linked Queue and Operations. 
+Deque-Basic concept types (Input restricted and Output restricted), Priority 
+Queue-Basic concept, types (Ascending and Descending). 
+07 Hrs 
+ Reference Books: 
+1. Horowitz and Sahani, Fundamentals of Data Structures, Universities 
+Press, 2nd Edition, 2008. 
+2. Thomas Cormen, Introduction to Algorithms, PHI Publication, 2nd 
+Edition, 2002. 
+3. Venkatesan & Rose, Data Structures, Wiley Publication, 1st Edition, 
+2015. 
+4. Goodrich & Tamassia, Data Structure & Algorithm in C++, Wiley 
+Publication, 2nd Edition, 2011. 
+5. R. G. Dromey, How to Solve it by Computer, 2nd Impression, Pearson 
+Education. 
+6. Kyle Loudon, Mastering Algorithms with C: Useful Techniques from 
+Sorting to Encryption, O'Reilly Media, 1st Edition, 1999. 
+ 
+Text Books: 
+1. Mark Allen Weiss, Data structures and algorithms analysis in C++, 
+Pearson Education, 4th Edition, 2013. 
+2. S. Lipschutz, Data Structures, McGraw-Hill Publication, Revised 1st 
+Edition, 2014. 
+3. Y. Langsm, M. Augenstin, A. Tanenbaum, Data Structure using C and 
+C++, Prentice Hall India Learning Private Limited, 2nd Edition, 1998. 
+4. Trembley and Sorenson, Introduction to Data Structures, PHI 
+Publication, 2nd Revised Edition, 1983. 
+5. Vishal Goyal, Lalit Goyal, A Simplified Approach To Data Structure, 
+SPD Publication, 1st Edition, 2014. 
+ 
+ 
+Department of Computer Science and Design                                                                                                                20 
+
+
+===== PAGE 21 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester III 
+Discrete Mathematics 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1. Apply principles of propositional and predicate logic to model, 
+analyze, and validate logical arguments using truth tables, 
+standard forms, rules of inference, and quantifiers. 
+2. Use set theory, functions, and relations to represent, manipulate, 
+and reason about mathematical structures and their properties. 
+3. Solve combinatorial problems using counting principles, 
+recurrence relations, and graph theory concepts, including 
+paths, connectivity, colouring, and spanning trees. 
+4. Implement algorithms for graph and tree problems such as 
+shortest paths, minimal spanning trees, Huffman coding, and 
+topological sorting. 
+5. Analyse and apply algebraic structures, including groups, rings, 
+fields, and Boolean algebras, to formulate and solve problems 
+in computer science and related domains. 
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 Introduction to Propositional Logic: Propositions, truth values, Truth tables 
+for operators, Truth Tables of Compound Propositions, Precedence of Logical 
+Operators. Propositional Equivalences:  Logical Equivalences, Constructing 
+New Logical Equivalences, Normal Forms. 
+Predicates and Quantifiers: Predicates, Quantifiers: Universal and Existential, 
+Quantifiers with Restricted Domains, Precedence of Quantifiers, Binding 
+Variables, Logical Equivalences Involving Quantifiers, Negating Quantified 
+Expressions, Translating from English into Logical Expressions, Examples from 
+Lewis Carroll, Nested Quantifiers: Understanding Statements Involving Nested 
+Quantifiers, The Order of Quantifiers, Negating Nested Quantifiers. 
+Rules of Inference: Valid Arguments in Propositional Logic, Rules of Inference 
+for Propositional Logic, Using Rules of Inference to Build Arguments, 
+Resolution, Fallacies. 
+09 Hrs 
+2 Basic notions in set Theory: Sets, Venn Diagrams, Subsets, The Size of a Set, 
+Power Sets, Cartesian Products, Set operations, Set Identities, Generalized 
+Unions and Intersections, Cardinality of Sets. 
+Functions: Introduction, Subjective, Injective, Bijective, inverse functions, 
+Composition of functions. 
+Relations: Relations and Their Properties, n-ary Relations and Their 
+Applications, Representing Relations, Closures of Relations, Equivalence 
+Relations, Equivalence classes and partitions, Partial Ordering, Hasse Diagram, 
+Topological Sort. 
+09 Hrs 
+3 Combinatorics: Applications of Recurrence Relations, Solving Linear 
+Recurrence Relations. 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                21 
+
+
+===== PAGE 22 =====
+Dr. Babasaheb Ambedkar Technological University 
+4 Graph: Some Special Simple Graphs, Bipartite Graphs, New Graphs from Old, 
+Shortest path problems, Euler and Hamiltonian paths, Isomorphic graphs, Planar 
+graphs, Connectivity, Matching Coloring. 
+Trees: Prefix Codes, Huffman coding, Spanning trees and cut sets, Minimal 
+spanning trees, Kruskal‘s and Prim‘s algorithms for minimal spanning trees. 
+07 Hrs 
+5 Algebraic Structures and Morphism: Algebraic Structures with one Binary 
+Operation, Semi Groups, Monoids, Groups, Congruence Relation and Quotient 
+Structures, Free and Cyclic Monoids and Groups, Permutation Groups, 
+Substructures, Normal Subgroups, Algebraic Structures with two Binary 
+Operation, Rings, Integral Domain and Fields, Boolean Algebra and Boolean 
+Ring. 
+05 Hrs 
+ Text Books: 
+1. C. L. Liu, Elements of Discrete Mathematics, McGraw-Hill Publication, 
+3rd Edition, 2008. 
+ 
+Reference Books: 
+1. Lipschutz, Discrete Mathematics, McGraw-Hill Publication, 3rd Edition, 
+2009. 
+2. V. K. Balakrishnan, Schaum's Outline of Graph Theory, McGraw-Hill 
+Publication, 1st Edition, 1997. 
+3. Eric Gossett, Discrete Mathematics with Proof, Wiley Publication, 2nd 
+Edition, 2009. 
+4. Kenneth H. Rosen, Discrete Mathematics and its Applications, 
+McGraw-Hill Publication, 6th Edition, 2010. 
+5. Y. N. Singh, Discrete Mathematical Structures, Wiley Publication, 1st 
+Edition, 2010. 
+6. Dr. Sukhendu Dey, Graph Theory with Applications, SPD Publication, 1st 
+Edition, 2012. 
+ 
+ 
+Department of Computer Science and Design                                                                                                                22 
+
+
+===== PAGE 23 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester III 
+Computer Graphics 
+Examination 
+Scheme 
+TH 2 Course Objectives: 
+1. To acquaint the learner with the basic concepts of Computer 
+Graphics. 
+2. To learn the various algorithms for generating and rendering 
+graphical figures. 
+3. To get familiar with the 2D and 3D transformation techniques. 
+CA 20 
+PR - MSE 20 
+CR 2 ESE 60 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 Scan Conversion Algorithms and Display Files 
+Introduction: Graphics Primitives - Pixel, Resolution, Aspect ratio, Frame buffer, 
+Display devices, Applications of computer graphics 
+Scan conversion: Line drawing algorithms: Digital Differential Analyzer (DDA), 
+Bresenham. Circle drawing algorithms: Bresenham, Midpoint 
+Display Files: Structure, Algorithms and Display file interpreter. Primitive 
+operations on display file.  
+Segment: Segment table, Segment creation, closing, deleting and renaming, 
+Visibility 
+07 Hrs 
+2 Polygons, Windowing and Clipping 
+Polygons: Introduction to polygons. Inside test: Even-Odd method, Winding 
+number method Polygon Filling: Seed fill, Scan line fill 
+Windowing and clipping: Introduction to windowing, 2-D clipping: Cohen – 
+Sutherland line Clipping algorithm, Sutherland-Hodgeman Polygon clipping 
+algorithm, Weiler-Atherton generalized Polygon Clipping algorithm  
+07 Hrs 
+3 2D, 3D Transformations and Projections 
+2-D transformations: Homogeneous Coordinates, Translation, scaling, rotation 
+and shear, rotation about an arbitrary point 3-D transformations: Translation, 
+scaling, rotation, rotation about an arbitrary axis Projections: Parallel (Oblique: 
+Cavalier, Cabinet and orthographic: isometric, diametric, trimetric) and 
+Perspective (Vanishing Points – 1 point, 2 point and 3 point). 
+07 Hrs 
+4 Color Models and Hidden Surface Removal 
+Colour models: Properties of Light, CIE chromaticity Diagram, RGB, HSV, 
+CMY Hidden Surface Removal: Introduction, Back face detection and removal, 
+Algorithms: Depth buffer (z), Depth sorts (Painter), Area subdivision (Warnock). 
+07 Hrs 
+5 Curves and Fractals 
+Curves: Introduction, Interpolation and Approximation, Blending function, 
+B-Spline curve, Bezier curve  
+Fractals: Introduction, Fractal generation: Koch curve, Hilbert curve, 
+Applications.  
+07 Hrs 
+Department of Computer Science and Design                                                                                                                23 
+
+
+===== PAGE 24 =====
+Dr. Babasaheb Ambedkar Technological University 
+ Text Books: 
+1. S. Harrington, Computer Graphics: A Programming Approachǁ, Second 
+Edition, McGraw-Hill Publications, 1987, ISBN:0 – 07 – 100472 – 6. 
+2. D. Rogers, Procedural Elements for Computer Graphicsǁ, Second 
+Edition, Tata McGraw-Hill Publication, 2001, ISBN:0 – 07 – 047371 – 4. 
+ 
+Reference Books: 
+1. D. Rogers, J. Adams, Mathematical Elements for Computer Graphicsǁ, 
+Second Edition, Tata McGrawHill Publication, 2002, ISBN:0 – 07 – 
+048677 – 8. 
+2. J. Foley, V. Dam, S. Feiner, J. Hughes, ―Computer Graphics Principles 
+and Practiceǁ, Second Edition, Pearson Education, 2003, ISBN:81 – 7808 
+– 038 – 9. 
+3. D. Hearn, M. Baker, ―Computer Graphics – C Versionǁ, Second Edition, 
+Pearson Education, 2002, ISBN:81 – 7808 – 794 – 4. 
+ 
+ 
+Department of Computer Science and Design                                                                                                                24 
+
+
+===== PAGE 25 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester III 
+Life of Chhatrapati Shivaji Maharaj 
+Examination 
+Scheme 
+TH 1 Course Objectives: 
+1. Analyse Shivaji Maharaj’s military strategies, including 
+guerrilla warfare, fortress defence, naval power, and 
+intelligence networks, in historical and tactical contexts. 
+2. Evaluate Shivaji Maharaj’s leadership, management practices, 
+and innovations in logistics, fortifications, and military 
+technology. 
+3. Interpret Shivaji Maharaj’s views on women’s rights, religious 
+tolerance, democracy, and nationalism, and relate them to 
+contemporary socio-political values. 
+CA 50 
+PR - MSE - 
+CR 1 ESE - 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 Shivaji Maharaj was a Great Conqueror, Master Strategist and innovator in 
+Military Tactics Guerrilla Warfare (Ganimi Kava), Fortress Strategy, Avoidance 
+of Direct Confrontation, Diplomacy and Alliances, Naval Power. 
+05 Hrs 
+2 Shivaji Maharaj's Management and leadership strategies, Architecture and 
+metallurgy of Raigad Fort, Use of Light Cavalry, Intelligence Network, 
+Asymmetric Warfare, Logistics and Supply Chains, Fortifications and Military 
+Architecture 
+05 Hrs 
+3 Shivaji Maharaj’s views about Women's rights, their dignity and religious views. 
+His views on Democracy & Nationalism 
+05 Hrs 
+  
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                25 
+
+
+===== PAGE 26 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester III 
+Fundamentals of Data Structures Laboratory  
+Examination 
+Scheme 
+TH -  
+  
+CA 60 
+PR 2 MSE – 
+CR 1 ESE 40 
+ 
+List of Experiments: 
+ 
+1. Write a program to implement a stack using arrays. 
+2. Write a program to evaluate a given postfix expression using stacks. 
+3. Write a program to convert a given infix expression to postfix form using stacks. 
+4. Write a program to implement a circular queue using arrays. 
+5. Write a program to implement double ended queue (dequeue) using arrays. 
+6. Write a program to implement a stack using two queues such that the push operation runs in constant 
+time and the pop operation runs in linear time. 
+7. Write a program to implement a stack using two queues such that the push operation runs in linear 
+time and the pop operation runs in constant time. 
+8. Write a program to implement a queue using two stacks such that dequeue operation runs in constant 
+time and dequeue operation runs in linear time. 
+9. Write programs to implement the following data structures: (a) Single linked list, (b) Double linked 
+list, (c) Circular linked list 
+10. Write a program to implement a stack using a linked list such that the push and pop operations of the 
+stack still take O (1) time. 
+11. Write a program to create a binary search tree (BST). 
+12. Implement the following sorting algorithms: (a) Insertion sort, (b) Merge sort, (c) Quick sort, (d) 
+Heap sort. 
+ 
+Department of Computer Science and Design                                                                                                                26 
+
+
+===== PAGE 27 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester III 
+Universal Human Values - II 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+ 
+  
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 Introduction to Value Education: Understanding Value Education,  
+Self-exploration as the Process for Value Education, Continuous Happiness and 
+Prosperity, the Basic Human Aspirations, Right Understanding, Relationship and 
+Physical Facility, Happiness and Prosperity, Current Scenario, Method to Fulfill 
+the Basic Human Aspirations. 
+05 Hrs 
+2 Harmony in the Human Being: Understanding Human being as the 
+Co-existence of the Self and the Body, Distinguishing between the Needs of the 
+Self and the Body, The Body as an Instrument of the Self, Understanding 
+Harmony in the Self, Harmony of the Self with the Body, Programme to Ensure 
+self-regulation and Health. 
+05 Hrs 
+3 Harmony in the Family and Society: Harmony in the Family, the Basic Unit of 
+Human Interaction, Values in Human-to-Human Relationship, ‘Trust' – the 
+Foundational Value in Relationship, 'Respect' – as the Right Evaluation, 
+Understanding Harmony in the Society, Vision for the Universal Human Order 
+04 Hrs 
+4 Harmony in the Nature (Existence): Understanding Harmony in the Nature, 
+Interconnectedness, self-regulation and Mutual Fulfillment among the Four 
+Orders of Nature, Realizing Existence as Co-existence at All Levels, The 
+Holistic Perception of Harmony in Existence. 
+05 Hrs 
+5 Implications of the Holistic Understanding – a Look at Professional Ethics: 
+Natural Acceptance of Human Values, Definitiveness of (Ethical) Human 
+Conduct, A Basis for Humanistic Education, Humanistic Constitution and 
+Universal Human Order, Competence in Professional Ethics- Holistic 
+Technologies, Production Systems and Management Models-Typical Case 
+Studies, Strategies for Transition towards Value-based Life and Profession 
+05 Hrs 
+ Text Books: 
+1. A Foundation Course in Human Values and Professional Ethics, R R 
+Gaur, R Asthana, G P Bagaria, 2nd Revised Edition, Excel Books, New 
+Delhi, 2019. ISBN 978-93-87034-47-1. 
+ 
+Reference Books: 
+1. Jeevan Vidya: Ek Parichaya, A Nagaraj, Jeevan Vidya Prakashan, 
+Amarkantak, 1999. 
+2. Human Values, A.N. Tripathi, New Age Intl. Publishers, New Delhi, 
+2004. 
+ 
+Department of Computer Science and Design                                                                                                                27 
+
+
+===== PAGE 28 =====
+Dr. Babasaheb Ambedkar Technological University 
+3. The Story of Stuff (Book). 
+4. The Story of My Experiments with Truth - by Mohandas Karamchand 
+Gandhi 
+5. Small is Beautiful - E. F Schumacher. 
+6. Slow is Beautiful - Cecile Andrews 
+7. Economy of Permanence - J C Kumarappa 
+8. Bharat Mein Angreji Raj - Pandit Sunderlal 
+9. Rediscovering India - by Dharampal 
+10. Hind Swaraj or Indian Home Rule - by Mohandas K. Gandhi 
+11. India Wins Freedom - Maulana Abdul Kalam Azad 
+12. Vivekananda - Romain Rolland (English) 
+13. Gandhi - Romain Rolland (English) 
+ 
+ 
+Department of Computer Science and Design                                                                                                                28 
+
+
+===== PAGE 29 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester III 
+Computer Graphics Laboratory 
+Examination 
+Scheme 
+TH - Course Objectives: 
+ 
+  
+CA 60 
+PR 2 MSE – 
+CR 1 ESE 40 
+ 
+List of Experiments: 
+1. Write a program to draw a line using the DDA line draw algorithm. 
+2. Write a program to draw a circle using the midpoint circle algorithm. 
+3. Write a program to draw the following pattern. Use DDA line and Bresenham‘s circle drawing 
+algorithm. 
+ 
+4. Write a program to draw a concave polygon and fill it with desired color using Seed Fill /Scan 
+LineFill algorithm. 
+5. Write a menu-driven program to implement Cohen Southerland line clipping algorithm by 
+accepting a window and a line to be clipped against it. 
+6. Write a program to draw 2-D object and perform the following basic transformations                                 
+a) Scaling, b) Translation, and c) Rotation. 
+7. Write a program to implement a bouncing ball using the Sine wave form. 
+8. Write a program to draw a moving wheel. 
+9. Write a program to generate fractal patterns by using Kochcurves. 
+10. Write a program to draw a polygon and identify its type, whether convex or concave 
+ 
+Department of Computer Science and Design                                                                                                                29 
+
+
+
+===== PAGE 30 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+ 
+ 
+ 
+Semester - IV 
+ 
+Department of Computer Science and Design                                                                                                                30 
+
+
+===== PAGE 31 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Design and Analysis of Algorithms 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1. Explain fundamental algorithm design, analysis, and 
+performance evaluation concepts using asymptotic notations 
+and recurrence solving techniques. 
+2. Solve computational problems by applying algorithmic 
+paradigms such as divide-and-conquer, greedy, dynamic 
+programming, backtracking, and branch-and-bound. 
+3. Implement algorithms for searching, sorting, shortest path, 
+matrix operations, and combinatorial optimisation, and evaluate 
+their time and space complexity. 
+4. Compare algorithmic strategies for problem-solving and justify 
+the choice of technique based on efficiency and problem 
+constraints. 
+5. Classify problems into complexity classes P, NP, and 
+NP-complete, and apply polynomial-time reductions to analyse 
+computational hardness. 
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 Introduction to Algorithms: Definition, Properties of Algorithms, Expressing 
+Algorithm, Flowchart, Algorithm Design Techniques, Performance Analysis of 
+Algorithms, Types of Algorithms Analysis, Order of Growth, Asymptotic 
+Notations, Recursion, Recurrences Relation, Substitution Method, Iterative 
+Method, Recursion Tree, Master Theorem, Changing Variable, Heap Sort. 
+07 Hrs 
+2 Divide and Conquer: Introduction, Binary Search, Merge Sort, Quick Sort, 
+Strassen‘s Matrix Multiplication. 
+07 Hrs 
+3 Backtracking: Backtracking Concept, N–Queens Problem, Four–Queens 
+Problem, Eight–Queen Problem, Hamiltonian Cycle, Sum of Subsets Problem, 
+Graph Coloring Problem, Branch and Bound: Introduction, Traveling 
+Salesperson Problem, 15-Puzzle Problem, Comparisons between Backtracking 
+and Branch and Bound. 
+07 Hrs 
+4 Greedy Algorithms: Introduction to Greedy Technique, Greedy Method, 
+Optimal Merge Patterns, Huffman Coding, Knapsack Problem, Activity 
+Selection Problem, Job Sequencing with Deadline, Minimum Spanning Tree, 
+Single-Source Shortest Path Algorithm. 
+07 Hrs 
+5 Dynamic Programming: Introduction, Characteristics of Dynamic 
+Programming, Component of Dynamic Programming, Comparison of 
+Divide-and-Conquer and Dynamic Programming Techniques, Longest Common 
+Subsequence, matrix multiplication, shortest paths: Bellman Ford, Floyd 
+Warshall, Application of Dynamic Programming.  
+NP Completeness: Introduction, the Complexity Class P, the Complexity Class 
+NP, Polynomial-Time Reduction, the Complexity Class NP-Complete. 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                31 
+
+
+===== PAGE 32 =====
+Dr. Babasaheb Ambedkar Technological University 
+ Text Books: 
+1.  T. Cormen, Introduction to Algorithms, PHI Publication, 4th Edition, 
+2022. 
+ 
+Reference Books: 
+1. Aho, Ullman, Data Structure and Algorithms, Addison-Wesley 
+Publication, 1st Edition, 1983. 
+2. Michel Goodrich, Roberto Tamassia, Algorithm Design – Foundation, 
+Analysis & Internet Examples, Wiley Publication, 2nd Edition,2006. 
+3. George T. Heineman, Gary Pollice, Stanley Selkow, Algorithms in a 
+Nutshell, A Practical Guide, O'Reilly Media, 2nd Edition, 2016. 
+4. Ellise Horowitz, Sartaj Sahni, S. Rajasekaran, Fundamentals of 
+Computer Algorithms, University Press (India) Private Ltd, 2nd Edition, 
+2008. 
+5. Sara Base, Computer algorithms: Introduction to Design and Analysis, 
+Addison-Wesley Publication, 2nd Edition, 1988. 
+ 
+ 
+Department of Computer Science and Design                                                                                                                32 
+
+
+===== PAGE 33 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Computer Architecture and Organization 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1. Explain the structure, function, and interconnection of computer 
+components, including CPU, memory, and I/O systems. 
+2. Interpret instruction set architectures, addressing modes, and 
+execution flow, and compare RISC and CISC architectures. 
+3. Apply principles of computer arithmetic to perform integer and 
+floating-point operations, and analyse ALU design. 
+4. Evaluate memory organisation techniques, including cache, 
+virtual memory, and external storage systems, for performance 
+and reliability. 
+5. Analyse control unit design, I/O organisation, pipelining, and 
+parallel processing techniques for improving system 
+performance. 
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+ 
+COURSE CONTENT 
+ 
+Unit 
+No. Topic Hours 
+1 Introduction: Concept of computer organization and architecture, Fundamental 
+unit, Computer function and interconnection, CPU structure and function. 
+07 Hrs 
+2 Instruction Sets: Characteristics, Types of operands, Types of operations, 
+Assembly language, Addressing modes, Instruction format, Types of instruction, 
+Instruction execution, Machine state and processor status, Structure of program, 
+Introduction to RISC and CISC architecture. 
+07 Hrs 
+3 Computer Arithmetic: The arithmetic and logic Unit, Integer representation, 
+Integer arithmetic, Floating point representation, Floating point arithmetic, 
+Introduction of arithmetic co-processor. 
+08 Hrs 
+4 Memory Organization 
+Internal Memory: Semiconductor main memory, Error correction, Advanced 
+DRAM organization, Virtual memory systems and cache memory systems.  
+External Memory: Organization and characteristics of magnetic disk, Magnetic 
+tape, Optical memory, RAID, Memory controllers. 
+08 Hrs 
+5 Control Unit and Input / Output Organization 
+Control Unit Operation: Micro-operations, Control of the processor, 
+Hardwired implementation, Micro-programmed Control Unit, Basic concepts, 
+Microinstruction sequencing, Microinstruction execution, Applications of 
+micro-programming.  
+Input / Output Organization: External devices, I/O module, Programmed I/O, 
+Interrupt driven I/O, Direct memory access, I/O channels and processors, 
+External interface. 
+Instruction Pipe-lining and Parallel processing: Multiple processor 
+organization, Symmetric multiprocessor, Cache coherence and the MESI 
+protocol. 
+08 Hrs 
+Department of Computer Science and Design                                                                                                                33 
+
+
+===== PAGE 34 =====
+Dr. Babasaheb Ambedkar Technological University 
+ Text Books: 
+1. William Stalling, Computer Organization and Architecture: Designing 
+for Performance, Prentice Hall Publication, 8th Edition, 2009. 
+ 
+Reference Books: 
+1. Hayes, Computer Architecture and Organization, McGraw-Hill 
+Publication, 3rd Edition, 2012. 
+2. Zaky, Computer Organization, McGraw-Hill Publication, 5th Edition, 
+2011. 
+3. Hennessy and Patterson, Computer Architecture: A Quantitative 
+Approach, Morgan and Kaufmann Publication, 4th Edition, 2007. 
+4. Morris Mano, Computer System Architecture, Pearson Education India, 
+3rd Edition, 2007. 
+5. Mostafa Abd-El-Barr, Hesham El-Rewini, Fundamentals of Computer 
+Organization and Architecture, Wiley Publication, 1st Edition, 2004. 
+6. Miles J. Murdocca, Vincent P. Heuring, Computer Architecture and 
+Organization: An Integrated Approach, Wiley Publication, 1st Edition, 
+2007. 
+7. Sajjan G. Shiva, Computer Organization: Design, and Architecture, CRC 
+Press, 5th Edition, 2013. 
+ 
+ 
+Department of Computer Science and Design                                                                                                                34 
+
+
+===== PAGE 35 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Probability and Statistics 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1. To explain basic concepts in statistics and probability. 
+2. To describe various probabilistic distributions. 
+3. To apply regression and correlation techniques. 
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+ 
+COURSE CONTENT 
+ 
+Unit 
+No. Topic Hours 
+1 Probability Theory Definition of probability: classical, empirical, and 
+axiomatic approach of probability, Addition theorem of probability, 
+Multiplication theorem of probability, Bayes’ theorem of inverse probability, 
+Properties of probabilities with proofs, Examples. 
+10 Hrs 
+2 Random Variable and Mathematical Expectation: Random variables, 
+Probability distributions, Probability mass function, Probability density function, 
+Mathematical expectation, Join and marginal probability distributions, Properties 
+of expectation and variance with proofs. 
+06 Hrs 
+3 Theoretical Probability Distributions: Binomial distribution, Poisson 
+distribution, Normal distribution, Fitting of binomial distributions, Properties of 
+binomial, Poisson, and normal distributions, Relation between binomial and 
+normal distributions, Relation between Poisson and normal distributions, 
+Importance of normal distribution, Examples. 
+10 Hrs 
+4 Correlation: Introduction, Types of correlation, Correlation and causation, 
+Methods of studying correlation, Karl Pearson's correlation coefficient, 
+Spearman’s rank correlation, Coefficient, Properties of Karl Pearson's correlation 
+coefficient and Spearman’s rank correlation coefficient, Probable errors. 
+06 Hrs 
+5 Linear Regression Analysis: Introduction, Linear and non-linear regression, 
+Lines of regression, Derivation of regression lines of y on x and x on y, Angle 
+between the regression lines, Coefficients of regression, Theorems on regression 
+coefficient, Properties of regression coefficient. 
+06 Hrs 
+ Text Books: 
+1. S. C. Gupta, Fundamentals of Statistics, Himalaya Publishing House, 7th 
+Revised and Enlarged Edition, 2016. 
+2. G. V. Kumbhojkar; Probability and Random Processes, C. Jamnadas and 
+Co., 14th Edition, 2010. 
+3. Erwin Kreyszig, Advanced Engineering Mathematics, 9th Edition, John 
+Wiley & Sons, 2006. 
+ 
+Department of Computer Science and Design                                                                                                                35 
+
+
+===== PAGE 36 =====
+Dr. Babasaheb Ambedkar Technological University 
+4. Veerarajan T., Engineering Mathematics, Tata McGraw-Hill, New Delhi, 
+2010. 
+5. G. Haribaskaran; Probability, Queuing Theory and Reliability 
+Engineering, Laxmi Publications, 2nd Edition, 2009. 
+6. Murray Spiegel, John Schiller, R. ALU Srinivasan, Probability And 
+Statistics, Schaum's Outlines, 4th Edition, 2013. 
+ 
+Department of Computer Science and Design                                                                                                                36 
+
+
+===== PAGE 37 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Operating Systems 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1. Explain the structure, components, and types of operating 
+systems, including process, memory, file, and I/O management. 
+2. Apply CPU scheduling algorithms and multithreading models 
+to improve process performance and system throughput. 
+3. Implement process synchronization techniques, and analyze 
+deadlock conditions with appropriate prevention, avoidance, 
+and recovery strategies. 
+4. Evaluate memory management schemes, including paging, 
+segmentation, and virtual memory, using various page 
+replacement algorithms. 
+5. Analyze file system organization, storage allocation methods, 
+and disk scheduling techniques for efficiency and reliability.  
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 Introduction and Operating System Structures: Definition, Types of 
+Operating system, Real-Time operating system, System Components: System 
+Services, Systems Calls, System Programs, System structure, Virtual Machines, 
+System Design and Implementation, System Generations.  
+06 Hrs 
+2 Processes and CPU Scheduling: Process Concept, Process Scheduling, 
+Operation on process, Inter-process Communication, Cooperating processes, 
+Threads, Multithreading model, Scheduling criteria, Scheduling Algorithms, 
+Thread Scheduling, Multiple-Processor Scheduling, Scheduling Algorithms 
+evaluation.  
+06 Hrs 
+3 Process Synchronization: The critical-section problem, Critical regions, 
+Peterson‘s Solution, Synchronization Hardware, Semaphores, Classical 
+Problems of synchronization, and Monitors Deadlocks: Systems Model, 
+Deadlock characterization, Methods for handling Deadlocks, Deadlock 
+Prevention, Deadlock Avoidance, Deadlock Detection, Recovery from Deadlock, 
+Combined approach to deadlock Handling.  
+06 Hrs 
+4 Memory Management: Basic concept, Logical and Physical address map, 
+Memory allocation: Continuous Memory Allocation, Fixed and variable 
+partition, Internal and external fragmentation and compaction, Paging: Principle 
+of operation, Page allocation – Hardware support for paging, Protection and 
+sharing, Disadvantages of paging; Segmentation. Virtual Memory: Basics of 
+Virtual Memory – Hardware and control structures – Locality of reference, Page 
+fault, Working Set, Dirty page / Dirty bit – Demand paging, Page Replacement 
+algorithms: Optimal, First in First Out (FIFO), Second Chance (SC), Not 
+recently used (NRU) and Least Recently used (LRU).  
+10 Hrs 
+5 File Management: File Concept, Access methods, File types, File operation, 
+Directory and disk structure, File System Structure, File System Implementation, 
+Allocation methods (contiguous, linked, indexed), Free-space management (bit 
+vector, linked list, grouping), directory implementation (linear list, hash table), 
+08 Hrs 
+Department of Computer Science and Design                                                                                                                37 
+
+
+===== PAGE 38 =====
+Dr. Babasaheb Ambedkar Technological University 
+efficiency and performance. Mass-Storage Structure: Disk Structure, Disk 
+attachment, Disk scheduling, Disk management, Swap Space Management. 
+ Text/Reference Books: 
+1. Abraham Silberschatz, Peter B. Galvin and Greg Gagne, Operating 
+System Concepts, Wiley Publication, 8th Edition, 2008. 
+2. Andrew S. Tanenbaum, Modern Operating System, PHI Publication, 4th 
+Edition, 2015. 
+3. D. M. Dhamdhere, Systems Programming and Operating Systems, 
+McGraw-Hill, 2nd Edition, 1996. 
+4. Garry Nutt, Operating Systems Concepts, Pearson Publication, 3rd 
+Edition, 2003. 
+5. Harvey M. Deitel, An Introduction to Operating Systems, Addison 
+Wesley Publication, 2nd Edition, 1990. 
+6. Thomas W. Doeppner, Operating System in Depth: Design and 
+Programming, Wiley Publication, 2011.  
+ 
+ 
+Department of Computer Science and Design                                                                                                                38 
+
+
+===== PAGE 39 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Constitution of India 
+Examination 
+Scheme 
+TH 2 Course Objectives: 
+1. Explain the historical background, sources, features, and key 
+provisions of the Indian Constitution, including citizenship, 
+fundamental rights, duties, and directive principles. 
+2. Describe the structure, roles, and functions of the Union and 
+State governments, and analyze the relationship between the 
+Centre and States. 
+3. Interpret the organization and functioning of local 
+self-government institutions and evaluate their role in 
+strengthening grassroots democracy. 
+4. Analyze the functions of the Election Commission and other 
+constitutional bodies related to the welfare of marginalized 
+communities and women. 
+CA 50 
+PR - MSE - 
+CR AU ESE - 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 Introduction: Constitution’ meaning of the term, Indian Constitution: Sources 
+and constitutional history, Features: Citizenship, Preamble, Fundamental Rights 
+and Duties, Directive, Principles of State Policy. 
+05 Hrs 
+2 Union Government and its Administration: Structure of the Indian Union: 
+Federalism, Centre- State, relationship, President: Role, power and position, PM 
+and Council of ministers, Cabinet and Central Secretariat, Lok Sabha, Rajya 
+Sabha. 
+05 Hrs 
+3 State Government and its Administration 
+Governor: Role and Position, CM and Council of Ministers, State Secretariat: 
+Organisation, Structure and Functions. 
+04 Hrs 
+4 Local Administration: District’s Administration head: Role and Importance, 
+Municipalities: Introduction, Mayor and role of Elected Representative, CEO of 
+Municipal Corporation, Pachayati Raj: Introduction, PRI: Zila Pachayat, Elected 
+officials and their roles, CEO Zila Pachayat: Position and role, Block level: 
+Organizational Hierarchy (Different departments), Village level: Role of Elected 
+and Appointed officials, Importance of grass root democracy. 
+05 Hrs 
+5 Election Commission: Election Commission: Role and Functioning, Chief 
+Election Commissioner and Election Commissioners, State Election 
+Commission: Role and Functioning, Institute and Bodies for the welfare of 
+SC/ST/OBC and women. 
+05 Hrs 
+ Text/Reference Books: 
+1. Sastry, T. S. N., (2005). India and Human Rights: Reflections, Concept 
+Publishing Company India (P Ltd.). 
+2. Nirmal, C.J., (1999). Human Rights in India: Historical, Social and 
+Political Perspectives (Law in India), Oxford India. 
+ 
+ 
+Department of Computer Science and Design                                                                                                                39 
+
+
+===== PAGE 40 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Life of Bharat Ratna Dr. Babasaheb Ambedkar 
+Examination 
+Scheme 
+TH 1 Course Objectives: 
+1. Analyze the socio-political context of Dr. Ambedkar’s era and 
+his role in the Indian freedom struggle and social reform 
+movements. 
+2. Evaluate Dr. Ambedkar’s contributions to the framing of the 
+Indian Constitution and his vision for social justice and 
+empowerment. 
+3. Interpret Dr. Ambedkar’s views on Marxism, class struggle, and 
+caste, and assess their relevance to contemporary Indian society 
+and economic policy. 
+CA 50 
+PR - MSE - 
+CR 1 ESE - 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 Introduction to the socio-political context of Ambedkar's era, British 
+Colonialism, Indian National Movement, Caste Hierarchy, Untouchability, 
+Social Reform Movements, Role in the Indian freedom struggle. 
+05 Hrs 
+2 Contributions to the Constitution of India, Vision for social justice and 
+empowerment. 
+05 Hrs 
+3 Dr. Ambedkar and Marxism: An Exploration of His Thoughts on Marxism, 
+Common ground with Marxism, Focus on class struggle, Caste vs. Caste, 
+Primacy of Caste in Indian Society, Economic ideas and policies 
+05 Hrs 
+ 
+Department of Computer Science and Design                                                                                                                40 
+
+
+===== PAGE 41 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Design and Analysis of Algorithm Laboratory 
+Examination 
+Scheme 
+TH -  
+  
+CA 60 
+PR 2 MSE - 
+CR 1 ESE 40 
+ 
+List of Experiments: 
+ 
+1. Implementation of Binary Search. 
+2. Implementation of finding maximum and minimum numbers using divide and conquer. 
+3. Implementation of Merge / Quick sort. 
+4. Implementation of Selection sort. 
+5. Implementation of Job Sequencing with deadlines. 
+6. Program for finding the minimum cost Spanning Tree. 
+7. Implementation of single-source shortest path. 
+8. Implementation of all-pairs shortest path. 
+9. Program for Tree traversal techniques. 
+10. Program for Graph Traversal Technique.  
+Department of Computer Science and Design                                                                                                                41 
+
+
+===== PAGE 42 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Modern Indian Languages  
+(A) Marathi 
+Examination 
+Scheme 
+TH 2 Course Objectives: 
+ 
+  
+CA 20 
+PR - MSE 20 
+CR 2 ESE 60 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 मराठीचा उगम आ ण  वकास: मराठीचा उगम आ ण  वकास, मराठी भाषेवर संत 
+परंपरेचा प्रभाव- ज्ञानेश्वर, तुकाराम, नामदेव आ ण एकनाथ यांच्या रचनांचा अभ्यास, 
+मराठीत बखरी लेखन व इ तहास दश न, आधु नक मराठी आ ण सुधारणा चळवळी- 
+ टळक, फुले, आ ण आगरकर यांचे योगदान. 
+02 Hrs 
+2 स्वातंत्र्यानंतरची मराठी भाषा: महाराष्ट्र राज्य  न म ती व मराठीचा अ धकृत दजा , 
+ डिजटल युगातील मराठी भाषा : ब्लॉग, सोशल मी डया आ ण ई-सा हत्य, मराठी भाषा 
+संरक्षणासाठी उपाययोजना,  शक्षण व्यवस्थेतील मराठीचा वापर, जाग तक स्तरावर 
+मराठी भाषेचा प्रभाव. 
+02 Hrs 
+3 मराठी लेखनाचे  नयम आवण व्याकरण: सं ध, वाक्यप्रकार ( वधानाथ  वाक्य, प्रश्नाथ  
+वाक्य, आज्ञाथ  वाक्य इ.),  वराम चन्हे आ ण त्यांचे उपयोग, शुद्धलेखन, समानाथी 
+शब्द (पया यवाची शब्द),  वरुद्धाथी शब्द. 
+02 Hrs 
+4 लेखन कौशल्य: लेखन कौशल्याचा प रचय, लेखन कौशल्याचे महत्त्व आ ण 
+आवश्यकता ▪ पत्रलेखन ▪  नबंध लेखन ▪ वृत्तलेखन (वृत्तपत्रीय लेखन) ▪ इ तवृत्त लेखन ▪ 
+सारांश लेखन 
+02 Hrs 
+5 भाषांतर (मराठीतून इंग्रजी आ ण इंग्रजीतून मराठी): भाषांतराचा मूलभूत प रचय- 
+भाषांतराची व्याख्या आ ण स्वरूप, महत्त्व आ ण उपयोग, भाषांतराचे प्रकार इ. ▪ 
+पा रभातषक शब्दावली, मराठीतून इंग्रजी आ ण इंग्रजीतून मराठी भाषांतर. 
+02 Hrs 
+ Text / Reference Books: 
+1. प्रशास नक लेखन, भाषा संचालनालय , महाराष्ट्र शासन, मुंबई १९६६  
+2. सुगम मराठी व्याकरण व लेखन - मो.रा. वाळंबे 
+3. "अनुवाद तसद्धांत आ ण प्रयोग" – डॉ. भालचंद्र नेमाडे (लोकवाङ्मय गृह 
+प्रकाशन) 
+4. मराठी भाषा आ ण सा हत्याचा इ तहास –   व.का. राजवाडे प्रकाशक : राजवाडे 
+संशोधन मंडळ, धुळे 
+5. भाषांतर :  सद्धांत आ ण प्रयोग – डॉ. अशोक केळकर प्रकाशक : लोकवाङ्मय 
+गृह, मुंबई 
+ 
+ 
+Department of Computer Science and Design                                                                                                                42 
+
+
+===== PAGE 43 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Modern Indian Languages  
+(B) Hindi 
+Examination 
+Scheme 
+TH 2 Course Objectives: 
+ 
+  
+CA 20 
+PR - MSE 20 
+CR 2 ESE 60 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1  हंदी भाषा का उद् भ और स्रोत: ▪  हंदी भाषा की उत्प त्त और स्वरूप ▪ संस्कृत, प्राकृत 
+और अपभ्रंश से  हंदी का  वकास ▪  हंदी की प्रमुख बो लयााँ (ब्रज, अवधी, खडी बोली, 
+भोजपुरी, राजस्थानी आदी) ▪  हंदी पर फारसी, अरबी और अंग्रेजी भाषा का प्रभाव. 
+02 Hrs 
+2 स्वातंतंत्र्योत्तर काल में  हंदी भाषा ▪ प्रशासन,  शक्षा और संचार माध्यमों में  हंदी की 
+भू मका ▪ राजभाषा के रूप में  हंदी – संवैधा नक िस्थ त और व्यावहा रक उपयोग ▪  हंदी 
+का वैि वक  वस्तार और  डिजटल माध्यमों में  हंदी की उपिस्थ त ▪ प्रशासन और संचार 
+माध्यमों में  हंदी 
+02 Hrs 
+3  हंदी भाषा लेखन के  नयम और व्याकरण ▪ व णमाला ▪ शब्द-भेद ▪ सं ध ▪ वाक्य रचना 
+▪ वत नी ▪ उपसग , प्रत्यय और शब्द  नमा ण की प्र  या  ▪  वराम  चन्हों का प्रयोग ▪ 
+पया यवाची शब्द ▪  वलोम शब्द. 
+02 Hrs 
+4 लेखन कौशल ▪ पत्र लेखन ▪ प्र तवेदन ( रपो ट) लेखन ▪  वज्ञिप्त, नो टस और प रपत्र 
+लेखन  नबंध लेखन ▪ सार लेखन. 
+02 Hrs 
+5 अनुवाद  (अंग्रेजी से  हंदी और  हंदी से अंग्रेजी) 
+अनुवाद :  सद्धांत और परंपरा, अनुवाद : क्षेत्र, प्रकार, पा रभाषीक शब्दावली, अंग्रेजी से 
+ हंदी और  हंदी से अंग्रेजी अनुवाद 
+02 Hrs 
+ Text / Reference Books: 
+1. " हंदी भाषा का उद्भव और  वकास" – डॉ. हरीशचंद्र वमा  (लोकभारती प्रकाशन) 
+2. " हंदी भाषा का इ तहास" – डॉ. राम वलास शमा  (राजकमल प्रकाशन) 
+3.  "भारत में राजभाषा  हंदी" – डॉ.  वश्वनाथ प्रसाद (भारतीय राजभाषा पररषद) 
+4. " हंदी व्याकरण और रचना" – डॉ. हरीशचंद्र वमा  (लोकभारती प्रकाशन) 
+5. " हंदी लेखन कौशल" – डॉ. रमेश गुप्ता (सातहत्य भवन) 
+6. "अनुवाद  वज्ञान और  सद्धांत" – डॉ. ओमप्रकाश (राजकमल प्रकाशन) 
+ 
+ 
+Department of Computer Science and Design                                                                                                                43 
+
+
+===== PAGE 44 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Modern Indian Languages  
+(C) Sanskrit 
+Examination 
+Scheme 
+TH 2 Course Objectives: 
+ 
+  
+CA 20 
+PR - MSE 20 
+CR 2 ESE 60 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 Introduction to Sanskrit: Importance and history of Sanskrit, Sanskrit 
+alphabets (Varnamala), Swaras (Vowels), Vyanjanas (Consonants), 
+Pronunciation and script (Devanagari). 
+02 Hrs 
+2 Basic Grammar: Nouns, pronouns, Grammatical numbers, Grammatical 
+genders, Grammatical person, Verbs, Tenses, Sandhi (Combination of letters), 
+Karaka (Case system) – Nominative, Accusative, Instrumental, etc., Vibhakti 
+(Declensions of nouns and pronouns), Linga (Gender: Masculine, Feminine, 
+Neuter), Vakya Rachana (Sentence construction). 
+02 Hrs 
+3 Simple Vocabulary and Sentence Formation: Basic words and their meanings 
+(nature, family, animals, objects, etc.), Greetings and basic conversational 
+phrases, Formation of simple sentences 
+02 Hrs 
+4 Selected Sanskrit Shlokas and Subhashitas: Recitation and meaning of simple 
+verses from Bhagavad Gita, Hitopadesha, or Panchatantra, Common proverbs 
+(Subhashitas) 
+02 Hrs 
+5 Reading and Writing Practice: Reading simple Sanskrit texts, Writing small 
+paragraphs in Sanskrit 
+02 Hrs 
+   
+ 
+Department of Computer Science and Design                                                                                                                44 
+
+
+===== PAGE 45 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Operating Systems Laboratory  
+Examination 
+Scheme 
+TH -  
+  
+CA 60 
+PR 2 MSE – 
+CR 1 ESE 40 
+ 
+Operating Systems Laboratory: 
+ 
+1. Hands on Unix Commands 
+2. Shell programming for file handling. 
+3. Shell Script programming using the commands grep, awk, and sed. 
+4. Implementation of various CPU scheduling algorithms (FCFS, SJF, Priority). 
+5. Implementation of various page replacement algorithms (FIFO, Optimal, LRU). 
+6. Concurrent programming; use of threads and processes, system calls (fork and v-fork). 
+7. Implementation of Synchronization primitives – Semaphore, Locks and Conditional Variables. 
+8. Implementation of Producer-Consumer problem, Bankers algorithm. 
+9. Implementation of various memory allocation algorithms, (First fit, Best fit, and Worst fit), Disk. 
+10. Scheduling algorithms (FCFS, SCAN, SSTF, C-SCAN). 
+ 
+Department of Computer Science and Design                                                                                                                45 
+
+
+===== PAGE 46 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+ 
+Teaching 
+Scheme 
+Semester IV 
+Object Oriented Modelling Laboratory  
+Examination 
+Scheme 
+TH -  
+  
+CA 60 
+PR 2 MSE – 
+CR 1 ESE 40 
+ 
+List of Experiments: 
+ 
+    1. Study of E- R Diagram 
+    2. Study of Use case Diagram 
+    3. Study of Activity Diagram 
+    4. Study of Class Diagram 
+    5. Study of Interaction Diagram 
+    6. Study of Collaboration Diagram 
+    7. Study of State Chart Diagram 
+    8. Study of Package Diagram 
+    9. Study of Component Diagram 
+    10. Study of Deployment Diagram 
+    11. Identify use cases and develop the Use Case model. 
+    12. To develop a mini project for Exam Registration system,  
+Department of Computer Science and Design                                                                                                                46 
+
+
+===== PAGE 47 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Exit Course 
+Full Stack Development 
+Examination 
+Scheme 
+TH - Course Objectives: 
+ 
+  
+CA 60 
+PR 16 MSE - 
+CR 8 ESE 40 
+COURSE CONTENT 
+Unit 
+No. Topic Hours 
+1 Bootstrap: Introduction to Bootstrap, Bootstrap Basics, Bootstrap Grids, 
+Bootstrap Themes, Bootstrap CSS, Bootstrap JS. 
+02 Hrs 
+2 JavaScripts: Introduction to JavaScript, JavaScript Language Basics, JavaScript 
+Events, JavaScript Strings, JavaScript Type Conversion, JavaScript RegExp, 
+JavaScript Error, JavaScript Hoisting,  
+02 Hrs 
+3 jQuery: jQuery Events, jQuery Effects, jQuery HTML, jQuery Traversing,  
+jQuery AJAX & Misc. 
+02 Hrs 
+4 PHP & MySql: Embedding PHP in HTML, Adding Dynamic Content, 
+Accessing Form Variables, Storing and retrieving data, Using Arrays perform 
+different operations, String Manipulation, and Regular Expressions. 
+02 Hrs 
+5 MVC with Laravel: Laravel Installation, Working with Forms, Working with 
+Controller, Laravel Blade Template with Bootstrap, Responses with Html, 
+Laravel Migration, Laravel Requests, Models; Laravel Eloquent ORM, Build a 
+Complete App in Laravel. 
+02 Hrs 
+ Text / Reference Books: 
+1. Learning PHP, MySQL, JavaScript, CSS & HTML5: A Step-by-Step 
+Guide to Creating Dynamic Websites by Robin Nixon. 
+2. Full-Stack JavaScript Development by Eric Bush. 
+3. Web Design with HTML, CSS, JavaScript, and JQuery Set Book by Jon 
+Duckett Professional JavaScript for Web Developers Book by Nicholas 
+C. Zakas. 
+4. “Laravel: Up and Running" by Matt Stauffer. 
+5. Title: Head First jQuery by Ryan Benedetti, Ronan Cranley, September 
+2011, O'Reilly Media, Inc. 
+ 
+Lab Assignments: 
+ 
+1. Create a responsive webpage using Bootstrap classes for typography, buttons, alerts, and tables. 
+Apply proper layout and spacing. 
+2. Design a multi-column layout using Bootstrap's grid system. Include responsive breakpoints 
+for mobile, tablet, and desktop views. 
+3. Develop a login/registration page using Bootstrap form controls and implement form validation 
+using Bootstrap's built-in utilities and JavaScript. 
+Department of Computer Science and Design                                                                                                                47 
+
+
+===== PAGE 48 =====
+Dr. Babasaheb Ambedkar Technological University 
+4. Write a script to perform simple DOM manipulations like hiding/showing content, changing text, 
+and style on button click using JavaScript events. 
+5. Create a form where input strings are validated, formatted, and manipulated using string methods and 
+type conversion. 
+6. Demonstrate function and variable hoisting using examples. Show the difference between var, 
+let, and const with scope illustrations. 
+7. Create a dynamic webpage that responds to user actions like clicks, hover, and form input 
+using jQuery event listeners and animation effects. 
+8. Develop a web page that fetches data asynchronously using jQuery AJAX (e.g., weather API 
+or random user data API). Display results dynamically. 
+9. Write PHP scripts that perform sorting, searching, and merging operations on arrays. Validate 
+input using regular expressions and manipulate strings (e.g., format names or extract domains 
+from emails). 
+10. Develop a complete Laravel-based CRUD application (e.g., blog, task manager, or product 
+inventory) using routes, controllers, models, migrations, and Blade templates. Include 
+user-friendly error messages and Bootstrap styling. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                48 
+
+
+===== PAGE 49 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+Teaching 
+Scheme 
+Semester V 
+Machine Learning 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1.     
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+  
+COURSE CONTENT 
+Unit 
+No. 
+Topic Hours 
+1 Introduction to Machine Learning 
+Introduction to Machine Learning: Definition of Machine Learning, 
+Definition of learning. Classification of Machine Learning: Supervised 
+learning, unsupervised learning, Reinforcement learning, Semi-supervised 
+learning. Categorizing based on required Output: Classification, Regression, 
+and Clustering. Difference in ML and Traditional Programming, Definition 
+of Data, Information and Knowledge. Split data in Machine Learning: 
+Training Data, Validation Data and Testing Data. Machine Learning: 
+Applications. 
+07 Hrs 
+2 Machine Learning - Performance Metrics 
+Performance Metrics for Classification Problems- Confusion Matrix, 
+Classification Accuracy, Classification Report- Precision, Recall or 
+Sensitivity, Support, F1 Score, AUC (Area Under ROC curve). Performance 
+Metrics for Regression Problems- Mean Absolute Error (MAE), Mean 
+Square Error (MSE), R Squared (R2). 
+07 Hrs 
+3 Linear and Logistic Regression 
+Introduction to linear regression: Introduction to Linear Regression, Optimal 
+Coefficients, Cost function, Coefficient of Determination, Analysis of Linear 
+Regression using dummy Data, Linear Regression Intuition. Multivariable 
+regression and gradient descent: Generic Gradient Descent, Learning Rate, 
+Complexity Analysis of Normal Equation Linear Regression, how to find 
+More Complex Boundaries, Variations of Gradient Descent. Logistic 
+regression: Handling Classification Problems, Logistic Regression, Cost 
+Function, Finding Optimal Values, Solving Derivatives, Multiclass Logistic 
+Regression, Finding Complex Boundaries and Regularization, Using Logistic 
+Regression from Sklearn. 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                49 
+
+
+===== PAGE 50 =====
+Dr. Babasaheb Ambedkar Technological University 
+4 Decision Trees and Random Forests 
+Decision trees: Decision Trees, Decision Trees for Interview call, Building 
+Decision Trees, Getting to Best Decision Tree, Deciding Feature to Split on, 
+Continuous Valued Features Code using Sklearn decision tree, information 
+gain, Gain Ratio, Gini Index, Decision Trees & Overfitting, Pruning. 
+Random forests: Introduction to Random Forests, Data Bagging and Feature 
+Selection, Extra Trees, Regression using decision Trees and Random Forest, 
+Random Forest in Sklearn. 
+07 Hrs 
+5 Naive Bayes, KNN and SVM 
+Naive Bayes: Bayes Theorem, Independence Assumption in Naive Bayes, 
+Probability estimation for Discrete Values Features, how to handle zero 
+probabilities, Implementation of Naive Bayes, Finding the probability for 
+continuous valued features, Text Classification using Naive Bayes. 
+K-Nearest Neighbours: Introduction to KNN, Feature scaling before KNN, 
+KNN in Sklearn, Cross Validation, Finding Optimal K, Implement KNN, 
+Curse of Dimensionality, Handling Categorical Data, Pros & Cons of KNN. 
+Support Vector Machine: Intuition behind SVM, SVM Cost Function, 
+Decision Boundary & the C parameter, using SVM from Sklearn, Finding 
+Non-Linear Decision Boundary, Choosing Landmark Points, Similarity 
+Functions, how to move to new dimensions, Multi-class Classification, Using 
+Sklearn SVM on Iris, Choosing Parameters using Grid Search, Using 
+Support Vectors to Regression. 
+  
+07 Hrs 
+Department of Computer Science and Design                                                                                                                50 
+
+
+===== PAGE 51 =====
+Dr. Babasaheb Ambedkar Technological University 
+  Reference Books: 
+1.   R.O. Duda, P.E. Hart, D.G. Stork, Pattern Classification, 2/e,    
+            Wiley, 2001. 
+2.   Shai Shalev-Shwartz and Shai Ben-David, Understanding  
+            Machine Learning (From Theory to Algorithms), Cambridge  
+            University Press, First Edition, ISBN No. 978-1107-51282-5. 
+3.   A. Rostamizadeh, A. Talwalkar, M. Mohri, Foundations of  
+            Machine Learning, MIT Press. 
+4.   A. Webb, Statistical Pattern Recognition, 3/e, Wiley, 2011. 
+5.   Tom Halt, “Handbook of Software Engineering”, Clanye  
+             International, ISBN10: 1632402939. 
+Text Books: 
+1.   Ethem Alpaydın, Introduction to Machine Learning, PHI,  
+            Third Edition, ISBN No. 97881-203- 5078-6 
+2.   Christopher M. Bishop, Pattern Recognition and Machine  
+             Learning, Mcgraw-Hill, ISBN No. 0- 07- 115467-1. 
+3.   Tom Mitchell, Machine Learning, Mcgraw-Hill, First Edition,  
+             ISBN No. 0-07-1154671. 4.Giuseppe Bonaccorso, “Machine  
+             Learning Algorithms”, Packt Publishing Limited, ISBN10:  
+             1785889621, ISBN-13: 978-1785889622 
+  
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                51 
+
+
+===== PAGE 52 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester V 
+Theory of Computations 
+Examination 
+Scheme 
+TH 4 Course Objectives: 
+2.     
+CA 20 
+PR - MSE 20 
+CR 4 ESE 60 
+  
+COURSE CONTENT 
+Unit 
+No. 
+Topic Hours 
+1 Formal Language Theory and Finite Automata 
+Basic Mathematical Objects: Sets, Logic, Functions, Relations Introduction 
+to Formal language, Alphabets and languages, Finite representation of 
+language, Finite Automata (FA): An Informal Picture of FA, Finite State 
+Machine (FSM), Language accepted by FA, Definition of Regular Language, 
+Deterministic and Nondeterministic FA (DFA and NFA), epsilon- NFA, FA 
+with output: Moore and Mealy machines -Definition, models, 
+inter-conversion. Application of FA: Text Search.  
+07 Hrs 
+2 Regular Expressions (RE) and Languages 
+Operators of RE, Building RE, Precedence of operators, Algebraic laws for 
+RE, Conversions: NFA to DFA, RE to DFA, DFA to RE, State/loop 
+elimination, Arden’s theorem, Properties of Regular Languages: Pumping 
+Lemma for Regular languages, Closure and Decision properties, 
+Applications of RE: Regular Expressions in UNIX, Lexical analysis, Finding 
+patterns in text. 
+07 Hrs 
+3 Context Free Grammars (CFG) and Languages 
+Introduction, Regular Grammar, Context Free Grammar Definition, 
+Derivations, Language of a grammar, sentential forms, Parse trees- inference, 
+derivations, parse trees, Ambiguity in grammar and Languages- ambiguous 
+Grammar, Simplification of CFG, Normal Forms- Chomsky normal form, 
+Greibach normal form, Closure properties of CFL, Decision properties of 
+CFL's, Chomsky Hierarchy, Application of CFG: Parsers, The YACC 
+Parser-Generator, Markup languages, XML and Document Type Definitions.  
+07 Hrs 
+4 Pushdown Automata (PDA) & Linear Bounded Automata (LBA)  
+Definition of the PDA, Languages of a PDA, Equivalence of Acceptance by 
+Final State & Empty stack, Equivalence of PDA's and CFG's, Deterministic 
+PDA, PDA and Context Free Language, Definition of Linear Bounded 
+Automata, Language of LBA, LBA and Context Sensitive Language. 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                52 
+
+
+===== PAGE 53 =====
+Dr. Babasaheb Ambedkar Technological University 
+5 Turing Machines (TM) 
+Problems that computers cannot solve, Turing Machine: Notation for the 
+TM, Instantaneous description for TM, Transition diagrams for TM, The 
+Language of Turing Machine, TM and Halting, Programming techniques for 
+TM's, Extensions to the basic TM, Turing Machines and Computers, 
+Church-Turing Thesis, Universal Turing Machines. 
+  
+07 Hrs 
+  Reference Books: 
+1. John Martin, “Introduction to Languages of The Theory of Computation”, 
+2nd Edition, Mc Graw Hill Education, ISBN-13: 978-1-25-900558-9, 
+ISBN-10: 1-25-900558-5 
+2. Sanjeev Arora and Boaz Barak, “Computational Complexity: A Modern 
+Approach”, Cambridge University Pre ss, ISBN:0521424267 
+9780521424264 
+3. Daniel Cohen, “Introduction to Computer Theory”, Wiley & Sons, ISBN 
+97881265133454. 
+4. J. Carroll & D Long, “Theory of Finite Automata”, Prentice Hall, ISBN 
+0-13-9137084 
+5. Kavi Mahesh, “Theory of Computation: A Problem-Solving Approach”, 
+Wiley India, ISBN10 8126533110 
+6. Michael Sipser, “Introduction to the Theory of Computation”, Cengage 
+Learning, ISBN-13: 9781133187813 
+7. Vivek Kulkarni, “Theory of Computation”, Oxford University Press, ISBN 
+0-19808458 
+Text Books: 
+1. John E. Hopcroft, Rajeev Motwani, Jeffrey D. Ullman, “Introduction to 
+Automata Theory Languages and Computation”, Addison-Wesley, ISBN 
+0-201-44124-1. 
+2. H.L. Lewis, Christos H. Papadimitriou, “Elements of the Theory of 
+Computation”, Prentice Hall, ISBN-10: 0132624788; ISBN-13: 
+978-0132624787 
+  
+  
+  
+ 
+ 
+  
+Department of Computer Science and Design                                                                                                                53 
+
+
+===== PAGE 54 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester V 
+Software Engineering and Project Management 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+3.     
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+  
+COURSE CONTENT 
+Unit 
+No. 
+Topic Hours 
+1 Introduction to Software Engineering, Software Process Models 
+Software Engineering Fundamentals: Nature of Software, Software 
+Engineering Principles, The Software Process, Software Myths. Process 
+Models: A Generic Process Model, Prescriptive Process Models: The 
+Waterfall, Incremental Process (RAD), Evolutionary Process, Unified 
+Process, Concurrent. 
+Advanced Process Models & Tools: Agile software development: Agile 
+methods, Plan driven and agile development, Extreme programming 
+Practices, Testing in XP, Pair programming. Introduction to agile tools: JIRA, 
+Kanban, Case Studies: An information system (mental health-care system), 
+wilderness weather system. 
+07 Hrs 
+2 Software Requirements Engineering & Analysis 
+Requirements Engineering: User and system requirements, Functional and 
+non-functional requirements, Types & Metrics, A spiral view of the 
+requirements engineering process. 
+Requirements Specification (SRS): The software requirements 
+Specification document, the structure of SRS, Ways of writing a SRS, 
+structured & tabular SRS for an insulin pump case study. 
+Requirements elicitation & Analysis: Process, Requirements validation, 
+Requirements management. 
+07 Hrs 
+3 Design Engineering 
+Design Process & quality, Design Concepts, The design Model, 
+Pattern-based Software Design. 
+Architectural Design: Design Decisions, Views, Patterns, Application 
+Architectures. 
+Component level Design: component, Designing class-based components, 
+conducting component-level design. 
+User Interface Design: The golden rules, Interface Design steps & Analysis, 
+Design Evaluation 
+UML Design: Introduction to UML, Different types of UML digarms. 
+Introduction to Software Testing and Types of testing. 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                54 
+
+
+===== PAGE 55 =====
+Dr. Babasaheb Ambedkar Technological University 
+4 Project Management: Process, Metrics, Estimations & Risks 
+Project Management Concepts: The Management Spectrum, People, 
+Product, Process, Project, The W5HH Principle, Metrics in the Process and 
+Project Domains, Software Measurement: size & function-oriented metrics 
+(FP & LOC), Metrics for Project and Software Quality. 
+Project Estimation: Observations on Estimation, Project Planning Process, 
+Software Scope and feasibility, Resources: Human Resources, Reusable 
+software, Environmental Resources. Software Project Estimation, 
+Decomposition Techniques, Empirical Estimation Models: Structure, 
+COCOMO II, Estimation of Object-oriented Projects, Specialized 
+Estimation. 
+Project Scheduling: Basic Concepts, Defining a Task Set for the Software 
+Project, Defining Task Network, Scheduling with time-line charts, Schedule 
+tracking Tools: - Microsoft Project, Daily Activity Reporting & Tracking 
+(DART). 
+07 Hrs 
+5 Project Management: Risk Management, Configuration Management, 
+Maintenance & Reengineering 
+Project Risk Management: Risk Analysis & Management: Reactive versus 
+Proactive Risk Strategies, Software Risks, Risk Identification, Risk 
+Projection, Risk Refinement, Risk Mitigation, Risks Monitoring and 
+Management, The RMMM plan for case study project. 
+Software Configuration Management: The SCM repository, SCM process, 
+Configuration management for WebApps. 
+Maintenance & Reengineering: Software Maintenance, Software 
+Supportability, Reengineering, Business Process Reengineering, Software 
+Reengineering, Reverse Engineering, Restructuring, Forward Engineering. 
+  
+  
+07 Hrs 
+Department of Computer Science and Design                                                                                                                55 
+
+
+===== PAGE 56 =====
+Dr. Babasaheb Ambedkar Technological University 
+  Reference Books: 
+1.   Carlo Ghezzi, “Fundamentals of Software Engineering",  
+            Prentice Hall India, ISBN-10: 0133056996. 
+2.   Rajib Mall, “Fundamentals of Software Engineering”,  
+            Prentice Hall India, ISBN-13: 978- 8120348981. 
+3.   Pankaj Jalote, “An Integrated Approach to Software  
+            Engineering”, Springer, ISBN 13: 9788173192715. 
+4.   S K Chang, “Handbook of Software Engineering and  
+            Knowledge Engineering”, World Scientific, Vol I, II, ISBN:  
+            978-981-02-4973-1. 
+5.            Tom Halt, “Handbook of Software Engineering”, Clanye  
+             International, ISBN10: 1632402939. 
+Text Books: 
+1.   Roger Pressman, “Software Engineering: A Practitioner’s  
+             Approach”, McGraw Hill, ISBN 0–07–337597–7. 
+2.   Ian Sommerville, “ Software Engineering”, Addison and  
+            Wesley, ISBN 0-13-703515-2. 
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Department of Computer Science and Design                                                                                                                56 
+
+
+===== PAGE 57 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester V 
+Database System Design 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1.        
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+  
+COURSE CONTENT 
+  
+Unit 
+No. 
+Topic Hours 
+1 Introduction to Database Management Systems and ER Model 
+Introduction, Purpose of Database Systems, Database-System Applications, 
+View of Data, Database Languages, Database System Structure, Data 
+Models. 
+Database Design and ER Model: Entity, Attributes, Relationships, 
+Constraints, Keys, Design Process, Entity- Relationship Model, ER Diagram, 
+Design Issues, Extended E-R Features, converting ER and EER diagram into 
+tables. 
+07 Hrs 
+2 SQL and PL/SQL 
+SQL: Characteristics and Advantages, SQL Data Types and Literals, DDL, 
+DML, DCL, TCL, SQL Operators. 
+Tables: Creating, Modifying, Deleting, Updating. 
+SQL DML Queries: SELECT Query and clauses, Index and Sequence in 
+SQL. Views: Creating, Dropping, Updating using Indexes, Set Operations, 
+Predicates and Joins, Set membership, Tuple Variables, Set comparison, 
+Ordering of Tuples, Aggregate Functions, SQL Functions, Nested Queries. 
+PL/SQL: Concept of Stored Procedures and Functions, Cursors, Triggers, 
+Assertions, Roles and Privileges. 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                57 
+
+
+===== PAGE 58 =====
+Dr. Babasaheb Ambedkar Technological University 
+3 Relational Database Design and Database Transaction Management 
+Relational Model: Basic concepts, Attributes and Domains, CODD's Rules. 
+Relational Integrity: Domain, Referential Integrities, Enterprise Constraints. 
+Database Design: Features of Good Relational Designs, Normalization, 
+Atomic Domains and First Normal Form, Decomposition using Functional 
+Dependencies, Algorithms for Decomposition, 2NF, 3NF, BCNF. 
+Introduction to Database Transaction, Transaction states, ACID properties, 
+Concept of Schedule, Serial Schedule. 
+Serializability: Conflict and View, Cascaded Aborts, Recoverable and 
+Non-recoverable Schedules. 
+Concurrency Control: Lock-based, Time-stamp based Deadlock handling. 
+Recovery methods: Shadow Paging and Log-Based Recovery, Checkpoints. 
+Log-Based Recovery: Deferred Database Modifications and Immediate 
+Database Modifications. 
+  
+  
+07 Hrs 
+4 NoSQL Databases 
+Introduction to Distributed Database System, Advantages, Disadvantages, 
+CAP Theorem. 
+Types of Data: Structured, Unstructured Data and Semi-Structured Data. 
+NoSQL Database: Introduction, Need, Features. Types of NoSQL 
+Databases: Key-value store, document store, graph, wide column stores, 
+BASE Properties, Data Consistency model, ACID Vs BASE, Comparative 
+study of RDBMS and NoSQL. 
+MongoDB (with syntax and usage): CRUD Operations, Indexing, 
+Aggregation, MapReduce, Replication, Sharding. 
+07 Hrs 
+5 Advances in Databases 
+Emerging Databases: Active and Deductive Databases, Main Memory 
+Databases, Semantic Databases. 
+Complex Data Types: Semi-Structured Data, Features of Semi-Structured 
+Data Models. Nested Data Types: JSON, XML. 
+Object Orientation: Object-Relational Database System, Table Inheritance, 
+Object- Relational Mapping. 
+Spatial Data: Geographic Data, Geometric Data. 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                58 
+
+
+===== PAGE 59 =====
+Dr. Babasaheb Ambedkar Technological University 
+  Reference Books: 
+1. C J Date, “An Introduction to Database Systems”, Addison-Wesley, ISBN:  
+     0201144719. 
+2.  S.K.Singh, “Database Systems: Concepts, Design and Application”,  
+     Pearson Educations 978- 81-317-6092-5. 
+3.  Kristina Chodorow, Michael Dierolf, “MongoDB: The Definitive Guide”,  
+     O‘Reilly Publications, ISBN: 978-1-449-34468-9 
+4.  Adam Fowler, “NoSQL For Dummies”, John Wiley & Sons,  
+     ISBN-1118905628. 
+5.  Kevin Roebuck, “Storing and Managing Big Data - NoSQL, HADOOP  
+     and More”, Emereopty Limited, ISBN: 1743045743, 9781743045749. 
+6.  Joy A. Kreibich, “Using SQLite”, O'REILLY, ISBN:  
+     13:978-93-5110-934-1. 
+7.   Ivan Bayross, “SQL, PL/SQL the Programming Language of Oracle”,  
+     BPB Publications ISBN: 9788176569644, 9788176569644. 
+  
+Text Books: 
+1. SQL and Relational Theory 
+a.  (How to Write Accurate SQL code), C.J. Date, O’REILLY Publication. 
+2. SQL A Beginner’s Guide, Andy Oppel, Robert Sheldon, McGraw Hill  
+    Publication. 
+  
+  
+  
+ 
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                59 
+
+
+===== PAGE 60 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester V (Elective I) 
+Pattern Recognition 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1.        
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+COURSE CONTENT 
+Unit 
+No. 
+Topic Hours 
+1 Introduction to Pattern Recognition 
+Pattern Recognition, Classification and Description, Pattern and Feature 
+Extraction with Examples: Patterns and Features, Pattern Distortions, 
+Examples: Features Extraction Using Generalized Cylinders for 3-D object 
+Description and Classification, Generating RST Invariant Features and 
+Application to 2-D Figure Recognition, The Feature Vector and Feature 
+Space, Classifiers, Decision Regions and Boundaries and Discriminant 
+Functions. 
+Training and Learning in PR Systems: using A Priori knowledge or 
+Experience, Learning Curves, Training Approaches. 
+Pattern Recognition Approaches: Statistical, Syntactic, Neural Patten 
+Recognition Approach, Examples of Pattern Recognition Approaches. 
+07 Hrs 
+2 Statistical Pattern Recognition and Syntactic Pattern Recognition 
+Introduction to statistical pattern recognition, The Gaussian case and class 
+dependance, Discriminant function, Additional Examples. 
+Extensions: Training, Alternative Classification Procedures, Unsupervised 
+Approaches, Classifier Performance, Risk and Errors: Measurement of 
+Classification Performance, General Measures of Classification Risk. 
+Overview, Qualifying structure in Pattern Description and Recognition, 
+Grammar-Based Approach and Applications, Elements of Formal Grammars, 
+Examples of String Generation as Pattern Description, Syntactic Recognition 
+Via Parsing and other Grammars: -Recognition of Syntactic Descriptions, 
+Parsing, CYK Parsing Algorithm, ATN in Parsing, Higher Dimensional 
+Grammars, Stochastic Grammars and Applications. 
+07 Hrs 
+3 Graphical Approaches & Grammatical Inference in Syntactic Pattern 
+Recognition 
+Graphical Approaches: Graph Based Structural Representation, Graph 
+Isomorphism, A Structured Strategy to Compare Attribute Graphs, Other 
+Attributed Graph Distance or Similarity measures. Learning Via 
+Grammatical Inference: Learning Grammars, Problem formulation, 
+Grammatical Inference (GI) Approaches, Procedures to Generate 
+Constrained Grammars. 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                60 
+
+
+===== PAGE 61 =====
+Dr. Babasaheb Ambedkar Technological University 
+4 Neural Pattern Recognition 
+Introduction to Neural Networks: Neurons and Neural Nets, Neural Network 
+Structures for PR Applications, Physical Neural Networks, The Artificial 
+Neural Network Model. 
+Introduction to Neural Pattern Associators and Matrix Approaches: Neural 
+Network Based Pattern Associators, Matrix Approaches (Linear Associative 
+Mappings) and Examples. 
+07 Hrs 
+5 Feedforward Networks & Unsupervised Learning in Neural Pattern 
+Recognition 
+Multilayer, Feedforward Network Structure, Training the Feedforward 
+Network: The Delta Rule, Generalized Delta Rule (GDR), Extension of the 
+DR for Units in the Hidden layers, Pattern Associator for Character 
+Classification, Unsupervised Learning in NeurPR 
+Self-organizing Networks: Introduction, Adaptive Resonance Architectures, 
+Self-Organizing Feature Maps (Kohonen). 
+07 Hrs 
+  Reference Books: 
+1. Earl Gose, Richard Johnsonbaugh, Steve Jost, “Pattern Recognition and 
+Image Analysis”. 
+2. Andrew R.Webb, Keith D.Copsey,”Statistical Pattern Recognition”,3 rd 
+edition Wiely , ISBN:978-0-470-68227-2. 
+3. Christopher M. Bishop,”Neural network for Pattern Recognition,” Oxford 
+University Press, ISBN-978-0-19-853864-6. 
+  
+Text Books: 
+1. ROBBERT SCHALKOFF, “Pattern Recognition: Statistical, Structural  
+     and Neural Approaches”, Willey Publication, ISBN978-81-245-1370-3. 
+2. R.O.Duda, P.E.Hart and D.G.Stork, “Pattern Classification”, John  
+    Wiley,ISBN-978-0-471- 05669-0. 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+  
+Department of Computer Science and Design                                                                                                                61 
+
+
+===== PAGE 62 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester V (Elective I) 
+Data Mining and Warehousing 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+  
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+COURSE CONTENT 
+Unit 
+No. 
+Topic Hours 
+1 Introduction 
+Data Mining, Data Mining Task Primitives, Data: Data, Information and 
+Knowledge; Attribute Types: Nominal, Binary, Ordinal and Numeric 
+attributes, Discrete versus Continuous Attributes; Introduction to Data 
+Pre-processing, Data Cleaning: Missing values, Noisy data; Data integration: 
+Correlation analysis; transformation: Min-max normalization, z-score 
+normalization and decimal scaling; data reduction: Data Cube Aggregation, 
+Attribute Subset Selection, sampling; and Data Discretization: Binning, 
+Histogram Analysis. 
+07 Hrs 
+2 Data Warehouse 
+Data Warehouse, Operational Database Systems and Data Warehouses(OLTP 
+Vs OLAP), A Multidimensional Data Model: Data Cubes, Stars, Snowflakes, 
+and Fact Constellations Schemas; OLAP Operations in the Multidimensional 
+Data Model, Concept Hierarchies, Data Warehouse Architecture, The 
+Process of Data Warehouse Design, A three-tier data warehousing 
+architecture, Types of OLAP Servers: ROLAP versus MOLAP versus 
+HOLAP 
+07 Hrs 
+3 Measuring Data Similarity and Dissimilarity 
+Measuring Data Similarity and Dissimilarity, Proximity Measures for 
+Nominal Attributes and Binary Attributes, interval scaled; Dissimilarity of 
+Numeric Data: Mankowski Distance, Euclidean distance and Manhattan 
+distance; Proximity Measures for Categorical, Ordinal Attributes, Ratio 
+scaled variables; Dissimilarity for Attributes of Mixed Types, Cosine 
+Similarity 
+07 Hrs 
+4 Association Rules Mining 
+Market basket Analysis, Frequent item set, Closed item set, Association Rules, 
+a-priori Algorithm, Generating Association Rules from Frequent Item sets, 
+Improving the Efficiency of a-priori, Mining Frequent Item sets without Candidate 
+Generation: FP Growth Algorithm; Mining Various Kinds of Association Rules: 
+Mining multilevel association rules, constraint-based association rule mining, Meta 
+Rule-Guided Mining of Association Rules 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                62 
+
+
+===== PAGE 63 =====
+Dr. Babasaheb Ambedkar Technological University 
+5 Classification and Multiclass Classification 
+Introduction to: Classification and Regression for Predictive Analysis, 
+Decision Tree Induction, Rule-Based Classification: using IF-THEN Rules 
+for Classification, Rule Induction Using a Sequential Covering Algorithm. 
+Bayesian Belief Networks, Training Bayesian Belief Networks, 
+Classification Using Frequent Patterns, Associative Classification, Lazy 
+Learners-k-Nearest Neighbour Classifiers, Case-Based Reasoning. 
+Multiclass Classification, Semi-Supervised Classification, Reinforcement 
+learning, Systematic Learning, Wholistic learning and multi-perspective 
+learning. Metrics for Evaluating Classifier Performance: Accuracy, Error 
+Rate, precision, Recall, Sensitivity, Specificity; Evaluating the Accuracy of a 
+Classifier: Holdout Method, Random Sub sampling and Cross-Validation. 
+07 Hrs 
+  Reference Books: 
+1.  Matthew A. Russell, "Mining the Social Web: Data Mining Facebook,  
+     Twitter,LinkedIn, Google+, GitHub, and More" , Shroff Publishers, 2nd   
+     Edition, ISBN: 9780596006068. 
+2.  Maksim Tsvetovat, Alexander Kouznetsov, "Social Network Analysis for  
+     Startups: Finding connections on the social web", Shroff Publishers ,  
+     ISBN: 10: 1449306462. 
+  
+Text Books: 
+1.  Han, Jiawei Kamber, Micheline Pei and Jian, “Data Mining: Concepts and  
+    Techniques”, Elsevier Publishers, ISBN:9780123814791, 9780123814807. 
+2. Parag Kulkarni, “Reinforcement and Systemic Machine Learning for  
+    Decision Making” by Wiley-IEEE Press, ISBN: 978-0-470-91999-6. 
+  
+ 
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                63 
+
+
+===== PAGE 64 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester V (Elective I) 
+Internet of Things 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1.     
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+COURSE CONTENT 
+Unit 
+No. 
+Topic Hours 
+1 Introduction 
+Embedded Systems: Application Domain and Characteristic of Embedded 
+System, Real time systems and Real time scheduling, Processor basics and 
+System-On-Chip: Arduino, Raspberry Pi, Introduction to ARM Processor 
+and its architecture, Definition and Overview – History – Physical design – 
+Logical design – Levels – communication technologies – Applications 
+05 Hrs 
+2 Networking 
+Client/Server Model – An overview of internet communications: IP Address 
+– MAC addresses – TCP and UDP protocols – Application Layer Protocols – 
+AT Commands 
+05 Hrs 
+3 IoT Design Methodologies 
+Purpose – requirements – process -domain – information – service – function 
+– operation – component integration – Application development. 
+05 Hrs 
+4 Middleware for IoT 
+Platform middleware – Embedded IoT Devices - communication middleware 
+– M2M – RFID – WSN - SCADA – software middleware – Frameworks – 
+Data standards – IoT information Security – Challenges. 
+05 Hrs 
+5 Cloud of Things 
+Introduction to Cloud Storage Models – Grid – SOA - cloud computing – 
+cloud middleware – mobile cloud - Could of Things Architecture- Big-Data 
+Analytics and Visualisation – Dependability – Security –Maintainability – 
+IoT Standards. 
+05 Hrs 
+Department of Computer Science and Design                                                                                                                64 
+
+
+===== PAGE 65 =====
+Dr. Babasaheb Ambedkar Technological University 
+    
+Reference Books: 
+1. Marco Schwartz, ―Internet of Things with the Arduino Yun, Packt  
+    Publishing, 2014. 
+2. Arshdeep Bahga, Vijay K. Madisetti, ―Internet of Things A Hands-on  
+    Approach, VPT, 1st Edition, 2014.  
+3. Rolf H. Weber, Romana Weber, ―Internet of Things Legal Perspectives,  
+    Springer 2010, ISBN 978-3-642-11709-1 
+4. Bahga, Internet of Things, University Press 
+5. Raj Kamal, Internet of Things, TMH. 
+  
+Textbooks: 
+1. Honbo Zhou, ―The Internet of Things in the Cloud A Middleware  
+    Perspective, CRC Press, 2013. 
+2. Adrain Mc Ewen, Hakim Cassimally, ―Designing the Internet of Things,  
+    Wiley, 2014. 
+  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Department of Computer Science and Design                                                                                                                65 
+
+
+===== PAGE 66 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester V 
+Machine Learning Laboratory 
+Examination 
+Scheme 
+TH -   
+  
+CA 60 
+PR 2 MSE – 
+CR 1 ESE 40 
+  
+List of Experiments: 
+  
+1.      Python Libraries for Data Science 
+a. Pandas Library 
+b. Numpy Library  
+c. Scikit Learn Library 
+d. Matplotlib. 
+2.      Evaluation Metrics 
+a. Accuracy  
+b. Precision  
+c. Recall  
+d. F1-Score. 
+3.      Train and Test Sets by Splitting Learn and Test Data. 
+4.      Linear Regression. 
+5.      Multivariable Regression. 
+6.      Decision Tree Algorithm implementation. 
+7.      Random Forest Algorithm implementation. 
+8.       Naive Bayes Classification Algorithm implementation. 
+9.        K-Nearest Neighbour Algorithm implementation. 
+10.     SVM Algorithm implementation. 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+ 
+ 
+  
+Department of Computer Science and Design                                                                                                                66 
+
+
+===== PAGE 67 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester V 
+Full Stack Development 
+Examination 
+Scheme 
+TH -   
+  
+CA 60 
+PR 2 MSE – 
+CR 2 ESE 40 
+  
+List of Experiments: 
+  
+1.   Create a responsive webpage using Bootstrap classes for typography, buttons, alerts, and 
+tables. Apply proper layout and spacing. 
+2.   Design a multi-column layout using Bootstrap's grid system. Include responsive breakpoints 
+for mobile, tablet, and desktop views. 
+3.   Develop a login/registration page using Bootstrap form controls and implement form 
+validation using Bootstrap's built-in utilities and JavaScript. 
+4.   Write a script to perform simple DOM manipulations like hiding/showing content, changing 
+text, and style on button click using JavaScript events. 
+5.   Create a form where input strings are validated, formatted, and manipulated using string 
+methods and type conversion. 
+6.   Demonstrate function and variable hoisting using examples. Show the difference between 
+var, let, and const with scope illustrations. 
+7.   Create a dynamic webpage that responds to user actions like clicks, hover, and form input 
+using jQuery event listeners and animation effects. 
+8.   Develop a web page that fetches data asynchronously using jQuery AJAX (e.g., weather API 
+or random user data API). Display results dynamically. 
+9.   Write PHP scripts that perform sorting, searching, and merging operations on arrays. Validate 
+input using regular expressions and manipulate strings (e.g., format names or extract domains from 
+emails). 
+10.  Develop a complete Laravel-based CRUD application (e.g., blog, task manager, or product 
+inventory) using routes, controllers, models, migrations, and Blade templates. Include user-friendly 
+error messages and Bootstrap styling. 
+ 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+  
+Department of Computer Science and Design                                                                                                                67 
+
+
+===== PAGE 68 =====
+Dr. Babasaheb Ambedkar Technological University 
+  
+  
+Teaching 
+Scheme 
+Semester V 
+Database System Design Laboratory 
+Examination 
+Scheme 
+TH -   
+  
+CA 60 
+PR 2 MSE – 
+CR 2 ESE 40 
+  
+List of Experiments: 
+  
+1.   Study of Open-Source Relational Databases: MySQL/Oracle and Design and Develop SQL   
+DDL statements which demonstrate the use of SQL objects such as Table, View, Index, 
+Sequence. 
+2.   Design at least 10 SQL queries for suitable database application using SQL DML statements:  
+Insert, Select, Update, delete with operators, functions, and set operator, all types of Joins, 
+Sub-Query and View. 
+3.   Unnamed PL/SQL code block: Use of Control structure and Exception handling is  
+mandatory. Write a PL/SQL block of code for the following requirements: - Schema:  
+1. Borrower (Rollin, Name, Date of Issue, Name of Book, Status)  
+2. Fine (Roll_no ,Date, Amt) 
+4.   Cursors: (All types: Implicit, Explicit, Cursor FOR Loop, Parameterized Cursor) Write a  
+PL/SQL block of code using parameterized Cursor, that will merge the data available in the 
+newly created table N_RollCall with the data available in the table O_RollCall. If the data in 
+the first table already exist in the second table, then that data should be skipped. 
+5.   PL/SQL Stored Procedure and Stored Function.  
+Write a Stored Procedure namely proc_Grade for the categorization of student. If marks 
+scored by students in examination is <=1500 and marks>=990 then student will be placed in 
+distinction category if marks scored are between 989 and900 category is first class, if marks 
+899 and 825 category is Higher Second Class Write a PL/SQL block for using procedure 
+created with above requirement. Stud_Marks(name, total_marks) Result(Roll,Name, Class) 
+Frame the separate problem statement for writing PL/SQL Stored Procedure and function, 
+inline with above statement. The problem statement should clearly state the requirements. 
+6.   Database Trigger (All Types: Row level and Statement level triggers, Before and After  
+Triggers). Write a database trigger on Library table. The System should keep track of the 
+records that are being updated or deleted. The old value of updated or deleted records should 
+be added in Library_Audit table. Frame the problem statement for writing Database Triggers 
+of all types, in-line with above statement. The problem statement should clearly state the 
+requirements 
+7.   Study of Open Source NOSQL Database: MongoDB (Installation, Basic CRUD operations,  
+Execution). 
+8.   Implement aggregation and indexing with suitable example using MongoDB. Use Zipcode  
+Dataset (download from url https://media.mongodb.org/zips.json) and import in mongoDB 
+and perform following operations.  
+a. Return States with Populations above 10 million.  
+Department of Computer Science and Design                                                                                                                68 
+
+
+===== PAGE 69 =====
+Dr. Babasaheb Ambedkar Technological University 
+b. Return Average City Population by State. 
+c. Return Largest and Smallest Cities by State. 
+d. Return States with Population, 
+e. Create single field index, 
+f. Create a compound index. 
+          
+9.   Implement Map reduce operation with suitable example using MongoDB. Use Movies  
+Dataset. Write the map and reduce methods to determine the average ratings of movies. The 
+input consists of a series of lines, each containing a movie number, user number, rating, and a 
+timestamp: The map should emit movie number and list of rating and reduce should return 
+for each movie number a list of average rating. 
+10.   Write a program to implement MongoDB database connectivity with PHP/ python/Java  
+Implement Database navigation operations (add, delete, edit etc.) using ODBC/JDBC. 
+  
+Reference Books 
+1. Ivan Bayross, BPB Publication, “SQL, PL/SQL: The Programming Language of Oracle”  
+2. Kristina Chodorow, Michael Dirolf, “MangoDB: The Definitive Guide”, O’Reilly Publications  
+3. http://www.tutorialspoint.com/json/ & http://docs.mongodb.org/manual/ 
+  
+  
+  
+  
+  
+  
+  
+  
+  
+Department of Computer Science and Design                                                                                                                69 
+
+
+===== PAGE 70 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+ 
+ 
+Semester - VI 
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Department of Computer Science and Design                                                                                                                70 
+
+
+===== PAGE 71 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester VI 
+Compiler Design 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1.     
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+COURSE CONTENT 
+Unit 
+No. 
+Topic Hours 
+1 Introduction to Compiling 
+Definition, analysis of the source program, the phases of a compiler, the 
+grouping of phases, Compiler Construction tools, A simple one-pass 
+compiler. 
+07 Hrs 
+2 Lexical Analysis 
+The role of the Lexical analyzer, Input buffering, Specification of Tokens, A 
+Language for Specifying Lexical Analyzers, Design of a Lexical Analyzer 
+generator. 
+07 Hrs 
+3 Syntax Analysis 
+ The role of the Parser, Context-free grammars, Writing a Grammar, 
+Top-Down Parsing, Bottom-Up Parsing, Operator-precedence Parsing, LR 
+Parsers, Using Ambiguous Grammars, Parser Generators. 
+07 Hrs 
+4 Syntax-Directed Translation 
+Definitions, Construction of Syntax Trees, Bottom-Up Evaluation of S- 
+Attributed definitions, Top-Down Translation, Bottom-Up Evaluation of 
+Inherited attributes. Intermediate Languages, Declarations, Assignment 
+Statements, Boolean Expressions, Case Statements, Back patching, 
+Procedure Calls. 
+07 Hrs 
+5 Code Generation 
+Issues in the Design of a Code Generator, The target Machine, Run-Time 
+Storage Management, Basic Blocks and Flow Graphs, Next-Use Information, 
+Simple Code Generator, Register allocation and Assignment, The DAG 
+Representation of Basic Blocks, Generating Code from DAGs, Dynamic 
+Programming, Code Generation Algorithm, Code-Generators. 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                71 
+
+
+===== PAGE 72 =====
+Dr. Babasaheb Ambedkar Technological University 
+  Reference Books: 
+1. Hopcroft, Motwani and Ullman, Introduction to Automata Theory,  
+    Languages and Computation, Pearson Publication, 2nd Edition, 2001. 
+2. Dick Grune, Kees van Reeuwijk, Henri E. Bal, Ceriel J. H. Jacobs and  
+    Koen Langendoen, Modern Compiler Design, Springer, 2nd Edition, 2012. 
+  
+Text Book: 
+1. Aho, Sethi, Ullman, Compilers Principles, Techniques and Tools, Pearson 
+Education India, 2nd Edition, 2013 
+  
+ 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Department of Computer Science and Design                                                                                                                72 
+
+
+===== PAGE 73 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester VI 
+Computer Networks 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1.     
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+  
+COURSE CONTENT 
+  
+Unit 
+No. 
+Topic Hours 
+1 Introduction to Computer Networks 
+Communication System, Introduction of LAN, MAN, WAN, WAN 
+Acceleration, PAN, Ad-hoc Network, Network Architectures: Client-Server 
+Peer to Peer, Topologies: Star and Hierarchical, OSI Model, TCP/IP Model, 
+Design issues for Layers, Network Devices: Bridge, Switch, Router and 
+Access Point, Smart NIC. 
+07 Hrs 
+2 Logical Link Control Layer 
+Design issues: Services to Network Layer, Framing, Error Control and Flow 
+Control, Error Control: Parity Bits, Hamming Codes (7/8-bits) and CRC. 
+Flow Control Protocols: Unrestricted Simplex, Stop and Wait, Sliding 
+Window Protocol. 
+07 Hrs 
+3 Medium Access Control Layer 
+Channel allocation: Static and Dynamic, Multiple Access Protocols: Pure and 
+Slotted ALOHA, CSMA, WDMA, IEEE 802.3 Standards and Frame 
+Formats, CSMA/CD, Binary Exponential Back off algorithm, Fast Ethernet, 
+Gigabit Ethernet, IEEE 802.11a/b/g/n and IEEE 802.15 and IEEE 802.16 
+Standards, Frame formats, CSMA/CA. 
+07 Hrs 
+4 Internet Layer 
+Switching techniques, IP Protocol, IPv4 and IPv6 addressing schemes, 
+Subnetting, NAT, CIDR, ICMP, Routing Protocols: Distance Vector, Link 
+State, Path Vector, Routing in Internet: RIP, OSPF, BGP, Congestion control 
+and QoS, MPLS, Routing in MANET: AODV, DSR. 
+07 Hrs 
+5 Transport Layer and Application Layer 
+Services, Berkley Sockets, Addressing, Connection establishment, 
+Connection release, Flow control and buffering, Multiplexing, TCP 
+Congestion Control, Quality of Service (QoS), Differentiated services, 
+Protocols: TCP and UDP. Domain Name System (DNS), Hyper Text Transfer 
+Protocol (HTTP), Email: SMTP, MIME, POP3, Webmail, FTP, TELNET, 
+Dynamic Host Control Protocol (DHCP), Simple Network Management 
+Protocol (SNMP). 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                73 
+
+
+===== PAGE 74 =====
+Dr. Babasaheb Ambedkar Technological University 
+  Reference Books: 
+1. Kurose, Ross “Computer Networking a Top-Down Approach Featuring  
+    the Internet”, Pearson, ISBN-10: 0132856204. 
+2. Matthew S. G, “802.11 Wireless Networks”, O’Reilly publications, ISBN:  
+    81-7656992-5  
+3. C. Siva Ram Murthy and B. S. Manoj, “Ad Hoc Wireless Networks:  
+     Architectures and Protocols” Prentice Hall, ISBN-10: 8131706885;  
+     ISBN-13: 978-8131706886.  
+4.  Holger Karl and Andreas Willing, “Protocols and Architectures for  
+     Wireless Sensor Networks”, Wiley India, ISBN: 9788126533695.  
+5.   Eldad Perahia, Robert Stacey, “Next Generation Wireless LANs”,  
+      Cambridge, ISBN10:1107016762; ISBN-13: 978-1107016767.  
+6. Efraim Turban, Linda Volonino, Gregory R. Wood “Computer Networking  
+     a Top Down.  
+7. “Approach Featuring the Internet”, 10th Edition, Wiley; ISBN13:  
+     978-1-118-96126-1. 
+  
+Text Books: 
+1. Andrew S. Tenenbaum, “Computer Networks”, PHI, ISBN  
+    81-203-2175-8. 
+2. Fourauzan B., "Data Communications and Networking", 5th Edition, Tata  
+    McGraw- Hill, Publications, ISBN: 0 – 07 – 058408 – 7. 
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                74 
+
+
+===== PAGE 75 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+ 
+Teaching 
+Scheme 
+Semester VI   
+Information Security and Privacy  
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1.     
+2.     
+3.     
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+  
+COURSE CONTENT 
+  
+Unit 
+No. 
+Topic Hours 
+1 Information Security Introduction 
+Information Security Introduction -- Defining and Understanding security 
+through security models, Confidentiality, Integrity and Availability, formal 
+description of security, Attacks and Defences, Threats, Vulnerabilities and 
+Risk, Assurance, Prevention, Detection, Security Controls, Identification and 
+Authentication. Authorization and Access Control, Access Control Models & 
+Mechanisms and Multilevel Security, Auditing and Accountability.  
+07 Hrs 
+2 Computational Number Theory & Cryptography 
+Computational Number Theory & Cryptography - Fermat‘s theorem, Euler‘s 
+theorem, Euclid‘s algorithm, manually and computationally encrypt/decrypt, 
+sign/verify signatures for small messages using RSA, Deffie-Hellman and 
+DSA algorithms. Applied cryptography viz. Symmetric key Cryptography, 
+asymmetric Cryptography and Digital Signatures, message authentication 
+codes, hash functions and modes of cryptographic operations, Physical 
+Security.  
+07 Hrs 
+3 Operating System Security & Trusted OS 
+Operating System Security & Trusted OS-- Memory, time, file, object 
+protection requirements and techniques, Protection in contemporary 
+operating systems, ACLs, DAC, MAC, RBAC, Identification and 
+authentication, Identification goals, Authentication requirements, Human 
+authentication, Machine authentication, OS Forensics. Assurance & Trust, 
+Design principles, Evaluation criteria, Evaluation process.   
+07 Hrs 
+4 Operating System Security & Trusted OS 
+Operating System Security & Trusted OS-- Memory, time, file, object protection 
+requirements and techniques, Protection in contemporary operating systems, ACLs, 
+DAC, MAC, RBAC, Identification and authentication, Identification goals, 
+Authentication requirements, Human authentication, Machine authentication, OS 
+Forensics. Assurance & Trust, Design principles, Evaluation criteria, Evaluation 
+process.  
+07 Hrs 
+Department of Computer Science and Design                                                                                                                75 
+
+
+===== PAGE 76 =====
+Dr. Babasaheb Ambedkar Technological University 
+5 Application & Program Security 
+Application & Program Security– Flaws, Malicious code: viruses, Trojan 
+horses, worms, Program flaws: buffer overflows, time-of-check to 
+time-of-use flaws, incomplete mediation o Defenses, Software development 
+controls, Testing techniques, Secure Coding, Distributed Systems Security.  
+07 Hrs 
+  
+  
+  
+Text Books: 
+1.The Basics of Information Security by Jason Andress, Syngress 
+Publication.  
+2. Security in Computing (3rd Edition) 3rd Edition by Charles P. Pfleeger 
+(Author), Shari Lawrence Pfleeger (Author), PHI.  
+3. B. Tjaden Fundamentals of Secure Computer Systems Franklin Beedle & 
+Associates 2003.  
+4. D. Russell & G.T. Gangemi, Sr, Computer Security Basics.  
+5. W. Stallings, Network Security Essentials. Prentice Hall, 2003.  
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                76 
+
+
+===== PAGE 77 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+ 
+Teaching 
+Scheme 
+Semester VI (Elective II) 
+Game Design and Development 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1.   To explain basic concepts in statistics and 
+probability. 
+2.   To describe various probabilistic distributions. 
+3.   To apply regression and correlation techniques. 
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+  
+COURSE CONTENT 
+  
+Unit 
+No. 
+Topic Hours 
+1 Introduction to Game Design 
+Introduction to gaming: History of Video games, Gaming Platforms and 
+Player Modes, Ludology, Common Frameworks for Ludology – MDA; 
+Formal, Dramatic, and Dynamic Elements; Elemental Tetrad, Designer 
+centric & Player centric design goals, Game Genres, Player motivations 
+Story & Character development, Guiding the Player, Creating gaming 
+experience Level Design: Structure, Time, Space. 
+07 Hrs 
+2 Game Prototyping 
+The Inscribed Layer, The Dynamic Layer, The Cultural Layer. The 
+Responsibility of the Designer. The Benefits of Paper Prototypes, Paper 
+Prototyping Tools, Paper Prototyping for Interfaces, Game Concept: 2D 
+Adventure Game Level, Prototyping New Traversal Mechanics, Playtesting. 
+07 Hrs 
+3 Game Programming 
+Game Development vs Game Design, Game Programming: Evolution of 
+Video Game Programming, The Game Loop, Time and Games, Game 
+Objects. 2D Graphics: 2D Rendering Foundations, Sprites, Scrolling, Tile 
+Map. 3D Graphics: Basics, Coordinate Spaces, Lighting and Shading, 
+Visibility, World Transform. 
+07 Hrs 
+4 Input, Sound, Physics and Cameras 
+Input: Input Devices, Event-Based Input Systems, Mobile Input. Sound: Basic 
+Sound, 3DSound, Digital Signal Processing. Physics: Planes, Rays, and Line 
+Segments, Collision Geometry, Collision Detection, Physics-Based Movement, 
+Physics Middleware. Cameras: Types of Cameras, Perspective Projections, 
+Camera Implementations, Camera Support Algorithms. 
+07 Hrs 
+5 Game Testing 
+Game Testing: Why Playtest? Being a Great Play tester Yourself, The Circles 
+of Play testers, Methods of Playtesting, Other Important Types of Testing. 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                77 
+
+
+===== PAGE 78 =====
+Dr. Babasaheb Ambedkar Technological University 
+  
+  
+  
+Reference Books: 
+1. Jesse Schell, “The Art of Game Designing - A Book of Lenses”, 
+MorganKaufmannPublishers. 
+2. Sanjay Madhav, “Game Programming Algorithms and Techniques: 
+APlatform-AgnosticApproach”, Addison-Wesley Professional, ISBN: 
+9780133463200, 2013 
+Text Books: 
+1. Jeannie Novak, “Game Development Essentials”, 3rd edition, Cengage 
+Learning 
+2. Jeremy Gibson Bond, “Introduction to Game Design, Prototyping, and 
+Development -FromConcept to Playable Game with Unity and C#”, 2nd 
+edition, Pearson Publication 
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                78 
+
+
+===== PAGE 79 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+ 
+ 
+Teaching 
+Scheme 
+Semester IV (Elective II) 
+Artificial Intelligence 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1.     
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+COURSE CONTENT 
+Unit 
+No. 
+Topic Hours 
+1 Introduction and Problem-solving 
+Introduction to Artificial Intelligence, Foundations of Artificial Intelligence, 
+History of Artificial Intelligence, State of the Art, Risks and Benefits of AI, 
+Intelligent Agents, Agents and Environments, Good Behavior: Concept of 
+Rationality, Nature of Environments, Structure of Agents. Solving Problems 
+by Searching, Problem-Solving Agents, Example Problems, Search 
+Algorithms, Uninformed Search Strategies, Informed (Heuristic) Search 
+Strategies, Heuristic Functions, Search in Complex Environments, Local 
+Search and Optimization Problems. 
+07 Hrs 
+2 Adversarial Search and Games 
+Game Theory, Optimal Decisions in Games, Heuristic Alpha–Beta Tree 
+Search, Monte Carlo Tree Search, Stochastic Games, Partially Observable 
+Games, Limitations of Game Search Algorithms, Constraint Satisfaction 
+Problems (CSP), Constraint Propagation: Inference in CSPs, Backtracking 
+Search for CSPs. 
+07 Hrs 
+3 Knowledge 
+Logical Agents, Knowledge-Based Agents, The Wumpus World, Logic, 
+Propositional Logic: A Very Simple Logic, Propositional Theorem Proving, 
+Effective Propositional Model Checking, Agents Based on Propositional 
+Logic, First-Order Logic, Representation Revisited, Syntax and Semantics of 
+First-Order Logic, Using First-Order Logic, Knowledge Engineering in 
+First-Order Logic. 
+07 Hrs 
+4 Reasoning 
+Inference in First-Order Logic, Propositional vs. First-Order Inference, 
+Unification and First-Order Inference, Forward Chaining, Backward 
+Chaining, Resolution, Knowledge Representation, Ontological Engineering, 
+Categories and Objects, Events, Mental Objects and Modal Logic, Reasoning 
+Systems for Categories, Reasoning with Default Information 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                79 
+
+
+===== PAGE 80 =====
+Dr. Babasaheb Ambedkar Technological University 
+5 Planning 
+Automated Planning, Classical Planning, Algorithms for Classical Planning, 
+Heuristics for Planning, Hierarchical Planning, Planning and Acting in 
+Nondeterministic Domains, Time, Schedules, and Resources, Analysis of 
+Planning Approaches, Limits of AI, Ethics of AI, Future of AI, AI 
+Components, AI Architectures. 
+07 Hrs 
+  Reference Books: 
+1. Nilsson Nils J , “Artificial Intelligence: A new Synthesis”, Morgan  
+     Kaufmann Publishers Inc. San Francisco, CA, ISBN: 978-1-55-860467-4 
+2.  Patrick Henry Winston, “Artificial Intelligence”, Addison-Wesley  
+     Publishing Company, ISBN: 0-201-53377-4 
+3.  Andries P. Engelbrecht-Computational Intelligence: An Introduction, 2nd  
+     Edition-Wiley India- ISBN: 978-0-470-51250-0 
+4.  Dr. Lavika Goel, “Artificial Intelligence: Concepts and Applications”,  
+     Wiley publication, ISBN: 9788126519934 
+5.  Dr. Nilakshi Jain, “Artificial Intelligence, As per AICTE: Making a  
+     System Intelligent”, Wiley publication, ISBN: 9788126579945 
+  
+Text Books: 
+1.  Stuart Russell and Peter Norvig, “Artificial Intelligence: A Modern  
+     Approach”, Third edition, Pearson, 2003, ISBN :10: 0136042597 
+2. Deepak Khemani, “A First Course in Artificial Intelligence”, McGraw Hill  
+     Education(India), 2013, ISBN : 978-1-25-902998-1 
+3. Elaine Rich, Kevin Knight and Nair, “Artificial Intelligence”, TMH,  
+    ISBN-978-0-07- 008770-5 
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+  
+Department of Computer Science and Design                                                                                                                80 
+
+
+===== PAGE 81 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester VI (Elective III) 
+Web Technology and Application Design 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1.     
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+COURSE CONTENT 
+Unit 
+No. 
+Topic Hours 
+1 Web Essentials and Mark-up language- HTML 
+The Internet, basic internet protocols, the World Wide Web, HTTP Request 
+message, HTTP response message, web clients, web servers.HTML: 
+Introduction, history and versions.HTML elements: headings, paragraphs, 
+line break, colors and fonts, links, frames, lists, tables, images and forms, 
+Difference between HTML and HTML5. CSS: Introduction to Style Sheet, 
+CSS features, CSS core syntax, Style sheets and HTML, Style rule cascading 
+and inheritance, text properties. Bootstrap. 
+07 Hrs 
+2 Client-Side Technologies: JavaScript and DOM and Java Servlets and 
+XML 
+JavaScript: Introduction to JavaScript, JavaScript in perspective, basic 
+syntax, variables and data types, statements, operators, literals, functions, 
+objects, arrays, built in objects, JavaScript debuggers. DOM: Introduction to 
+Document Object Model, DOM history and levels, intrinsic event handling, 
+modifying element style, the document tree, DOM event handling, jQuery, 
+Overview of Angular JS. Servlet: Servlet architecture overview, A “Hello 
+World” servlet, Servlets generating dynamic content, Servlet life cycle, 
+parameter data, sessions, cookies, URL rewriting, other Servlet capabilities, 
+data storage, Servlets concurrency, databases (MySQL) and Java Servlets. 
+XML: XML documents and vocabularies, XML declaration, XML 
+Namespaces, DOM based XML processing, transforming XML documents, 
+DTD: Schema, elements, attributes. AJAX: Introduction, Working of AJAX. 
+07 Hrs 
+3 JSP and Web Services 
+JSP: Introduction to Java Server Pages, JSP and Servlets, running JSP 
+applications, Basic JSP, JavaBeans classes and JSP, Support for the 
+Model-View-Controller paradigm, JSP related technologies. Web Services: 
+Web Service concepts, writing a Java Web Service, writing a Java web 
+service client, Describing Web Services: WSDL, Communicating Object 
+data: SOAP. Struts: Overview, architecture, configuration, actions, 
+interceptors, result types, validations, localization, exception handling, 
+annotations. 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                81 
+
+
+===== PAGE 82 =====
+Dr. Babasaheb Ambedkar Technological University 
+4 Server-Side Scripting Languages 
+PHP: Introduction to PHP, uses of PHP, general syntactic characteristics, 
+Primitives, operations and expressions, output, control statements, arrays, 
+functions, pattern matching, form handling, files, cookies, session tracking, 
+using MySQL with PHP, WAP and WML. Introduction to ASP.NET: 
+Overview of the .NET Framework, Overview of C#, Introduction to 
+ASP.NET, ASP.NET Controls, Web Services. Overview of Node JS. 
+07 Hrs 
+5 Ruby and Rails 
+Introduction to Ruby: Origins & uses of Ruby, scalar types and their 
+operations, simple input and output, control statements, fundamentals of 
+arrays, hashes, methods, classes, code blocks and iterators, pattern matching. 
+Introduction to Rails: Overview of Rails, Document Requests, Processing 
+Forms, Rails Applications and Databases, Layouts, Rails with Ajax. 
+Introduction to EJB. 
+07 Hrs 
+  Reference Books: 
+1.  Marty Hall, Larry Brown, “Core Web Programming", Second Edition,  
+     Pearson Education, 2001, ISBN 978-0130897930. 
+2.  H.M. Deitel, P.J. Deitel and A.B. Goldberg, "Internet & World Wide Web  
+     How To Program", Third Edition, Pearson Education, 2006, ISBN  
+     978-0131752429. 
+3.  Chris Bates, “Web Programming Building Internet Applications”, 3rd  
+     Edition, Wiley India, 2006. 
+4.  Xue Bai et al, “The web Warrior Guide to Web Programming”, Thomson,  
+      2003. 
+  
+Text Books: 
+1.  Jeffrey C.Jackson, "Web Technologies: A Computer Science Perspective",  
+     Second Edition, Pearson Education, 2007, ISBN 978-0131856035 
+2.  Robert W. Sebesta,“ Programming the World Wide Web”, 4th Edition,  
+     Pearson education, 2008 
+  
+ 
+  
+  
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                82 
+
+
+===== PAGE 83 =====
+Dr. Babasaheb Ambedkar Technological University 
+Teaching 
+Scheme 
+Semester VI (Elective III) 
+UI/UX Design 
+Examination 
+Scheme 
+TH 3 Course Objectives: 
+1.     
+CA 20 
+PR - MSE 20 
+CR 3 ESE 60 
+COURSE CONTENT 
+Unit 
+No. 
+Topic Hours 
+1 Introduction and Overview of UI 
+The Human –I/P, O/P channels, Human Memory, thinking, emotion, 
+individual difference (diversity), human psychology. Introduction to User 
+Interface Design (UI) -The Relationship Between UI and UX , Roles in 
+UI/UX, A Brief historical Overview of Interface Design, Interface 
+Conventions, Approaches to Screen Based UI, Template vs Content, Formal 
+Elements of Interface Design, Active Elements of Interface Design, 
+Composing the Elements of Interface Design, UI Design Process, Visual 
+Communication design component in Interface Design , Application of UI 
+design Introduction to Design Technologies and Tools Sketch ,Wireframe 
+,Invision, Axure, Figma, Flutter, Mockups 
+07 Hrs 
+2 User Experience 
+UX Basics- Foundation of UX design, Good and poor design, Understanding 
+Your Users, Designing the Experience Elements of user Experience, Visual 
+Design Principles, Functional Layout, Interaction design, Introduction to the 
+Interface, Navigation Design, User Testing, Developing and Releasing Your 
+Design User experience and user interaction-Usability of interactive systems, 
+goals and measures, Universal Usability, Characteristics of graphical and 
+web user interfaces, guidelines, principles and theories of good design, User 
+Experience- Concept of UX, Trends in UX, 6 Stages used to UX design , 
+Applications of UX design 
+07 Hrs 
+3 Design Process and Interaction Styles 
+Managing design processes, organizational design to support usability, pillars 
+of design, development methodologies, Human considerations in Design, 
+Usability- principles to support usability, assessment in the design process, 
+Usability problems, practical measures of usability, objective measures of 
+usability, golden rules of interface design, Evaluating Interface Design – 
+Introduction, Expert reviews, Usability testing, Acceptance tests, Legal 
+issues, Direct manipulation and virtual environment, Develop system menus 
+and navigation schemes Structure of menus, Function of menus, content of 
+menus, phrasing the menu, navigating menus, kinds of graphical menus, 
+form fill-in and dialog boxes, command-organization , functionality, 
+07 Hrs 
+Department of Computer Science and Design                                                                                                                83 
+
+
+===== PAGE 84 =====
+Dr. Babasaheb Ambedkar Technological University 
+strategies and structure, naming and abbreviations, interaction devices, 
+collaboration and social media participation. 
+4 Implementation support and Screen Based Controls 
+Implementation support: Support, training and learning, requirement of user 
+support, element of windowing systems, Individual window design, multiple 
+window design, command organization strategies command menus, natural 
+languages in computer Screen Based Controls: Selection control-Radio 
+buttons, check boxes, list boxes, Read-only controls- text boxes, Operable 
+controls - buttons, slider, tab, scroll bar, clear text and messages, text for web 
+pages, Graphics, icons and images, Presentation controls-Static text fields, 
+Group boxes, column headings, tool tips, progress indicators 
+07 Hrs 
+5 Usability Evaluation and Design Issues 
+Quality of service- Models of response time impacts, user productivity, 
+variability in response time, Balancing function and fashion- Error messages, 
+display design, web page design, window design, color, Information 
+visualization – data type by task taxonomy, challenges for information 
+visualization, societal and individual impact of user interface. Usability 
+Evaluation Methods: Usability Testing, Heuristic evaluations, Cognitive 
+walkthrough, Surveys and Questionnaires Eye Tracking, A/B Testing, 
+Remote Usability Testing, Think-Aloud Protocol, Comparative Usability 
+Evaluation. Industry Trends and Case Studies, Professional practices and 
+career opportunities in UI/UX design 
+07 Hrs 
+    
+Reference Books: 
+1. Shneiderman, Plaisant, Cohen, Jacobs, “Designing the User  
+    Interface-Strategies for Effective Human Computer Interaction”, 5th   
+    Edition, PEARSON Publication, ISBN 97881317-3255-7 
+2. Wilbert O. Galitz “The Essential Guide to User Interface Design”, 2 nd  
+     Edition, WILEY Publication, 9780471271390, 047127139X. 
+3.   Alan Dix, Janet Finlay, Gregory D. Abowd, Russell Beale,  
+     “Human–Computer Interaction, 3rdEdition, PEARSON education,  
+      9788131717035, 8131717038 
+4.   Alan Coopen, “The essentials of interaction”, Wiley,  
+      ISBN:9781568843223, 1568843224 
+  
+Text Books: 
+1.  Creative Tim ,“Fundamentals of Creating a Great UI/UX”, First Edition 
+2.  Jon Yablonski, “Laws of UX: Using Psychology to Design Better     
+     Products & Services" , O'Reilly Media, Inc.", 21-Apr-2020 , First Edition 
+3.  Jenifer Tidwell, Charles Brewer, Aynne Valencia “Designing Interfaces:  
+     Patterns for Effective Interaction Design", O'Reilly Media, Inc.", First  
+     Edition 
+  
+  
+  
+Department of Computer Science and Design                                                                                                                84 
+
+
+===== PAGE 85 =====
+Dr. Babasaheb Ambedkar Technological University 
+  
+ 
+  
+Teaching 
+Scheme 
+Semester VI 
+Compiler Design and Game Design Laboratory 
+Examination 
+Scheme 
+TH -   
+  
+CA 60 
+PR 2 MSE - 
+CR 1 ESE 40 
+  
+List of Experiments: 
+ 
+Compiler Design:- 
+1. Study of Compiler Structure and Various Phases of Compilation, Design and Implementation of a 
+Lexical Analyzer using Lex/Flex, Identification of Tokens, Keywords, Operators, and Identifiers, 
+Construction of a Symbol Table for Variable and Function Management. 
+2. Design and Implementation of a Recursive Descent Parser, Construction of an LL(1) Parsing 
+Table and Parser, Implementation of an Operator Precedence Parser, Design and Implementation of 
+an SLR/LR Parser using Yacc/Bison. 
+3. Syntax-Directed Translation for Arithmetic Expressions, Generation of Three-Address 
+Intermediate Code, Implementation of Basic Code Optimization Techniques (Constant Folding, 
+Dead Code Elimination, Common Subexpression Elimination), Generation of Target Code from 
+Intermediate Representation. 
+4. Implementation of Runtime Storage Allocation and Activation Records, Error Detection and 
+Recovery Techniques in Compiler Design. 
+Game Design:- 
+1. Create a paper prototype of a game idea, focusing on core gameplay mechanics and level layout. 
+This involves drawing out the game's interface, levels, and key interactions on paper, allowing for 
+quick iteration and testing. 
+2. Create a basic game where the player can move a character using arrow keys or WASD. (Use 
+Unity). 
+3. Build a game where the player needs to avoid obstacles by jumping or moving left / right using 
+simple controls in Unity. Add  a scoring system to the game that increases whenever the player 
+collects items or achieves goals. 
+4. To implement simple enemy behaviors that chase the player or patrol the game environment and 
+develop multiple game levels with player progression based on objective completion. 
+ 
+ 
+ 
+Department of Computer Science and Design                                                                                                                85 
+
+
+===== PAGE 86 =====
+Dr. Babasaheb Ambedkar Technological University 
+ 
+ 
+Teaching 
+Scheme 
+Semester VI 
+UI/UX and Computer Networks Laboratory 
+Examination 
+Scheme 
+TH -   
+  
+CA 60 
+PR 2 MSE - 
+CR 1 ESE 40 
+  
+List of Experiments: 
+  
+UI/UX Laboratory: 
+  
+1.   Study of various UI/UX design tools : Wireframe , Mockup , Figma Tools Identify specialized   
+     users and related facilities for a selected product /system and make necessary suggestions for its  
+     improved accessibility design 
+     What is UI UX Design? | UI UX Design for Beginners | UI UX Design Certification Course |   
+     Edureka – YouTube 
+2.    Online Learning Platform: Design a wireframe for an online learning platform that includes  
+     course listings, video lectures, quizzes, and progress tracking. 
+                 · E-learning Website Design in Figma - YouTube. 
+3.    Designing a Social Fitness App: Create wireframes and a prototype for a social fitness app that   
+     allows users to track workouts, connect with friends, and share progress. Design the user interface    
+     for logging exercises, setting goals, and incorporating social features. 
+     · Fitness App Design In Figma || Figma Tutorial || Design & Prototyping - YouTube. 
+4.     Use Figma tool for E-commerce Product Listing: Create a user interface for an e-commerce  
+      product listing page, with features like product images, descriptions, pricing, filters, sorting   
+     options, and add-to-cart functionality. 
+     · ECommerce Website UI Design | Figma - Part 1 - YouTube. 
+5.      Use Figma tool to Design a user interface for a recipe finder application, allowing users to search  
+      for recipes based on ingredients, categories, and dietary restrictions. Include features like recipe       
+     details, cooking instructions, and saving favorites. 
+      · Create a Food & Drink Recipe app with reviews from Figma no code - YouTube. 
+6.   Use Figma tool for Improving the User Interface of a Fitness Tracking App: Improve the user  
+    interface of an existing fitness tracking app by focusing on simplicity, clarity, and motivational   
+    elements. Enhance features like tracking workouts, setting goals, and visualizing progress to create  
+    a more engaging and intuitive experience. 
+  · Figma Fitness mobile app Design | design a Fitness app in Figma | UIUX Design 2021 |    
+   Technofine – YouTube 
+7.      Mini Project: 1) Miniproject using Wireframes: Supply Chain Management: A web-based 
+application designed to streamline and manage the supply chain process for a logistics company. It 
+helps track and optimize the movement of goods from suppliers to customers, ensuring efficiency 
+and transparency throughout the supply chain. 2) Creating Social media advertisement using online 
+tools and applications. 3) Case Study: Redesigning a Travel Booking Website 4) 4) UI/UX Projects 
+Ideas : Online Journal , A Chatbot, An App Layout for Smart Television 
+Department of Computer Science and Design                                                                                                                86 
+
+
+===== PAGE 87 =====
+Dr. Babasaheb Ambedkar Technological University 
+  
+ 
+ 
+List of Experiments: 
+  
+Computer Networks Laboratory  : 
+  
+1      Setup a wired LAN using Layer 2 Switch. It includes preparation of cable, testing of cable using 
+line tester, configuration machine using IP addresses, testing using PING utility and demonstrating 
+the PING packets captured traces using Wireshark Packet Analyzer Tool. 
+2      Demonstrate the different types of topologies and types of transmission media by using a packet 
+tracer tool 
+3      Setup a WAN which contains wired as well as wireless LAN by using a packet tracer tool. 
+Demonstrate transfer of a packet from LAN 1 (wired LAN) to LAN2 CO1 (Wireless LAN) 
+4      Write a program for error detection and correction for 7/8 bits ASCII codes using Hamming 
+Codes or CRC. 
+5      Capture packets using Wireshark, write the exact packet capture filter expressions to accomplish 
+the following and save the output in file: 1. Capture all TCP traffic to/from Facebook, during the 
+time when you log in to your Facebook account 2. Capture all HTTP traffic to/from Facebook, when 
+you log in to your Facebook account 3. Write a DISPLAY filter expression to count all TCP packets 
+(captured under item #1) that have the flags SYN, PSH, and RST set. Show the fraction of packets 
+that had each flag set. 4. Count how many TCP packets you received from / sent to Face book, and 
+how many of each were also HTTP packets 
+6      Analyze the performance of HTTP, HTTPS and FTP protocol using Packet tracer tool 
+7      Mini Project: Installing and configuring DHCP server and assign IP addresses to client 
+machines using DHCP server. 
+ 
+Department of Computer Science and Design                                                                                                                87 

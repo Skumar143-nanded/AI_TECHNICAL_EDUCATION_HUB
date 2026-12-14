@@ -1,0 +1,596 @@
+TITLE: Civil Engineering
+SOURCE: https://dbatu.ac.in/wp-content/uploads/2026/04/1.1.1_AFFILIATED-INSTITUTES-MDM-IN-CIVIL-ENGG._Bucket.pdf
+
+
+===== PAGE 1 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       1 | P a g e              
+MULTIDISCIPLINARY MINOR BUCKET  
+for AFFILIATED INSTITUTES 
+MINOR DEGREE IN CIVIL ENINGEERING 
+(For other than B.Tech. in Civil Engineering program students) 
+ 
+Semester Subject Code Subject Name Total Credit 
+SEM-III 25AF1191MD306A Building Construction  3 
+SEM-III 25AF1191MD306 Introduction to Engineering Geology 3 
+SEM-IV 25AF1191MD406 Concrete Technology  3 
+SEM-V 25AF1191MD506 Geomatics Engineering 3 
+SEM-VI 25AF1191MD606 Project Management  3 
+SEM-VII 25AF1191MD706 Construction Equipment and Site Safety Management 2 
+MINIMUM CREDITS REQUIRED TO COMPLETE A MINOR DEGREE IN 
+CIVIL ENGINEERING 14 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+
+
+===== PAGE 2 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       2 | P a g e              
+ 
+ 
+Course Objectives 
+COBJ 1 Learn masonry construction with reference to different building material - stone, brick etc. 
+COBJ 2 Learn construction details of all components of RCC frame structures. 
+COBJ 3 Learn means of communication – door, window, staircase, ramp. 
+COBJ 4 Learn types and construction details of roof in timber & steel. 
+COBJ 5 Learn Low-cost construction & pre cast construction techniques. 
+ 
+ 
+Course Outcomes: Students will be able to 
+CO1 Understand & Draw construction details of load bearing structures. 
+CO2 Understand & Draw construction details of RCC frame structures. 
+CO3 Understand & Draw construction details of different types of means of communication. 
+CO4 Understand & Draw construction details of different types of Roofs. 
+CO5 Understand & Draw construction details of low-cost construction & pre cast construction. 
+Course Contents 
+ 
+SUBJECT CODE 
+ 
+ 
+ 
+Multi-Disciplinary Minor-I  
+ 
+A. Building Construction 
+CREDITS 
+25AF1191MD306 3 
+Teaching Work Load/week (Hrs.) Examination Scheme (Marks) 
+Theory Tutorial Laboratory Total         ISE MSE ESE Total 
+3 0 0 3 20  20  60  100  
+Module 1 Masonry Construction  Hrs. 8 
+Stone masonry:  Setting of stone, joints, Random rubble, un-coursed rubble, coursed rubble & ashlar, 
+General principles observed in stone Masonry. 
+Brick masonry:  General principles observed in Brick masonry, Bonds – English bond, Flemish Bond 
+Composite Masonry: types, Partition walls in brick, concrete block, timber, glass & aluminum, autoclaved 
+blocks, fly ash bricks. 
+Spanning members in Masonry construction – a) Arch – Types, method of construction b) Lintels – steel, 
+timber, stone, RCC. 
+Foundation – Dewatering, Excavation for Foundation, soil bearing capacity, Timbering and Strutting, 
+Foundation detail. 
+Module 2 Reinforced Cement Concrete                                                   Hrs. 8 
+Concrete & Reinforcement: Ingredients of concrete, mix design, Properties, tests, curing, Mixing, 
+Reinforcement specification etc. 
+Footing Types: Column Footing, Isolated and Combined Column Footing, Raft Foundation, Types of Pile 
+foundation – bearing, friction, sheet, anchor, batter, fender, compaction. 
+Column, Slab & Beam: Construction detail, Reinforcement, Slab (one way & two way), Type of beams – 
+simply supported, continuous, cantilever. 
+Formwork: Definition, Requirements, Materials used, Types and Removal of Formwork. 
+
+
+===== PAGE 3 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       3 | P a g e              
+ 
+ 
+ 
+Module 3 Means of Communication Hrs. 6 
+Horizontal Communication: Doors –Components of Doors, Classification, Battened & ledged, Battened, 
+ledged & braced, batten, ledged, braced & framed, framed & paneled, glazed, flush, revolving, sliding, 
+collapsible, rolling.  
+Windows: Component of windows, Types of Windows: fixed, pivoted, double hung, sliding, casement, 
+glazed, louvered, metal, dormer, sky light, ventilators, bay window. 
+Vertical Communication – a) Stair Case, Types – straight, dog legged, open newel, geometrical, Bifurcated, 
+circular b) Construction detail -staircase in Timber, stone, RCC, steel, etc c) Designing staircase with given area & 
+height. 
+Vertical Communication - Lift, Elevator and Escalators, Guidelines of ramp for physically handicapped 
+person, minimum size requirement, construction detail. 
+Module 4 Roofs & Floors Hrs. 6 
+Roofs – a) Types - Pitched, Flat, lean-to roof, coupled roof, Couple close roof, Collar roof, Scissor roof, 
+Domes, Shells b) components of pitched roof – wall plate, rafter, purlin, batten etc, . 
+Trusses – a) Timber – king post truss, queen post truss b) steel trusses (types, joints). 
+Floors – Timber floor, Timber floors supported on rolled steel joist, Flag stone floors resting on steel joists, 
+Jack arch floors, Ribbed floors, pre cast concrete floor. 
+Roof covering – Thatch covering, Shingles, Manglore Tiles, Aesbestos cement sheets, galvanized corrugated iron 
+sheet, slates. 
+Module 5 Pre-fabricated structures, Building Skin, Low-cost construction Hrs.    6 
+Pre-fabricated structure - Principles- advantages and disadvantages, types of prefabricate, standardization, 
+basic, nominal and actual dimensions, tolerances, joints production, transportation and erection 
+Building Skin – Curtain walls with transoms, mullions and infilling panels of various materials, Suspended 
+Glazing, Composite panel cladding. 
+Low-cost construction techniques – Rat trap bond, compressed stabilized earth blocks, Bamboo 
+construction, hollow blocks, pre cast wall & roof panels. 
+Text Books: 
+1 Ghose, D. N. Construction Materials Tata McGraw Hill, New Delhi, 2014 ISBN: 9780074516478.  
+2  Rangwala, S. C. Engineering Materials Charator publisher, Ahemdabad, 2015.  
+3 S. P. Arora and Bindra, Building Construction, Dhanpat Rai Publication, Delhi Edition 2013. 
+4 S. C. Rangawala, Building Construction Charotar Publication, Dist-Anand. 
+5 Sushil Kumar, Building Construction, Standard Publication, Edition 2010. 
+6 Francis D. K. Ching, Building Construction. 
+Reference Books: 
+1 Dr. B.C. Punmia, Building construction Laxmi publications, 10th edition 2016. 
+2 A Text Book of Building Construction – S.P. Arora, S.P. Bindra (Dhanpat Rai Publications). 
+3 A to Z of Practical Building Construction and Its Management- Sandeep Mantri. 
+4 Construction Technology (Volume 1 to 4) – R. Chudley (ELBS).  
+5 Engineering Materials – R.K. Rajput (S. Chand) •  Handbook of Building Construction. 
+
+
+===== PAGE 4 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       4 | P a g e              
+ 
+ 
+Course Objectives 
+COBJ 1 To recognize and classify rock and soil materials to identify suitable construction materials or as a 
+stable foundation. 
+COBJ 2 To offer the essential geological knowledge necessary for the construction of various kinds of civil 
+engineering structures. 
+COBJ 3 To focus on the core activities of engineering geologists like site characterization and geologic 
+hazard identification and mitigation. 
+COBJ 4 To arrange, and carry out site investigation methods to extract the necessary characteristics for a 
+variety of technical applications. 
+COBJ 5 To interpret field and laboratory data for safety and security of mega structures like tunnels and 
+dams. 
+ 
+ 
+Course Outcomes: Students will be able to 
+CO1 Learn mineralogical and petrological features that are significant in characterizing its competency as 
+a building material and foundation. 
+CO2 Learn how different geological conditions influence the design parameters of Civil Engineering. 
+constructions. CO3 Understand the earth's structure and deformation history before applying rock mechanics theory. 
+CO4 Understand the site selection criteria for designing civil engineering projects that are both safe and 
+cost-effective. 
+CO5 Learn about the influence of geological conditions on dams and tunnels, and also provide related 
+remedial measures. 
+ 
+Course Contents 
+ 
+SUBJECT CODE Multi-Disciplinary Minor-I  
+Engineering Geology 
+CREDITS 
+25AF1191MD306 3 
+Teaching Work Load/week (Hrs.) Examination Scheme (Marks) 
+Theory           Tutorial Laboratory Total          ISE MSE ESE Total 
+3 0 0 3 20  20  60  100  
+Module 1 Introduction and Geomorphology Hrs. 8 
+Introduction and history of Engineering Geology and related branches, applications in Civil engineering. 
+Interior of Earth, Plate tectonics, Earthquakes, seismic zones in India. 
+Geomorphology: - basic principles and processes loke denudation and types of weathering. 
+Landform formation and types associated with river, wind, and sea, and their relevance to civil engineering. 
+Module 2 Mineralogy and Petrology Hrs. 8 
+Mineralogy: - Study of physical properties of minerals and study of common rock-forming minerals & clay minerals. 
+Petrology: Definition, rock cycle. Civil engineering significance. Igneous rocks: Origin, classification, textures, related 
+structures, and their importance. Sedimentary rocks: Formation, classification, textures and structures, and their 
+importance. Metamorphic rocks: Agents and types of metamorphism, textures, and structures and their importance. 
+
+
+===== PAGE 5 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       5 | P a g e              
+ 
+   
+ 
+ 
+ 
+ 
+ 
+Module 3 Structural Geology and Groundwater Hrs. 6 
+Geological maps: - Geologic cross-section, Attitude of beds like outcrops, strike, and dip.  Study of tectonic structures 
+like folds and faults their origin, classification, diverse effects, and case studies. Joints and unconformities their origin, 
+types, and diverse effects case studies. Groundwater: Sources of groundwater, water table, zones of groundwater, 
+porosity, and permeability. 
+Module 4 Geological Investigations Hrs. 6 
+Introduction, geological survey, steps in geological investigations. Exploratory drilling types and limitations, 
+preservation of cores, core logging, core recovery, Rock Quality Designation (RQD). Engineering properties of 
+rocks like density, unit weight, porosity, strength, and index properties. Geophysical investigation applications in 
+Civil engineering methods like electrical resistivity method, gravity method. 
+Module 5 Geology of Dams, Reservoirs, and Tunnels Hrs. 8 
+Dams: - Influence of geological conditions on location, alignment, design, and type of a dam, geological 
+considerations in site selection for dams, and site improvement techniques e.g. grouting. 
+Tunnelling: - Types of tunnels, tunnelling in various conditions e.g. folded/faulted region, deccan trap or any other 
+kind of rocks. Influence of geological conditions on tunnelling and remedial measures like tunnel lining. 
+Bridges: - Types of bridges, dependence of types of bridges on geological conditions and remedial measures. 
+Text Books: 
+1 Singh Prabin, 2009, “Engineering and General Geology”, S. K. Katariya and sons, Delhi. 
+2 Mukerjee P. K., 2013, “A Text Book of Geology”, World Press Pvt. Ltd., Calcutta. 
+3 Gokhale K.V.G.K. and Rao D. M., 1982, “Experiments in Engineering Geology”, TMN. 
+4 Gupte R. B., “A Text Book of Engineering Geology”, Pune Vidyarthi Griha Prakashan, Pune. 
+5 Subinoy Gangopadhyay, 2013, “Engineering Geology”, Oxford University Press. 
+Reference Books: 
+1 G. W. Tyrrell, 1926, “Principles of Petrology”, B. I. Publication Pvt. Ltd., New Delhi . 
+2 Legget R. F., 1983“Geology Handbook in Civil Engineering”, McGraw-Hill, New York. 
+3 Krynine D. P. & Judd W. R., 2005, “Principles of Engineering Geology & Geo- technics”, CBS 
+Publishers & distri. New Delhi. 
+4 Billings M. P., 1942, “Structural Geology”, Prentice Hall of India Private Ltd., New Delhi. 
+5 A. Holmes, 1944, “Principles of Physical Geology”, ELBS Chapman & Hall, London. 
+
+
+===== PAGE 6 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       6 | P a g e              
+ 
+Course Objectives 
+COBJ1 To Learn about different ingredients of concrete.  
+COBJ2 Understand the manufacturing of concrete 
+COBJ3 To Learn about use of concrete as per type of construction. 
+COBJ4 Understand behavior of concrete after casting. 
+COBJ5 To learn about increasing strength of concrete. 
+ 
+Course Outcomes: Students will be able to 
+CO1 Understand the various types and properties of ingredients of concrete 
+CO2 Understand the fresh properties of fresh concrete. 
+CO3 Understand effect of admixtures on the behavior of the fresh and hardened concrete. 
+CO4 Understand the fresh properties of harden concrete. 
+CO5 Formulate concrete design mix for various grades of concrete. 
+Course Contents 
+ 
+SUBJECT CODE Multi-Disciplinary Minor-II  
+Concrete Technology 
+CREDITS 
+25AF1191MD406 3 
+Teaching Work Load/week (Hrs.) Examination Scheme (Marks) 
+Theory           Tutorial Laboratory Total ISE MSE ESE Total 
+3 0 0 3 20  20  60  100  
+Module 1 Ingredients of Concrete Hrs. 6 
+Cement-manufacturing process, physical properties, hydration of cement, hydration products, chemical compounds 
+in cement, types of cement,  
+Aggregates- classification of aggregates, physical properties, mechanical properties, fineness and gradation of 
+aggregates using sieve analysis, tests on aggregates.   
+Water-specifications of water to be used for concert, quality of water for use in concrete,  
+Module 2 Properties of Fresh Concrete Hrs. 6 
+Nominal mix concrete, types of batching, mixing, transportation, placing including pumping and compaction 
+techniques, workability, factors affecting workability, methods of measuring workability, segregation and bleeding, 
+setting time, curing of concrete, types of curing, temperature effects on fresh concrete. 
+Module 3 Properties of Harden Concrete Hrs. 6 
+Desired properties of concrete, strength, durability, characteristic strength, compressive, tensile and flexure strength 
+of concrete,  stress-strain relationship tests on concrete, modulus of elasticity, effect of w/c ratio and admixtures on 
+strength, creep and shrinkage of concrete, durability of concrete: minimum & maximum cement content, strength & 
+durability relationship, exposure to different conditions, factors contributing to cracks in concrete, sulphate attack, 
+alkali aggregate reaction. 
+
+
+===== PAGE 7 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       7 | P a g e              
+ 
+              
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Module 4 Admixtures & Special concretes Hrs. 6 
+Admixtures -Role of admixture, classification and types of admixtures like accelerators, retarders, plasticizers, super 
+plasticizers, mineral admixtures-fly ash, silica fume, ground granulated blast furnace slag. 
+Special concretes – Lightweight concrete and its types, self-compacting concrete, high density concrete, fiber 
+reinforced concrete, High Strength Concrete, High Performance concrete, geo-polymer concrete and Ferrocement 
+technique. 
+Module 5 Concrete Mix Design Hrs. 6 
+Factors Governing Mix Design, Methods of Mix Design. factors affecting the mix design, Methods of Expressing 
+Proportions, Trial Mixes, Acceptance Criteria, Factors Causing Variations, Quality Measurement in Concrete 
+Construction, Non-destructive Testing of Concrete-rebound hammer test, ultrasonic pulse velocity test. 
+Text Books: 
+1 Gambhir M. L. “Concrete Technology”, Tata Mc-Graw Hill 2015 15th edition 
+2 Shetty M. S. “Concrete Technology”, S. Chand 2005 
+3 Krishnaswamy, “Concrete Technology”, DhanapatRai and Sons 
+Reference Books: 
+1 Orchard, “Concrete Technology”, Applied Science Publishers 
+2 Neville A. M., “Concrete Technology”, Pearson Education 
+3 Neville A. M., “Properties of Concrete”, Pearson Education 
+4 Relevant Publications by Bureau of Indian Standards, New Delhi 
+5 IS:10262(2009), IS:456 (2009), IS 4926 (2003) 
+
+
+===== PAGE 8 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       8 | P a g e              
+ 
+Pre-requisite:  
+ 
+Course Objectives 
+COBJ1 To introduce the fundamentals and principles of remote sensing. 
+COBJ2 To understand image interpretation and digital image processing techniques. 
+COBJ3 To learn the concepts and implementation of spatial databases and spatial analysis. 
+COBJ4 To comprehend the components, functions, and applications of GIS. 
+COBJ5 To explore the implementation steps and real-life applications of GIS in civil engineering and 
+related domains. 
+ 
+Course Outcomes: On completion of course, students will be able to 
+CO1 Explain the principles and components of remote sensing systems and satellite platforms. 
+CO2 Perform visual and digital interpretation of remotely sensed data for terrain analysis. 
+CO3 Apply spatial database concepts and analysis techniques for data management and decision-making. 
+CO4 Understand the fundamentals and operational principles of GIS, including data models and 
+projections. 
+CO5 Analyze and implement GIS applications in civil engineering, planning, hazard assessment, and 
+business. 
+ 
+Course Contents 
+ 
+SUBJECT CODE 
+ 
+ 
+ 
+Multi-Disciplinary Minor-III  
+Geomatic Engineering  
+ 
+CREDITS 
+25AF1191MD506  3 
+Teaching Work Load/week (Hrs.) Examination Scheme (Marks) 
+Theory           Tutorial Laboratory Total ISE MSE ESE Total 
+3 0 0 3 20  20  60  100  
+Module 1 Concepts of Remote Sensing Hrs. 08 
+Basics of remote sensing, elements involved, electromagnetic spectrum 
+Terminology & units, energy resources, energy interactions with Earth surface & atmosphere 
+Atmospheric effects, Remote sensing platforms and sensors, satellite orbits, sensor resolutions, types of sensors, 
+IRS, and Landsat satellites series. 
+Module 2 Remote Sensing Data Interpretation & Digital Image Processing Hrs. 08 
+Visual interpretation techniques, elements, converging evidence, Spectral signature, Spectral properties of soil, 
+water, vegetation, Digital image and properties, Concepts of digital image processing, image enhancement, Pattern 
+recognition, classification techniques, and accuracy estimation. 
+Module 3 Spatial DBMS & Analysis Hrs. 08 
+Spatial DBMS: data storage, DBMS structure models, Entity Relationship model, normalization. 
+Spatial Analysis: topology, vector & raster data analysis, network analysis, Data interpolation techniques, data 
+input: keyboard, digitization, scanning, remotely sensed data.  
+
+
+===== PAGE 9 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       9 | P a g e              
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Module 4 Introduction to GIS Hrs. 08 
+History and components of GIS, applications and integration of remote sensing,  
+Nature of geographic data, types of maps and scales, Map projections, coordinate systems, geo-referencing, map 
+transformation, Thematic mapping for various applications. 
+Module 5 Implementing a GIS and Applications  Hrs. 08 
+Implementing a GIS: Awareness, developing system requirements, evaluation of alternative systems, 
+decision making using GIS. Applications of GIS: GIS-based road network planning, Mineral mapping using 
+GIS, Shortest path detection using GIS, Hazard Zonation using remote sensing and GIS, GIS for solving multi-
+criteria problems, GIS for business applications. 
+Text Books: 
+1 Remote Sensing and GIS by Basudeb Bhatta, Oxford University Press, 2nd Edition, 2011. 
+2  Introduction to Geographic Information Systems by Kang-Tsung Chang, McGraw-Hill Education 
+(Indian Edition), 7th Edition, 2015. 
+3 Fundamentals of Geographic Information Systems by Michael N. Demers, 4th Edition, Wiley 
+1.  Publishers, 2012. 
+4 2. Textbook of Remote Sensing and Geographical Information Systems by M. Anji Reddy. 
+3. Reference Books: 
+1 4. Remote Sensing and Image Interpretation by Thomas M. Lillesand and Ralph W. Kiefer, Wiley 
+Publishers, 7th Edition, 2015. 
+2 Geographic Information systems – An Introduction by Tor Bernhardsen, Wiley India Publication, 
+5. 3rd Edition, 2010. 
+3 6. Advanced Surveying: Total Station, GIS and Remote Sensing by Satheesh Gopi, R. Sathi Kumar, N. 
+Madhu, Pearson Education, 1st Edition, 2007. 
+
+
+===== PAGE 10 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       10 | P a g e              
+ 
+ 
+Course Objectives 
+COBJ1 Understand the fundamentals of Project Management 
+COBJ2 Explain the roles and responsibilities of a Project Manager 
+COBJ3 Identify, initiate, and evaluate projects using pre-feasibility and feasibility study 
+COBJ4 Apply systematic project planning methods 
+COBJ5 Develop and analyze project schedules using network techniques 
+ 
+Course Outcomes: Students will be able to 
+CO1 Explain basic concepts, need, knowledge areas, processes, and life cycle of Project Management for 
+engineering applications. 
+CO2 Analyze the role of the Project Manager, project phases, management principles, and the impact of delays 
+on project completion 
+CO3 Perform project identification, initiation, feasibility analysis, and determine project viability using break-
+even analysis. 
+CO4 Prepare project plans using structured approaches such as WBS, team coordination, and project planning 
+processes. 
+CO5 Construct and analyze PERT and CPM networks to determine critical paths, project duration, variability, 
+and project costs. 
+ 
+Course Contents 
+ 
+SUBJECT CODE 
+ 
+ 
+ 
+Multi-Disciplinary Minor-IV  
+Project Management  
+CREDITS 
+25AF1191MD606  3 
+Teaching Work Load/week (Hrs.) Examination Scheme (Marks) 
+Theory           Tutorial Laboratory Total ISE MSE ESE Total 
+3 0 0 3 20  20  60  100  
+Module 1 Basics of Project Management Hrs. 6 
+Introduction, Need for Project Management, Project Management Knowledge Areas and Processes, The Project 
+Life Cycle.  
+Module 2 Project Management Processes Hrs. 6 
+The Project Manager (PM), Phases of Project Management Life Cycle, Project Management Processes, Impact of 
+Delays in Project Completions, Essentials of Project Management Philosophy, Project Management Principles. 
+Module 3 Project Identification and Selection Hrs. 6 
+Introduction, Project Identification Process, Project Initiation, Pre-Feasibility Study, Feasibility Studies, Project 
+Break-even point. 
+Module 4 Project Planning Hrs. 6 
+Introduction, Project Planning, Need of Project Planning, Project Life Cycle, Roles, Responsibility and Team 
+Work, Project Planning Process, Work Breakdown Structure (WBS).  
+Module 5 PERT and CPM Hrs.6 
+Introduction, Development of Project Network, Time Estimation, Determination of  the Critical Path, PERT 
+Model, Measures of variability, CPM Model, Network Cost System. 
+
+
+===== PAGE 11 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       11 | P a g e              
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+Text Books: 
+1 Remote Sensing and GIS by Basudeb Bhatta, Oxford University Press, 2nd Edition, 2011. 
+2  Introduction to Geographic Information Systems by Kang-Tsung Chang, McGraw-Hill Education 
+(Indian Edition), 7th Edition, 2015. 
+3 Fundamentals of Geographic Information Systems by Michael N. Demers, 4th Edition, Wiley 
+7.  Publishers, 2012. 
+4 8. Textbook of Remote Sensing and Geographical Information Systems by M. Anji Reddy. 
+9. Reference Books: 
+1 10. Remote Sensing and Image Interpretation by Thomas M. Lillesand and Ralph W. Kiefer, Wiley 
+Publishers, 7th Edition, 2015. 
+2 Geographic Information systems – An Introduction by Tor Bernhardsen, Wiley India Publication, 
+11. 3rd Edition, 2010. 
+3 12. Advanced Surveying: Total Station, GIS and Remote Sensing by Satheesh Gopi, R. Sathi Kumar, N. 
+Madhu, Pearson Education, 1st Edition, 2007. 
+
+
+===== PAGE 12 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       12 | P a g e              
+ 
+Course Objectives 
+1 To provide foundational knowledge on the types, selection criteria, economic evaluation 
+(including ownership and operating costs), and life-cycle planning of construction machinery, 
+along with an introduction to automation trends in the industry. 
+2 To familiarize students with various earthmoving and material handling machines used in 
+construction, their specific applications in foundational work, and the importance of regular 
+safety inspections and operational protocols. 
+3 To introduce the machinery and techniques involved in road construction and concrete 
+operations, with a focus on modern technologies and practical deployment strategies through 
+real-world case studies. 
+4 To impart knowledge of essential safety practices on construction sites, identify major hazards, 
+and promote awareness of safety measures, layout planning, PPE usage, and emergency 
+preparedness. 
+5 To develop an understanding of construction safety legislation, standards (e.g., OSHA, ISO 
+45001), risk analysis tools, and structured safety management systems to ensure legal 
+compliance and promote a culture of proactive safety. 
+ 
+Course Outcomes: On completion of course, students will be able to 
+CO1 Students will be able to identify, classify, and evaluate construction equipment based on project 
+suitability, cost-effectiveness, and operational productivity, and perform ownership and operating 
+cost analysis including equipment depreciation and replacement planning. 
+CO2 Students will be able to explain the working principles and applications of various earthmoving and 
+material handling equipment and demonstrate an understanding of safety requirements and 
+inspection protocols in field operations. 
+CO3 Students will be able to select and apply appropriate equipment for road construction and concreting 
+tasks, analyze construction case studies, and evaluate modern concreting techniques and 
+technologies such as shotcreting and slip-forming. 
+CO4 Students will be able to assess construction site hazards, apply standard safety practices and 
+preventive measures, and plan for site layout and emergency preparedness to mitigate risks 
+effectively. 
+CO5 Students will be able to interpret and apply construction safety regulations, conduct risk assessments 
+and safety audits, and implement effective Safety Management Systems aligned with international 
+standards. 
+Course Contents 
+SUBJECT CODE 
+ 
+ 
+ 
+Multi-Disciplinary Minor-V  
+Construction Equipment and Site Safety Management 
+CREDITS 
+25AF1191MD706 2 
+Teaching Work Load/week (Hrs.) Examination Scheme (Marks) 
+Theory           Tutorial Laboratory Total ISE MSE ESE Total 
+2 0 0 2 20  20  60  100  
+Module 1 Introduction to Construction Equipment Hrs. 08 
+The classification of construction equipment, the fundamental criteria for selecting appropriate machinery based 
+on productivity, cost-effectiveness, project suitability, The estimation of ownership and operating costs, 
+understanding equipment depreciation, replacement policies, introduction to automation trends in construction 
+equipment. 
+
+
+===== PAGE 13 =====
+BoS Civil, Environmental & Mining Engineering, DBATU, Lonere                                       13 | P a g e              
+ 
+ 
+ 
+ 
+ 
+ 
+Module 2 Earthmoving and Material Handling Equipment Hrs. 08 
+Types of earthmoving machinery such as excavators, bulldozers, backhoe loaders, and scrapers, along with 
+compacting equipment like rollers and rammers, material handling tools including different types of cranes, hoists, 
+conveyors, forklifts. Emphasis is placed on equipment used for foundation works, the importance of safety 
+protocols and inspection routines for all these machines. 
+Module 3 Road Construction and Concreting Equipment Hrs. 08 
+The equipment used in road construction including pavers, graders, and milling machines. Equipment for concrete-
+related operations such as batching plants, transit mixers, concrete pumps, and slip-forming machines, advanced 
+techniques such as shotcreting, the use of asphalt mixing and laying equipment, practical case studies to illustrate 
+the effective deployment of such equipment in real-world projects. 
+Module 4 Construction Site Safety Management Hrs. 08 
+The concept of construction safety, common hazards, and accident trends in the industry, safety measures such 
+as proper signage, the use of personal protective equipment (PPE), the role of site layout in enhancing safety, risks 
+associated with working at heights, excavation, trenching, fire hazards, and electrical safety, emergency planning 
+and basic first aid procedures. 
+Module 5 Safety Laws, Regulations, and Management Systems Hrs. 08 
+The legal and regulatory framework governing construction safety, relevant national standards and international 
+benchmarks such as OSHA and ISO 45001. Statutory compliance, conducting safety audits and inspections, 
+preparation of safety reports, risk assessment methods, job hazard analysis (JHA), the implementation of 
+comprehensive Safety Management Systems (SMS), behavior-based safety approaches. 
+Text Books: 
+1 13. Sharma, S.C., Construction Equipment and Management, Khanna Publishers. 
+2 Hinze, J., Construction Safety, Prentice Hall. 
+3 14. Peurifoy, R.L., Construction Planning, Equipment, and Methods, McGraw-Hill. 
+4 15. Goetsch, D.L., Construction Safety and Health, Pearson 
+5 16. Mahesh Varma, Construction Equipment and Its Planning and Application, Metropolitan Book Co. 
+Pvt. Ltd. 
+Reference Books: 
+1 17. IS Codes and OSHA Construction Safety Manuals. 
+2 CPWD Safety Code and Manuals. 
