@@ -1,18 +1,23 @@
-
-import 'dart:html' as html;
+﻿import 'dart:js_interop';
 import 'dart:typed_data';
 
+import 'package:web/web.dart' as web;
+
 Object? openBlankTab() {
-  return html.window.open('about:blank', '_blank');
+  return web.window.open('about:blank', '_blank');
 }
 
 void showPdf(Object? tab, Uint8List bytes) {
-  final blob = html.Blob([bytes], 'application/pdf');
-  final blobUrl = html.Url.createObjectUrlFromBlob(blob);
+  final blob = web.Blob(
+    [bytes.toJS].toJS,
+    web.BlobPropertyBag(type: 'application/pdf'),
+  );
 
-  if (tab is html.WindowBase) {
-    tab.location.href = blobUrl;
+  final blobUrl = web.URL.createObjectURL(blob);
+
+  if (tab != null) {
+    (tab as web.Window).location.href = blobUrl;
   } else {
-    html.window.open(blobUrl, '_blank');
+    web.window.open(blobUrl, '_blank');
   }
 }

@@ -17,7 +17,7 @@ def send_otp_email(receiver_email: str, otp: str):
 
     message = EmailMessage()
 
-    message["Subject"] = "Gramin AI Engineering Hub - Password Reset OTP"
+    message["Subject"] = "AI Technical Education Hub - Password Reset OTP"
     message["From"] = settings.SMTP_FROM_EMAIL
     message["To"] = receiver_email
 
@@ -33,7 +33,7 @@ Do not share this OTP with anyone.
 
 If you did not request a password reset, please ignore this email.
 
-Gramin AI Engineering Hub
+AI Technical Education Hub
         """
     )
 

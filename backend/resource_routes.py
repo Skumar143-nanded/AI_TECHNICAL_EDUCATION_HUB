@@ -12,7 +12,8 @@ from models import (
     Course,
     Branch,
     StudentModuleProgress,
-    LecturerSubjectAssignment
+    LecturerSubjectAssignment,
+    HODBranchAssignment
 )
 from security import get_current_user, require_roles
 
@@ -55,6 +56,33 @@ def check_lecturer_subject_access(
             status_code=403,
             detail="This subject is not assigned to you"
         )
+
+
+def get_hod_branch_id(hod_id: int, db: Session):
+    assignment = db.query(HODBranchAssignment).filter(
+        HODBranchAssignment.hod_user_id == hod_id
+    ).first()
+
+    if not assignment:
+        raise HTTPException(status_code=403, detail="No branch is assigned to this HOD")
+
+    return assignment.branch_id
+
+
+def check_hod_subject_access(hod_id: int, subject_id: int, db: Session):
+    branch_id = get_hod_branch_id(hod_id, db)
+
+    subject = db.query(Subject).join(
+        Course, Subject.course_id == Course.id
+    ).filter(
+        Subject.id == subject_id,
+        Course.branch_id == branch_id
+    ).first()
+
+    if not subject:
+        raise HTTPException(status_code=403, detail="This subject is outside your assigned branch")
+
+    return subject
 
 
 # =====================================
@@ -179,6 +207,23 @@ def get_resources(
             LearningResource.id.desc()
         ).all()
 
+    # HOD: ONLY RESOURCES LINKED TO SUBJECTS IN ASSIGNED BRANCH
+    if current_user.role == "hod":
+        branch_id = get_hod_branch_id(current_user.id, db)
+
+        branch_subject_ids = [
+            row[0] for row in db.query(Subject.id).join(
+                Course, Subject.course_id == Course.id
+            ).filter(Course.branch_id == branch_id).all()
+        ]
+
+        if not branch_subject_ids:
+            return []
+
+        return db.query(LearningResource).filter(
+            LearningResource.subject_id.in_(branch_subject_ids)
+        ).order_by(LearningResource.id.desc()).all()
+
     # STUDENT PROFILE
     profile = db.query(StudentProfile).filter(
         StudentProfile.user_id == current_user.id
@@ -246,7 +291,7 @@ def get_resources(
 def add_resource(
     data: dict,
     lecturer: User = Depends(
-        require_roles("lecturer", "admin")
+        require_roles("lecturer", "admin", "hod")
     ),
     db: Session = Depends(get_db)
 ):
@@ -276,11 +321,9 @@ def add_resource(
         )
 
     if lecturer.role == "lecturer":
-        check_lecturer_subject_access(
-            lecturer.id,
-            subject.id,
-            db
-        )
+        check_lecturer_subject_access(lecturer.id, subject.id, db)
+    elif lecturer.role == "hod":
+        check_hod_subject_access(lecturer.id, subject.id, db)
 
     resource = LearningResource(
         title=data["title"],
@@ -312,7 +355,7 @@ def update_resource(
     resource_id: int,
     data: dict,
     current_user: User = Depends(
-        require_roles("lecturer", "admin")
+        require_roles("lecturer", "admin", "hod")
     ),
     db: Session = Depends(get_db)
 ):
@@ -340,6 +383,11 @@ def update_resource(
         # Automatically repair an unambiguous legacy mapping.
         resource.subject_id = resolved_subject.id
         resource.subject_name = resolved_subject.name
+
+    elif current_user.role == "hod":
+        if resource.subject_id is None:
+            raise HTTPException(status_code=403, detail="HOD cannot manage resources without a subject mapping")
+        check_hod_subject_access(current_user.id, resource.subject_id, db)
 
     # UPDATE TITLE
     if "title" in data:
@@ -393,21 +441,19 @@ def update_resource(
                 )
 
             if current_user.role == "lecturer":
-                check_lecturer_subject_access(
-                    current_user.id,
-                    subject.id,
-                    db
-                )
+                check_lecturer_subject_access(current_user.id, subject.id, db)
+            elif current_user.role == "hod":
+                check_hod_subject_access(current_user.id, subject.id, db)
 
             resource.subject_id = subject.id
             resource.subject_name = subject.name
 
     elif "subject_name" in data:
 
-        if current_user.role == "lecturer":
+        if current_user.role in ("lecturer", "hod"):
             raise HTTPException(
                 status_code=403,
-                detail="Lecturer cannot change subject name directly"
+                detail="Only admin can change subject name directly"
             )
 
         resource.subject_name = data["subject_name"]
@@ -429,7 +475,7 @@ def update_resource(
 def delete_resource(
     resource_id: int,
     current_user: User = Depends(
-        require_roles("lecturer", "admin")
+        require_roles("lecturer", "admin", "hod")
     ),
     db: Session = Depends(get_db)
 ):
@@ -458,6 +504,11 @@ def delete_resource(
         # Repair unambiguous legacy mapping before deletion.
         resource.subject_id = resolved_subject.id
         resource.subject_name = resolved_subject.name
+
+    elif current_user.role == "hod":
+        if resource.subject_id is None:
+            raise HTTPException(status_code=403, detail="HOD cannot manage resources without a subject mapping")
+        check_hod_subject_access(current_user.id, resource.subject_id, db)
 
     # REMOVE STUDENT PROGRESS
     db.query(StudentModuleProgress).filter(

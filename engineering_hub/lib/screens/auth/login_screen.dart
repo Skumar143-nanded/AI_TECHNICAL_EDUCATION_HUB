@@ -22,14 +22,14 @@ class LoginScreen extends StatefulWidget {
 class _LoginScreenState extends State<LoginScreen> {
   static const String baseUrl = 'http://127.0.0.1:8000';
 
-  // CENTRAL LOGIN SCREEN COLOURS
-  static const Color navy = Color(0xFF123B70);
-  static const Color darkNavy = Color(0xFF0B2850);
-  static const Color golden = Color(0xFFE8C779);
-  static const Color background = Color(0xFFFFF8E8);
-  static const Color cream = Color(0xFFFFFDF7);
-  static const Color borderColor = Color(0xFFE9D9AE);
-  static const Color secondaryText = Color(0xFF718096);
+  // CENTRAL SAFFRON THEME COLOURS
+static const Color navy = Color(0xFFE87516);
+static const Color darkNavy = Color(0xFFB85C18);
+static const Color golden = Color(0xFFFFB45C);
+static const Color background = Color(0xFFFFF8EF);
+static const Color cream = Color(0xFFFFFDF9);
+static const Color borderColor = Color(0xFFFFD5A6);
+static const Color secondaryText = Color(0xFF718096);
 
   final emailController = TextEditingController();
   final passwordController = TextEditingController();
@@ -40,13 +40,15 @@ class _LoginScreenState extends State<LoginScreen> {
   final newPasswordController = TextEditingController();
   final confirmNewPasswordController = TextEditingController();
 
-  List<Map<String, dynamic>> branches = [];
-  List<Map<String, dynamic>> courses = [];
+  List<Map<String, dynamic>> programs = [];
+List<Map<String, dynamic>> branches = [];
+List<Map<String, dynamic>> courses = [];
 
-  int? selectedBranchId;
-  int? selectedCourseId;
-  int? selectedAcademicYear;
-  int? selectedSemester;
+int? selectedProgramId;
+int? selectedBranchId;
+int? selectedCourseId;
+int? selectedAcademicYear;
+int? selectedSemester;
 
   String currentPage = 'login';
 
@@ -98,34 +100,33 @@ class _LoginScreenState extends State<LoginScreen> {
   // LOGIN
   // =====================================================
 
-  Future<void> login() async {
-    if (emailController.text.trim().isEmpty ||
-        passwordController.text.isEmpty) {
-      showMessage('Please enter email and password');
-      return;
-    }
-
-    setState(() => loading = true);
-
-    try {
-      final user = await AuthService.login(
-        emailController.text.trim(),
-        passwordController.text,
-      );
-
-      if (!mounted) return;
-
-      widget.onLogin(user);
-    } catch (e) {
-      if (!mounted) return;
-      showMessage(e.toString());
-    } finally {
-      if (mounted) {
-        setState(() => loading = false);
-      }
-    }
+ Future<void> login() async {
+  if (emailController.text.trim().isEmpty ||
+      passwordController.text.isEmpty) {
+    showMessage('Please enter Email ID or Mobile Number and Password');
+    return;
   }
 
+  setState(() => loading = true);
+
+  try {
+    final user = await AuthService.login(
+      emailController.text.trim(),
+      passwordController.text,
+    );
+
+    if (!mounted) return;
+
+    widget.onLogin(user);
+  } catch (e) {
+    if (!mounted) return;
+    showMessage(e.toString());
+  } finally {
+    if (mounted) {
+      setState(() => loading = false);
+    }
+  }
+}
   // =====================================================
   // STUDENT REGISTRATION
   // =====================================================
@@ -158,14 +159,6 @@ class _LoginScreenState extends State<LoginScreen> {
     setState(() => loading = true);
 
     try {
-      final selectedBranch = branches.firstWhere(
-        (b) => b['id'] == selectedBranchId,
-      );
-
-      final selectedCourse = courses.firstWhere(
-        (c) => c['id'] == selectedCourseId,
-      );
-
       final result = await AuthService.register({
         'full_name': nameController.text.trim(),
         'email': emailController.text.trim(),
@@ -173,8 +166,8 @@ class _LoginScreenState extends State<LoginScreen> {
             ? null
             : mobileController.text.trim(),
         'password': passwordController.text,
-        'branch': selectedBranch['name'],
-        'course': selectedCourse['name'],
+       'branch_id': selectedBranchId,
+       'course_id': selectedCourseId,
         'academic_year': selectedAcademicYear,
         'semester': selectedSemester,
         'role': 'student',
@@ -528,59 +521,99 @@ class _LoginScreenState extends State<LoginScreen> {
             keyboard: TextInputType.phone,
           ),
           const SizedBox(height: 14),
+// ==========================================
+// PROGRAM DROPDOWN
+// ==========================================
 
-          // BRANCH DROPDOWN
-          DropdownButtonFormField<int>(
-            initialValue: selectedBranchId,
-            isExpanded: true,
-            decoration: dropdownDecoration('Select Branch'),
-            items: branches.map((branch) {
-              return DropdownMenuItem<int>(
-                value: branch['id'],
-                child: Text(branch['name']),
-              );
-            }).toList(),
-            onChanged: (value) {
-              setState(() {
-                selectedBranchId = value;
-                selectedCourseId = null;
-                selectedAcademicYear = null;
-                selectedSemester = null;
-              });
-            },
-          ),
+DropdownButtonFormField<int>(
+  initialValue: selectedProgramId,
+  isExpanded: true,
+  decoration: dropdownDecoration('Select Program'),
+  items: programs.map((program) {
+    return DropdownMenuItem<int>(
+      value: (program['id'] as num).toInt(),
+      child: Text(program['name'].toString()),
+    );
+  }).toList(),
+  onChanged: (value) async {
+    if (value == null) return;
 
-          const SizedBox(height: 14),
+    setState(() {
+      selectedProgramId = value;
 
-          // COURSE DROPDOWN
-          DropdownButtonFormField<int>(
-            initialValue: selectedCourseId,
-            isExpanded: true,
-            decoration: dropdownDecoration('Select Course'),
-            items: courses
-                .where(
-                  (course) =>
-                      course['branch_id'] == selectedBranchId,
-                )
-                .map((course) {
-              return DropdownMenuItem<int>(
-                value: course['id'],
-                child: Text(course['name']),
-              );
-            }).toList(),
-            onChanged: selectedBranchId == null
-                ? null
-                : (value) {
-                    setState(() {
-                      selectedCourseId = value;
-                      selectedAcademicYear = null;
-                      selectedSemester = null;
-                    });
-                  },
-          ),
+      selectedBranchId = null;
+      selectedCourseId = null;
+      selectedAcademicYear = null;
+      selectedSemester = null;
 
-          const SizedBox(height: 14),
+      branches = [];
+      courses = [];
+    });
 
+    await loadBranches(value);
+  },
+),
+
+const SizedBox(height: 14),
+          // ==========================================
+// BRANCH DROPDOWN
+// ==========================================
+
+DropdownButtonFormField<int>(
+  initialValue: selectedBranchId,
+  isExpanded: true,
+  decoration: dropdownDecoration('Select Branch'),
+  items: branches.map((branch) {
+    return DropdownMenuItem<int>(
+      value: (branch['id'] as num).toInt(),
+      child: Text(branch['name'].toString()),
+    );
+  }).toList(),
+  onChanged: selectedProgramId == null
+      ? null
+      : (value) async {
+          if (value == null) return;
+
+          setState(() {
+            selectedBranchId = value;
+            selectedCourseId = null;
+            selectedAcademicYear = null;
+            selectedSemester = null;
+            courses = [];
+          });
+
+          await loadCourses(value);
+        },
+),
+
+const SizedBox(height: 14),
+
+// ==========================================
+// COURSE DROPDOWN
+// ==========================================
+
+DropdownButtonFormField<int>(
+  initialValue: selectedCourseId,
+  isExpanded: true,
+  decoration: dropdownDecoration('Select Course'),
+  items: courses.map((course) {
+    return DropdownMenuItem<int>(
+      value: (course['id'] as num).toInt(),
+      child: Text(course['name'].toString()),
+    );
+  }).toList(),
+  onChanged: selectedBranchId == null
+      ? null
+      : (value) {
+          setState(() {
+            selectedCourseId = value;
+            selectedAcademicYear = null;
+            selectedSemester = null;
+          });
+        },
+),
+
+const SizedBox(height: 14),
           // ACADEMIC YEAR DROPDOWN
           DropdownButtonFormField<int>(
             initialValue: selectedAcademicYear,
@@ -771,11 +804,11 @@ class _LoginScreenState extends State<LoginScreen> {
     return Column(
       children: [
         inputField(
-          'Email Address',
-          emailController,
-          Icons.email_outlined,
-          keyboard: TextInputType.emailAddress,
-        ),
+  'Email ID / Mobile Number',
+  emailController,
+  Icons.person_outline,
+  keyboard: TextInputType.text,
+),
         const SizedBox(height: 16),
         inputField(
           'Password',
@@ -824,45 +857,100 @@ class _LoginScreenState extends State<LoginScreen> {
   // =====================================================
 
   @override
-  void initState() {
-    super.initState();
-    loadAcademicData();
-  }
+void initState() {
+  super.initState();
+  loadPrograms();
+}
 
-  Future<void> loadAcademicData() async {
-    try {
-      final branchResponse = await http.get(
-        Uri.parse('$baseUrl/branches/'),
-      );
+// ==========================================
+// LOAD ACTIVE PROGRAMS
+// ==========================================
 
-      final courseResponse = await http.get(
-        Uri.parse('$baseUrl/courses/'),
-      );
+Future<void> loadPrograms() async {
+  try {
+    final response = await http.get(
+      Uri.parse('$baseUrl/programs/'),
+    );
 
-      if (branchResponse.statusCode != 200 ||
-          courseResponse.statusCode != 200) {
-        throw Exception(
-          'Unable to load Branches and Courses',
-        );
-      }
+    if (response.statusCode != 200) {
+      throw Exception('Unable to load Programs');
+    }
 
-      if (!mounted) return;
+    final data = List<Map<String, dynamic>>.from(
+      jsonDecode(response.body),
+    );
 
-      setState(() {
-        branches = List<Map<String, dynamic>>.from(
-          jsonDecode(branchResponse.body),
-        );
+    if (!mounted) return;
 
-        courses = List<Map<String, dynamic>>.from(
-          jsonDecode(courseResponse.body),
-        );
-      });
-    } catch (e) {
-      if (mounted) {
-        showMessage('Academic data loading failed: $e');
-      }
+    setState(() {
+      programs = data;
+    });
+  } catch (e) {
+    if (mounted) {
+      showMessage('Program loading failed: $e');
     }
   }
+}
+
+// ==========================================
+// LOAD BRANCHES BY PROGRAM
+// ==========================================
+
+Future<void> loadBranches(int programId) async {
+  try {
+    final response = await http.get(
+      Uri.parse('$baseUrl/branches/?program_id=$programId'),
+    );
+
+    if (response.statusCode != 200) {
+      throw Exception('Unable to load Branches');
+    }
+
+    final data = List<Map<String, dynamic>>.from(
+      jsonDecode(response.body),
+    );
+
+    if (!mounted) return;
+
+    setState(() {
+      branches = data;
+    });
+  } catch (e) {
+    if (mounted) {
+      showMessage('Branch loading failed: $e');
+    }
+  }
+}
+
+// ==========================================
+// LOAD COURSES BY BRANCH
+// ==========================================
+
+Future<void> loadCourses(int branchId) async {
+  try {
+    final response = await http.get(
+      Uri.parse('$baseUrl/courses/?branch_id=$branchId'),
+    );
+
+    if (response.statusCode != 200) {
+      throw Exception('Unable to load Courses');
+    }
+
+    final data = List<Map<String, dynamic>>.from(
+      jsonDecode(response.body),
+    );
+
+    if (!mounted) return;
+
+    setState(() {
+      courses = data;
+    });
+  } catch (e) {
+    if (mounted) {
+      showMessage('Course loading failed: $e');
+    }
+  }
+}
 
   // =====================================================
   // DISPOSE
@@ -983,7 +1071,7 @@ class _LoginScreenState extends State<LoginScreen> {
                           const SizedBox(height: 18),
 
                           const Text(
-                            'GRAMIN AI',
+                           'AI TECHNICAL EDUCATION HUB',
                             textAlign: TextAlign.center,
                             style: TextStyle(
                               fontSize: 27,

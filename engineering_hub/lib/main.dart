@@ -6,25 +6,26 @@ import 'screens/auth/login_screen.dart';
 import 'screens/student/student_dashboard.dart';
 import 'screens/lecturer/lecturer_dashboard.dart';
 import 'screens/admin/admin_dashboard.dart';
+import 'screens/hod/hod_dashboard.dart';
 
 // =====================================================
-// GRAMIN AI ENGINEERING HUB - CENTRAL COLOUR PALETTE
+// AI TECHNICAL EDUCATION HUB - SAFFRON COLOUR PALETTE
 // =====================================================
 
 class AppColors {
-  static const Color primary = Color(0xFF123B70);
-  static const Color primaryDark = Color(0xFF0B2850);
+  static const Color primary = Color(0xFFE87516);
+  static const Color primaryDark = Color(0xFFB94E08);
 
-  static const Color background = Color(0xFFFFF8E8);
-  static const Color card = Color(0xFFFFFDF7);
+  static const Color background = Color(0xFFFFF8EF);
+  static const Color card = Color(0xFFFFFDF9);
 
-  static const Color golden = Color(0xFFE8C779);
-  static const Color lightGolden = Color(0xFFF5E7C2);
+  static const Color golden = Color(0xFFFFB45C);
+  static const Color lightGolden = Color(0xFFFFE5C2);
 
-  static const Color textPrimary = Color(0xFF17365D);
+  static const Color textPrimary = Color(0xFF493629);
   static const Color textSecondary = Color(0xFF65748B);
 
-  static const Color border = Color(0xFFE9D9AE);
+  static const Color border = Color(0xFFFFD5A6);
   static const Color white = Colors.white;
 }
 
@@ -32,7 +33,7 @@ class AppColors {
 // CENTRAL APP THEME
 // =====================================================
 
-ThemeData buildGraminTheme() {
+ThemeData buildAITechnicalTheme() {
   const colorScheme = ColorScheme.light(
     primary: AppColors.primary,
     onPrimary: Colors.white,
@@ -48,18 +49,16 @@ ThemeData buildGraminTheme() {
     useMaterial3: true,
     brightness: Brightness.light,
     colorScheme: colorScheme,
-
     scaffoldBackgroundColor: AppColors.background,
-
     primaryColor: AppColors.primary,
 
     appBarTheme: const AppBarTheme(
       backgroundColor: AppColors.background,
-      foregroundColor: AppColors.primary,
+      foregroundColor: AppColors.primaryDark,
       elevation: 0,
       centerTitle: false,
       titleTextStyle: TextStyle(
-        color: AppColors.primary,
+        color: AppColors.primaryDark,
         fontSize: 20,
         fontWeight: FontWeight.bold,
       ),
@@ -93,7 +92,7 @@ ThemeData buildGraminTheme() {
         color: AppColors.textSecondary,
       ),
       labelStyle: const TextStyle(
-        color: AppColors.primary,
+        color: AppColors.primaryDark,
       ),
       border: OutlineInputBorder(
         borderRadius: BorderRadius.circular(12),
@@ -137,7 +136,7 @@ ThemeData buildGraminTheme() {
 
     outlinedButtonTheme: OutlinedButtonThemeData(
       style: OutlinedButton.styleFrom(
-        foregroundColor: AppColors.primary,
+        foregroundColor: AppColors.primaryDark,
         side: const BorderSide(
           color: AppColors.golden,
         ),
@@ -153,7 +152,7 @@ ThemeData buildGraminTheme() {
 
     textButtonTheme: TextButtonThemeData(
       style: TextButton.styleFrom(
-        foregroundColor: AppColors.primary,
+        foregroundColor: AppColors.primaryDark,
       ),
     ),
 
@@ -174,15 +173,15 @@ ThemeData buildGraminTheme() {
 
     textTheme: const TextTheme(
       headlineLarge: TextStyle(
-        color: AppColors.primary,
+        color: AppColors.primaryDark,
         fontWeight: FontWeight.bold,
       ),
       headlineMedium: TextStyle(
-        color: AppColors.primary,
+        color: AppColors.primaryDark,
         fontWeight: FontWeight.bold,
       ),
       titleLarge: TextStyle(
-        color: AppColors.primary,
+        color: AppColors.primaryDark,
         fontWeight: FontWeight.bold,
       ),
       titleMedium: TextStyle(
@@ -204,18 +203,18 @@ ThemeData buildGraminTheme() {
 // =====================================================
 
 void main() {
-  runApp(const GraminAIHub());
+  runApp(const AITechnicalEducationHub());
 }
 
-class GraminAIHub extends StatelessWidget {
-  const GraminAIHub({super.key});
+class AITechnicalEducationHub extends StatelessWidget {
+  const AITechnicalEducationHub({super.key});
 
   @override
   Widget build(BuildContext context) {
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      title: 'Gramin AI Engineering Hub',
-      theme: buildGraminTheme(),
+      title: 'AI Technical Education Hub',
+      theme: buildAITechnicalTheme(),
       home: const AppEntry(),
     );
   }
@@ -265,10 +264,15 @@ class _AppEntryState extends State<AppEntry> {
           user: currentUser!,
           onLogout: logout,
         );
-
+      case 'hod':
+         return HodDashboard(
+           user: currentUser!,
+           onLogout: logout,
+       );
       case 'admin':
         return AdminDashboard(
           user: currentUser!,
+          onLogout: logout,
         );
 
       default:

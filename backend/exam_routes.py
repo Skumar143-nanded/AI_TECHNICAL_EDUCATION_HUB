@@ -12,7 +12,8 @@ from models import (
     Subject,
     Course,
     Branch,
-    LecturerSubjectAssignment
+    LecturerSubjectAssignment,
+    HODBranchAssignment
 )
 from security import get_current_user, require_roles
 
@@ -73,8 +74,40 @@ def get_subject_or_404(subject_id, db):
     return subject
 
 
+def get_hod_branch_id(hod_id, db):
+    assignment = db.query(HODBranchAssignment).filter(
+        HODBranchAssignment.hod_user_id == hod_id
+    ).first()
+
+    if not assignment:
+        raise HTTPException(
+            status_code=403,
+            detail="No branch is assigned to this HOD"
+        )
+
+    return assignment.branch_id
+
+
 def check_lecturer_subject_access(lecturer, subject_id, db):
     if lecturer.role == "admin":
+        return
+
+    if lecturer.role == "hod":
+        branch_id = get_hod_branch_id(lecturer.id, db)
+
+        subject = db.query(Subject).join(
+            Course, Subject.course_id == Course.id
+        ).filter(
+            Subject.id == subject_id,
+            Course.branch_id == branch_id
+        ).first()
+
+        if not subject:
+            raise HTTPException(
+                status_code=403,
+                detail="This subject is outside your assigned branch"
+            )
+
         return
 
     assignment = db.query(LecturerSubjectAssignment).filter(
@@ -264,6 +297,43 @@ def get_questions(
                     Course.branch_id == branch_id
                 )
 
+    # HOD: ONLY MCQs IN ASSIGNED BRANCH
+    elif user.role == "hod":
+
+        assigned_branch_id = get_hod_branch_id(
+            user.id,
+            db
+        )
+
+        query = query.join(
+            Subject,
+            MCQQuestion.subject_id == Subject.id
+        ).join(
+            Course,
+            Subject.course_id == Course.id
+        ).filter(
+            Course.branch_id == assigned_branch_id
+        )
+
+        if branch_id is not None and branch_id != assigned_branch_id:
+            raise HTTPException(
+                status_code=403,
+                detail="You cannot access another branch"
+            )
+
+        if subject_id is not None:
+            check_lecturer_subject_access(user, subject_id, db)
+            query = query.filter(MCQQuestion.subject_id == subject_id)
+
+        if course_id is not None:
+            query = query.filter(Course.id == course_id)
+
+        if academic_year is not None:
+            query = query.filter(Subject.academic_year == academic_year)
+
+        if semester is not None:
+            query = query.filter(Subject.semester == semester)
+
     # STUDENT: Only own course, year and semester
     elif user.role == "student":
 
@@ -315,7 +385,7 @@ def get_questions(
 @router.post("/questions")
 def add_question(
     data: dict,
-    lecturer: User = Depends(require_roles("lecturer", "admin")),
+    lecturer: User = Depends(require_roles("lecturer", "admin", "hod")),
     db: Session = Depends(get_db)
 ):
 
@@ -392,7 +462,7 @@ def add_question(
 def update_question(
     question_id: int,
     data: dict,
-    lecturer: User = Depends(require_roles("lecturer", "admin")),
+    lecturer: User = Depends(require_roles("lecturer", "admin", "hod")),
     db: Session = Depends(get_db)
 ):
 
@@ -406,7 +476,7 @@ def update_question(
             detail="MCQ question not found"
         )
 
-    if lecturer.role != "admin":
+    if lecturer.role == "lecturer":
 
         if question.created_by != lecturer.id:
             raise HTTPException(
@@ -418,6 +488,20 @@ def update_question(
             raise HTTPException(
                 status_code=403,
                 detail="This MCQ is not linked to an assigned subject"
+            )
+
+        check_lecturer_subject_access(
+            lecturer,
+            question.subject_id,
+            db
+        )
+
+    elif lecturer.role == "hod":
+
+        if not question.subject_id:
+            raise HTTPException(
+                status_code=403,
+                detail="This MCQ has no subject mapping"
             )
 
         check_lecturer_subject_access(
@@ -493,7 +577,7 @@ def update_question(
 @router.delete("/questions/{question_id}")
 def delete_question(
     question_id: int,
-    lecturer: User = Depends(require_roles("lecturer", "admin")),
+    lecturer: User = Depends(require_roles("lecturer", "admin", "hod")),
     db: Session = Depends(get_db)
 ):
 
@@ -507,7 +591,7 @@ def delete_question(
             detail="MCQ question not found"
         )
 
-    if lecturer.role != "admin":
+    if lecturer.role == "lecturer":
 
         if question.created_by != lecturer.id:
             raise HTTPException(
@@ -519,6 +603,20 @@ def delete_question(
             raise HTTPException(
                 status_code=403,
                 detail="This MCQ is not linked to an assigned subject"
+            )
+
+        check_lecturer_subject_access(
+            lecturer,
+            question.subject_id,
+            db
+        )
+
+    elif lecturer.role == "hod":
+
+        if not question.subject_id:
+            raise HTTPException(
+                status_code=403,
+                detail="This MCQ has no subject mapping"
             )
 
         check_lecturer_subject_access(

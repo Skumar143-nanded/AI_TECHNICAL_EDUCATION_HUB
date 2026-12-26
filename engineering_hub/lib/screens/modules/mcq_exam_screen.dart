@@ -1,4 +1,3 @@
-
 import 'package:flutter/material.dart';
 import '../../models/user_model.dart';
 import '../../services/api_service.dart';
@@ -199,8 +198,7 @@ class _McqExamScreenState extends State<McqExamScreen> {
                                 itemCount: questions.length,
                                 itemBuilder: (context, index) {
                                   final question = questions[index];
-                                  final int questionId =
-                                      question['id'];
+                                  final int questionId = question['id'];
 
                                   final options = {
                                     'A': question['option_a'],
@@ -224,8 +222,7 @@ class _McqExamScreenState extends State<McqExamScreen> {
                                             'Question ${index + 1}',
                                             style: const TextStyle(
                                               color: Color(0xFF123B70),
-                                              fontWeight:
-                                                  FontWeight.bold,
+                                              fontWeight: FontWeight.bold,
                                             ),
                                           ),
                                           const SizedBox(height: 8),
@@ -233,8 +230,7 @@ class _McqExamScreenState extends State<McqExamScreen> {
                                             question['question'] ?? '',
                                             style: const TextStyle(
                                               fontSize: 16,
-                                              fontWeight:
-                                                  FontWeight.w600,
+                                              fontWeight: FontWeight.w600,
                                             ),
                                           ),
                                           if (question['subject_name'] != null)
@@ -242,26 +238,36 @@ class _McqExamScreenState extends State<McqExamScreen> {
                                               'Subject: ${question['subject_name']}',
                                             ),
                                           const SizedBox(height: 10),
-                                          ...options.entries.map((option) {
-                                            return RadioListTile<String>(
-                                              value: option.key,
-                                              groupValue:
-                                                  selectedAnswers[questionId],
-                                              title: Text(
-                                                '${option.key}. ${option.value ?? ''}',
-                                              ),
-                                              activeColor:
-                                                  const Color(0xFF123B70),
-                                              onChanged: examResult == null
-                                                  ? (value) {
-                                                      setState(() {
-                                                        selectedAnswers[
-                                                            questionId] = value!;
-                                                      });
-                                                    }
-                                                  : null,
-                                            );
-                                          }),
+                                          RadioGroup<String>(
+                                            groupValue:
+                                                selectedAnswers[questionId],
+                                            onChanged: (value) {
+                                              if (examResult != null ||
+                                                  value == null) {
+                                                return;
+                                              }
+
+                                              setState(() {
+                                                selectedAnswers[questionId] =
+                                                    value;
+                                              });
+                                            },
+                                            child: Column(
+                                              mainAxisSize: MainAxisSize.min,
+                                              children:
+                                                  options.entries.map((option) {
+                                                return RadioListTile<String>(
+                                                  value: option.key,
+                                                  title: Text(
+                                                    '${option.key}. ${option.value ?? ''}',
+                                                  ),
+                                                  activeColor:
+                                                      const Color(0xFF123B70),
+                                                  enabled: examResult == null,
+                                                );
+                                              }).toList(),
+                                            ),
+                                          ),
                                         ],
                                       ),
                                     ),
@@ -274,12 +280,9 @@ class _McqExamScreenState extends State<McqExamScreen> {
                               child: SizedBox(
                                 width: double.infinity,
                                 child: ElevatedButton(
-                                  onPressed: isSubmitting
-                                      ? null
-                                      : submitExam,
+                                  onPressed: isSubmitting ? null : submitExam,
                                   style: ElevatedButton.styleFrom(
-                                    backgroundColor:
-                                        const Color(0xFF123B70),
+                                    backgroundColor: const Color(0xFF123B70),
                                     foregroundColor: Colors.white,
                                     padding: const EdgeInsets.all(15),
                                   ),

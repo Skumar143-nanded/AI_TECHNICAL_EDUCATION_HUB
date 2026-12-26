@@ -11,7 +11,8 @@ from models import (
     Course,
     Branch,
     StudentModuleProgress,
-    LecturerSubjectAssignment
+    LecturerSubjectAssignment,
+    HODBranchAssignment
 )
 from security import get_current_user, require_roles
 
@@ -56,6 +57,57 @@ def check_lecturer_subject_access(
             status_code=403,
             detail="This subject is not assigned to you"
         )
+
+
+# =====================================
+# HOD BRANCH ACCESS
+# =====================================
+
+def get_hod_branch_id(hod_id: int, db: Session):
+    assignment = db.query(HODBranchAssignment).filter(
+        HODBranchAssignment.hod_user_id == hod_id
+    ).first()
+
+    if not assignment:
+        raise HTTPException(
+            status_code=403,
+            detail="No branch is assigned to this HOD"
+        )
+
+    return assignment.branch_id
+
+
+def check_hod_subject_access(hod_id: int, subject_id: int, db: Session):
+    branch_id = get_hod_branch_id(hod_id, db)
+
+    subject = db.query(Subject).join(
+        Course, Subject.course_id == Course.id
+    ).filter(
+        Subject.id == subject_id,
+        Course.branch_id == branch_id
+    ).first()
+
+    if not subject:
+        raise HTTPException(
+            status_code=403,
+            detail="This subject is outside your assigned branch"
+        )
+
+    return subject
+
+
+def resolve_hod_practical_subject(practical: Practical, hod_id: int, db: Session):
+    if practical.subject_id is None:
+        raise HTTPException(
+            status_code=403,
+            detail="This old practical has no subject mapping. Admin must correct it."
+        )
+
+    return check_hod_subject_access(
+        hod_id,
+        practical.subject_id,
+        db
+    )
 
 
 # =====================================
@@ -213,6 +265,30 @@ def get_practicals(
                 Subject.semester == semester
             )
 
+    # HOD FILTER: ONLY ASSIGNED BRANCH
+    elif current_user.role == "hod":
+
+        assigned_branch_id = get_hod_branch_id(
+            current_user.id,
+            db
+        )
+
+        query = query.filter(
+            Course.branch_id == assigned_branch_id
+        )
+
+        if branch_id is not None:
+            query = query.filter(Course.branch_id == branch_id)
+
+        if course_id is not None:
+            query = query.filter(Subject.course_id == course_id)
+
+        if academic_year is not None:
+            query = query.filter(Subject.academic_year == academic_year)
+
+        if semester is not None:
+            query = query.filter(Subject.semester == semester)
+
     # ADMIN FILTER
     elif current_user.role == "admin":
 
@@ -255,7 +331,7 @@ def get_practicals(
 def add_practical(
     data: dict,
     lecturer: User = Depends(
-        require_roles("lecturer", "admin")
+        require_roles("lecturer", "admin", "hod")
     ),
     db: Session = Depends(get_db)
 ):
@@ -286,6 +362,12 @@ def add_practical(
 
     if lecturer.role == "lecturer":
         check_lecturer_subject_access(
+            lecturer.id,
+            subject.id,
+            db
+        )
+    elif lecturer.role == "hod":
+        check_hod_subject_access(
             lecturer.id,
             subject.id,
             db
@@ -324,7 +406,7 @@ def update_practical(
     practical_id: int,
     data: dict,
     current_user: User = Depends(
-        require_roles("lecturer", "admin")
+        require_roles("lecturer", "admin", "hod")
     ),
     db: Session = Depends(get_db)
 ):
@@ -352,6 +434,13 @@ def update_practical(
         # Repair unambiguous legacy mapping.
         practical.subject_id = resolved_subject.id
         practical.subject_name = resolved_subject.name
+
+    elif current_user.role == "hod":
+        resolve_hod_practical_subject(
+            practical,
+            current_user.id,
+            db
+        )
 
     if "title" in data:
 
@@ -407,6 +496,12 @@ def update_practical(
                 subject.id,
                 db
             )
+        elif current_user.role == "hod":
+            check_hod_subject_access(
+                current_user.id,
+                subject.id,
+                db
+            )
 
         practical.subject_id = subject.id
         practical.subject_name = subject.name
@@ -428,7 +523,7 @@ def update_practical(
 def delete_practical(
     practical_id: int,
     current_user: User = Depends(
-        require_roles("lecturer", "admin")
+        require_roles("lecturer", "admin", "hod")
     ),
     db: Session = Depends(get_db)
 ):
@@ -455,6 +550,13 @@ def delete_practical(
 
         practical.subject_id = resolved_subject.id
         practical.subject_name = resolved_subject.name
+
+    elif current_user.role == "hod":
+        resolve_hod_practical_subject(
+            practical,
+            current_user.id,
+            db
+        )
 
     # REMOVE STUDENT PROGRESS
     db.query(StudentModuleProgress).filter(

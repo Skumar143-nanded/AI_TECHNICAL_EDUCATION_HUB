@@ -460,10 +460,11 @@ Future<void> loadReadingStatus() async {
                               );
                             }
 
-                            if (!mounted) return;
+                            if (!mounted || !dialogContext.mounted) {
+  return;
+}
 
-                            Navigator.pop(dialogContext);
-
+Navigator.pop(dialogContext);
                             showMessage(
                               isEditing
                                   ? 'Practical updated successfully'

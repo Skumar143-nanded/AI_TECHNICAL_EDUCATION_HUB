@@ -10,7 +10,8 @@ from models import (
     LecturerSubjectAssignment,
     Subject,
     Course,
-    Branch
+    Branch,
+    Program
 )
 
 from security import require_roles
@@ -105,7 +106,8 @@ def get_my_assigned_subjects(
             LecturerSubjectAssignment,
             Subject,
             Course,
-            Branch
+            Branch,
+            Program
         )
         .join(
             Subject,
@@ -118,6 +120,10 @@ def get_my_assigned_subjects(
         .join(
             Branch,
             Course.branch_id == Branch.id
+        )
+        .join(
+             Program,
+             Branch.program_id == Program.id
         )
         .filter(
             LecturerSubjectAssignment.lecturer_id == current_user.id
@@ -138,6 +144,8 @@ def get_my_assigned_subjects(
             "subject_id": subject.id,
             "subject_name": subject.name,
             "subject_code": subject.code,
+            "program_id": program.id,
+        "program_name": program.name,
             "course_id": course.id,
             "course_name": course.name,
             "branch_id": branch.id,
@@ -145,7 +153,7 @@ def get_my_assigned_subjects(
             "academic_year": subject.academic_year,
             "semester": subject.semester
         }
-        for assignment, subject, course, branch in assignments
+        for assignment, subject, course, branch, program in assignments
     ]
 
 

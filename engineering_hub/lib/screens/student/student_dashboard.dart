@@ -1,4 +1,4 @@
-
+﻿
 import 'package:flutter/material.dart';
 
 import '../../models/user_model.dart';
@@ -18,7 +18,7 @@ import '../modules/placement_screen.dart';
 import '../modules/subscription_screen.dart';
 import '../modules/notifications_screen.dart';
 
-class StudentDashboard extends StatelessWidget {
+class StudentDashboard extends StatefulWidget {
   final UserModel user;
   final VoidCallback onLogout;
 
@@ -28,15 +28,20 @@ class StudentDashboard extends StatelessWidget {
     required this.onLogout,
   });
 
-  // LIGHT GOLDEN + LIGHT YELLOW THEME
-  static const Color primaryColor = Color(0xFF123B70);
-  static const Color backgroundColor = Color(0xFFFFF8E8);
-  static const Color lightYellow = Color(0xFFFFFFE8);
-  static const Color cardColor = Color(0xFFFFFDF7);
-  static const Color goldenColor = Color(0xFFE8C779);
-  static const Color lightGolden = Color(0xFFFFF1CC);
+  @override
+  State<StudentDashboard> createState() => _StudentDashboardState();
+}
 
-  final List<Map<String, dynamic>> modules = const [
+class _StudentDashboardState extends State<StudentDashboard> {
+  static const Color background = Color(0xFFFFF3E8);
+  static const Color lightOrange = Color(0xFFFFE0C2);
+  static const Color primary = Color(0xFFE98236);
+  static const Color darkOrange = Color(0xFFB85C18);
+  static const Color textColor = Color(0xFF493629);
+
+  int selectedIndex = 0;
+
+  final List<Map<String, dynamic>> modules = [
     {'title': 'Student Profile', 'icon': Icons.person_outline},
     {'title': 'Subjects', 'icon': Icons.menu_book_outlined},
     {'title': 'Theory Notes', 'icon': Icons.library_books_outlined},
@@ -58,49 +63,52 @@ class StudentDashboard extends StatelessWidget {
 
     switch (title) {
       case 'Student Profile':
-        screen = StudentProfileScreen(user: user);
+        screen = StudentProfileScreen(user: widget.user);
         break;
       case 'Subjects':
-        screen = SubjectsScreen(user: user);
+        screen = SubjectsScreen(user: widget.user);
         break;
       case 'Theory Notes':
-        screen = TheoryNotesScreen(user: user);
+        screen = TheoryNotesScreen(user: widget.user);
         break;
       case 'Practical Manuals':
-        screen = PracticalManualsScreen(user: user);
+        screen = PracticalManualsScreen(user: widget.user);
         break;
       case 'Online Coding Lab':
-        screen = OnlineCodingLabScreen(user: user);
+        screen = OnlineCodingLabScreen(user: widget.user);
         break;
       case 'MCQ & University Exam':
-        screen = McqExamScreen(user: user);
+        screen = McqExamScreen(user: widget.user);
         break;
       case 'Previous Year Papers':
-        screen = PreviousYearPapersScreen(user: user);
+        screen = PreviousYearPapersScreen(user: widget.user);
         break;
       case 'Video Lectures':
-        screen = VideoLecturesScreen(user: user);
-        break;
+  screen = VideoLecturesScreen(
+    user: widget.user,
+    role: 'student',
+  );
+  break;
       case 'AI Engineering Tutor':
-        screen = AiTutorScreen(user: user);
+        screen = AiTutorScreen(user: widget.user);
         break;
       case 'Mini & Major Projects':
-        screen = ProjectsScreen(user: user);
+        screen = ProjectsScreen(user: widget.user);
         break;
       case 'Viva Questions':
-        screen = VivaQuestionsScreen(user: user);
+        screen = VivaQuestionsScreen(user: widget.user);
         break;
       case 'Internship & Placement':
-        screen = PlacementScreen(user: user);
+        screen = PlacementScreen(user: widget.user);
         break;
       case 'My Subscription':
-        screen = SubscriptionScreen(user: user);
+        screen = SubscriptionScreen(user: widget.user);
         break;
       case 'Notifications':
-        screen = NotificationsScreen(user: user);
+        screen = NotificationsScreen(user: widget.user);
         break;
       default:
-        screen = ModuleScreen(role: 'student', user: user);
+        screen = ModuleScreen(role: 'student', user: widget.user);
     }
 
     Navigator.push(
@@ -109,268 +117,380 @@ class StudentDashboard extends StatelessWidget {
     );
   }
 
-  void confirmLogout(BuildContext context) {
-    showDialog(
+  Future<void> confirmLogout(BuildContext context) async {
+    final shouldLogout = await showDialog<bool>(
       context: context,
       builder: (dialogContext) => AlertDialog(
-        backgroundColor: cardColor,
+        backgroundColor: Colors.white,
         title: const Text(
           'Logout',
           style: TextStyle(
-            color: primaryColor,
+            color: textColor,
             fontWeight: FontWeight.bold,
           ),
         ),
-        content: const Text('Are you sure you want to logout?'),
+        content: const Text(
+          'Are you sure you want to logout?',
+          style: TextStyle(color: textColor),
+        ),
         actions: [
           TextButton(
-            onPressed: () => Navigator.pop(dialogContext),
+            onPressed: () => Navigator.pop(dialogContext, false),
             child: const Text(
               'Cancel',
-              style: TextStyle(color: primaryColor),
+              style: TextStyle(color: darkOrange),
             ),
           ),
           ElevatedButton(
             style: ElevatedButton.styleFrom(
-              backgroundColor: primaryColor,
+              backgroundColor: primary,
               foregroundColor: Colors.white,
             ),
-            onPressed: () {
-              Navigator.pop(dialogContext);
-              onLogout();
-            },
+            onPressed: () => Navigator.pop(dialogContext, true),
             child: const Text('Logout'),
+          ),
+        ],
+      ),
+    );
+
+    if (shouldLogout == true) {
+      widget.onLogout();
+    }
+  }
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      backgroundColor: background,
+      appBar: AppBar(
+        backgroundColor: Colors.white,
+        foregroundColor: textColor,
+        elevation: 1,
+        title: const Text(
+          'AI Technical Education Hub',
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+            fontSize: 18,
+          ),
+        ),
+        actions: const [
+          Padding(
+            padding: EdgeInsets.only(right: 16),
+            child: CircleAvatar(
+              backgroundColor: lightOrange,
+              child: Icon(Icons.person, color: darkOrange),
+            ),
+          ),
+        ],
+      ),
+      drawer: _buildDrawer(),
+      body: _buildDashboard(),
+    );
+  }
+
+  Widget _buildDrawer() {
+    return Drawer(
+      backgroundColor: Colors.white,
+      child: Column(
+        children: [
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.fromLTRB(20, 45, 20, 25),
+            decoration: const BoxDecoration(color: lightOrange),
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const CircleAvatar(
+                  radius: 28,
+                  backgroundColor: Colors.white,
+                  child: Icon(
+                    Icons.school,
+                    size: 32,
+                    color: primary,
+                  ),
+                ),
+                const SizedBox(height: 12),
+                const Text(
+                  'AI TECHNICAL',
+                  style: TextStyle(
+                    fontWeight: FontWeight.bold,
+                    fontSize: 19,
+                    color: textColor,
+                  ),
+                ),
+                const Text(
+                  'EDUCATION HUB',
+                  style: TextStyle(
+                    fontWeight: FontWeight.w600,
+                    color: darkOrange,
+                  ),
+                ),
+                const SizedBox(height: 8),
+                const Text(
+                  'Student Portal',
+                  style: TextStyle(color: textColor),
+                ),
+                const SizedBox(height: 5),
+                Text(
+                  widget.user.name,
+                  maxLines: 1,
+                  overflow: TextOverflow.ellipsis,
+                  style: const TextStyle(
+                    color: textColor,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          Expanded(
+            child: ListView.builder(
+              padding: const EdgeInsets.symmetric(vertical: 10),
+              itemCount: modules.length + 1,
+              itemBuilder: (context, index) {
+                final isDashboard = index == 0;
+                final moduleIndex = index - 1;
+
+                final title = isDashboard
+                    ? 'Dashboard'
+                    : modules[moduleIndex]['title'] as String;
+
+                final icon = isDashboard
+                    ? Icons.dashboard_outlined
+                    : modules[moduleIndex]['icon'] as IconData;
+
+                final selected = selectedIndex == index;
+
+                return Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 10,
+                    vertical: 3,
+                  ),
+                  child: ListTile(
+                    selected: selected,
+                    selectedTileColor: lightOrange,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    leading: Icon(
+                      icon,
+                      color: selected ? darkOrange : Colors.grey[700],
+                    ),
+                    title: Text(
+                      title,
+                      style: TextStyle(
+                        color: selected ? darkOrange : textColor,
+                        fontWeight:
+                            selected ? FontWeight.bold : FontWeight.w500,
+                      ),
+                    ),
+                    onTap: () {
+                      Navigator.pop(context);
+
+                      setState(() {
+                        selectedIndex = index;
+                      });
+
+                      if (!isDashboard) {
+                        openModule(context, title);
+                      }
+                    },
+                  ),
+                );
+              },
+            ),
+          ),
+          const Divider(),
+          ListTile(
+            leading: const Icon(Icons.logout, color: Colors.red),
+            title: const Text(
+              'Logout',
+              style: TextStyle(color: Colors.red),
+            ),
+            onTap: () {
+              Navigator.pop(context);
+              confirmLogout(context);
+            },
           ),
         ],
       ),
     );
   }
 
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      backgroundColor: backgroundColor,
-      appBar: AppBar(
-        title: const Text(
-          'GRAMIN AI ENGINEERING HUB',
-          style: TextStyle(
-            fontSize: 17,
-            fontWeight: FontWeight.bold,
-            color: Colors.white,
+  Widget _buildDashboard() {
+    return SingleChildScrollView(
+      padding: const EdgeInsets.all(20),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+            'Welcome, ${widget.user.name}!',
+            style: const TextStyle(
+              fontSize: 26,
+              fontWeight: FontWeight.bold,
+              color: textColor,
+            ),
           ),
-        ),
-        backgroundColor: primaryColor,
-        foregroundColor: Colors.white,
-        elevation: 2,
-        actions: [
-          IconButton(
-            tooltip: 'Logout',
-            icon: const Icon(Icons.logout),
-            onPressed: () => confirmLogout(context),
+          const SizedBox(height: 6),
+          const Text(
+            'Explore your learning resources from one place.',
+            style: TextStyle(
+              color: Colors.grey,
+              fontSize: 14,
+            ),
           ),
-        ],
-      ),
-      body: SafeArea(
-        child: SingleChildScrollView(
-          padding: const EdgeInsets.all(16),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              // STUDENT INFORMATION CARD
-              Container(
-                width: double.infinity,
-                padding: const EdgeInsets.all(17),
-                decoration: BoxDecoration(
-                  gradient: const LinearGradient(
-                    colors: [cardColor, lightYellow],
-                    begin: Alignment.topLeft,
-                    end: Alignment.bottomRight,
-                  ),
-                  borderRadius: BorderRadius.circular(18),
-                  border: Border.all(
-                    color: goldenColor.withValues(alpha: 0.75),
-                  ),
-                  boxShadow: [
-                    BoxShadow(
-                      color: primaryColor.withValues(alpha: 0.07),
-                      blurRadius: 12,
-                      offset: const Offset(0, 4),
-                    ),
-                  ],
+          const SizedBox(height: 24),
+
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.all(18),
+            decoration: BoxDecoration(
+              color: Colors.white,
+              borderRadius: BorderRadius.circular(14),
+              border: Border.all(color: lightOrange),
+              boxShadow: [
+                BoxShadow(
+                  color: Colors.orange.withValues(alpha: 0.05),
+                  blurRadius: 8,
+                  offset: const Offset(0, 3),
                 ),
-                child: Row(
-                  children: [
-                    const CircleAvatar(
-                      radius: 29,
-                      backgroundColor: primaryColor,
-                      child: Icon(
-                        Icons.person,
-                        color: Colors.white,
-                        size: 32,
+              ],
+            ),
+            child: Row(
+              children: [
+                const CircleAvatar(
+                  radius: 27,
+                  backgroundColor: lightOrange,
+                  child: Icon(
+                    Icons.person,
+                    color: darkOrange,
+                    size: 30,
+                  ),
+                ),
+                const SizedBox(width: 14),
+                Expanded(
+                  child: Column(
+                    crossAxisAlignment: CrossAxisAlignment.start,
+                    children: [
+                      const Text(
+                        'Student Information',
+                        style: TextStyle(
+                          color: Colors.grey,
+                          fontSize: 12,
+                        ),
                       ),
-                    ),
-                    const SizedBox(width: 14),
-                    Expanded(
+                      const SizedBox(height: 5),
+                      Text(
+                        widget.user.name,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: textColor,
+                          fontSize: 18,
+                          fontWeight: FontWeight.bold,
+                        ),
+                      ),
+                      const SizedBox(height: 4),
+                      Text(
+                        widget.user.email,
+                        maxLines: 1,
+                        overflow: TextOverflow.ellipsis,
+                        style: const TextStyle(
+                          color: Colors.grey,
+                          fontSize: 12,
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ],
+            ),
+          ),
+
+          const SizedBox(height: 28),
+
+          const Text(
+            'Learning Modules',
+            style: TextStyle(
+              fontSize: 20,
+              fontWeight: FontWeight.bold,
+              color: textColor,
+            ),
+          ),
+          const SizedBox(height: 15),
+
+          LayoutBuilder(
+            builder: (context, constraints) {
+              final columns = constraints.maxWidth > 900
+                  ? 4
+                  : constraints.maxWidth > 550
+                      ? 3
+                      : 2;
+
+              return GridView.builder(
+                shrinkWrap: true,
+                physics: const NeverScrollableScrollPhysics(),
+                itemCount: modules.length,
+                gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                  crossAxisCount: columns,
+                  crossAxisSpacing: 12,
+                  mainAxisSpacing: 12,
+                  childAspectRatio: 1.7,
+                ),
+                itemBuilder: (context, index) {
+                  final module = modules[index];
+
+                  return InkWell(
+                    borderRadius: BorderRadius.circular(14),
+                    onTap: () {
+                      openModule(
+                        context,
+                        module['title'] as String,
+                      );
+                    },
+                    child: Container(
+                      padding: const EdgeInsets.all(12),
+                      decoration: BoxDecoration(
+                        color: Colors.white,
+                        borderRadius: BorderRadius.circular(14),
+                        border: Border.all(color: lightOrange),
+                        boxShadow: [
+                          BoxShadow(
+                            color: Colors.orange.withValues(alpha: 0.05),
+                            blurRadius: 8,
+                            offset: const Offset(0, 3),
+                          ),
+                        ],
+                      ),
                       child: Column(
-                        crossAxisAlignment: CrossAxisAlignment.start,
+                        mainAxisAlignment: MainAxisAlignment.center,
                         children: [
-                          const Text(
-                            'Welcome!',
-                            style: TextStyle(
-                              fontSize: 13,
-                              color: Colors.black54,
-                            ),
+                          Icon(
+                            module['icon'] as IconData,
+                            color: primary,
+                            size: 30,
                           ),
-                          const SizedBox(height: 3),
+                          const SizedBox(height: 9),
                           Text(
-                            user.name,
-                            maxLines: 1,
+                            module['title'] as String,
+                            textAlign: TextAlign.center,
+                            maxLines: 2,
                             overflow: TextOverflow.ellipsis,
                             style: const TextStyle(
-                              fontSize: 20,
-                              fontWeight: FontWeight.bold,
-                              color: primaryColor,
-                            ),
-                          ),
-                          const SizedBox(height: 3),
-                          Text(
-                            user.email,
-                            maxLines: 1,
-                            overflow: TextOverflow.ellipsis,
-                            style: const TextStyle(
+                              color: textColor,
                               fontSize: 12,
-                              color: Colors.black54,
+                              fontWeight: FontWeight.w600,
                             ),
                           ),
                         ],
                       ),
                     ),
-                  ],
-                ),
-              ),
-
-              const SizedBox(height: 25),
-
-              const Text(
-                'Learning Dashboard',
-                style: TextStyle(
-                  fontSize: 22,
-                  fontWeight: FontWeight.bold,
-                  color: primaryColor,
-                ),
-              ),
-
-              const SizedBox(height: 5),
-
-              const Text(
-                'Explore your engineering learning modules.',
-                style: TextStyle(
-                  fontSize: 13,
-                  color: Colors.black54,
-                ),
-              ),
-
-              const SizedBox(height: 18),
-
-              // MODULE GRID
-              LayoutBuilder(
-                builder: (context, constraints) {
-                  final crossAxisCount =
-                      constraints.maxWidth > 900
-                          ? 4
-                          : constraints.maxWidth > 600
-                              ? 3
-                              : 2;
-
-                  return GridView.builder(
-                    shrinkWrap: true,
-                    physics: const NeverScrollableScrollPhysics(),
-                    itemCount: modules.length,
-                    gridDelegate:
-                        SliverGridDelegateWithFixedCrossAxisCount(
-                      crossAxisCount: crossAxisCount,
-                      crossAxisSpacing: 13,
-                      mainAxisSpacing: 13,
-                      childAspectRatio: 1.18,
-                    ),
-                    itemBuilder: (context, index) {
-                      final module = modules[index];
-
-                      return Container(
-                        decoration: BoxDecoration(
-                          gradient: const LinearGradient(
-                            colors: [cardColor, lightYellow],
-                            begin: Alignment.topLeft,
-                            end: Alignment.bottomRight,
-                          ),
-                          borderRadius: BorderRadius.circular(17),
-                          border: Border.all(
-                            color: goldenColor.withValues(alpha: 0.75),
-                          ),
-                          boxShadow: [
-                            BoxShadow(
-                              color: primaryColor.withValues(alpha: 0.06),
-                              blurRadius: 9,
-                              offset: const Offset(0, 3),
-                            ),
-                          ],
-                        ),
-                        child: Material(
-                          color: Colors.transparent,
-                          borderRadius: BorderRadius.circular(17),
-                          child: InkWell(
-                            borderRadius: BorderRadius.circular(17),
-                            onTap: () => openModule(
-                              context,
-                              module['title'] as String,
-                            ),
-                            child: Padding(
-                              padding: const EdgeInsets.all(10),
-                              child: Column(
-                                mainAxisAlignment: MainAxisAlignment.center,
-                                children: [
-                                  Container(
-                                    padding: const EdgeInsets.all(12),
-                                    decoration: BoxDecoration(
-                                      color: lightGolden,
-                                      shape: BoxShape.circle,
-                                      border: Border.all(
-                                        color: goldenColor.withValues(
-                                          alpha: 0.55,
-                                        ),
-                                      ),
-                                    ),
-                                    child: Icon(
-                                      module['icon'] as IconData,
-                                      size: 29,
-                                      color: primaryColor,
-                                    ),
-                                  ),
-                                  const SizedBox(height: 10),
-                                  Text(
-                                    module['title'] as String,
-                                    textAlign: TextAlign.center,
-                                    maxLines: 2,
-                                    overflow: TextOverflow.ellipsis,
-                                    style: const TextStyle(
-                                      fontSize: 12.5,
-                                      fontWeight: FontWeight.bold,
-                                      color: primaryColor,
-                                    ),
-                                  ),
-                                ],
-                              ),
-                            ),
-                          ),
-                        ),
-                      );
-                    },
                   );
                 },
-              ),
-            ],
+              );
+            },
           ),
-        ),
+        ],
       ),
     );
   }

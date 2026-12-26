@@ -1,4 +1,4 @@
-"""Seed DBATU-aligned practical records for Gramin AI Engineering Hub.
+"""Seed DBATU-aligned practical records for AI Technical Education Hub.
 
 Default: PREVIEW only. Run with --apply to insert records.
 
@@ -220,7 +220,7 @@ def main():
                 continue
             new_rows.append((course, subject, data))
 
-        print("Gramin AI Engineering Hub - Practical Seed")
+        print("AI Technical Education Hub - Practical Seed")
         print("------------------------------------------")
         print(f"Mode: {'APPLY' if args.apply else 'PREVIEW'}")
         print(f"Created by User ID: {creator.id} ({creator.role})")

@@ -1,6 +1,6 @@
 
 """
-Gramin AI Engineering Hub
+AI Technical Education Hub
 Academic Data Seeder - B.Tech NEP 2020 (2025-26)
 
 Default: Preview only (no database changes)
@@ -476,7 +476,7 @@ def run_seed(apply_changes=False):
                 "Create or activate a Lecturer/Admin account before seeding."
             )
 
-        print("\nGramin AI Engineering Hub - Academic Seed")
+        print("\nAI Technical Education Hub - Academic Seed")
         print("-----------------------------------------")
         print(f"Mode: {'APPLY' if apply_changes else 'PREVIEW'}")
         print(f"Notes will be linked to User ID: {lecturer.id}\n")

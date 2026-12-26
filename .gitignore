@@ -26,3 +26,18 @@ build/
 
 # Python cache
 /backend/__pycache__/
+
+# Project backups - keep local
+/project_backups/
+/backend/project_backups/
+**/*_backup*
+**/*.bak
+/backend/coding_routes_before_judge0.py
+/engineering_hub/hod_dashboard_code.txt
+/patch_*.py
+
+
+# Additional backup exclusions
+**/*.backup*
+**/*.bak
+**/*backup*

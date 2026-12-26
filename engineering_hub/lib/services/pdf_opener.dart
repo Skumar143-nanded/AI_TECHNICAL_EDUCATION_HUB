@@ -2,7 +2,7 @@
 import 'dart:typed_data';
 
 import 'pdf_opener_stub.dart'
-    if (dart.library.html) 'pdf_opener_web.dart' as platform;
+    if (dart.library.js_interop) 'pdf_opener_web.dart' as platform;
 
 class PdfOpener {
   static Object? openBlankTab() {

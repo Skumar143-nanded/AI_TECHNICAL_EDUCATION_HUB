@@ -1,484 +1,108 @@
-
 import 'package:flutter/material.dart';
 
 import '../../models/user_model.dart';
 import '../../services/api_service.dart';
-import '../modules/module_screen.dart';
+import 'hod_management_screen.dart';
+import 'lecturer_management_screen.dart';
+import 'student_management_screen.dart';
+import '../modules/branches_screen.dart';
+import '../modules/courses_screen.dart';
+import 'admin_subject_management_screen.dart';
+import 'program_management_screen.dart';
+import 'reports_analytics_screen.dart';
 
-class AdminDashboard extends StatelessWidget {
+class AdminDashboard extends StatefulWidget {
   final UserModel user;
+  final VoidCallback? onLogout;
 
   const AdminDashboard({
     super.key,
     required this.user,
-  });
-
-  void _openAddLecturer(BuildContext context) {
-    showDialog(
-      context: context,
-      builder: (_) => AddLecturerDialog(user: user),
-    );
-  }
-
-  void _openAssignSubjects(BuildContext context) {
-    showDialog(
-      context: context,
-      builder: (_) => AssignSubjectsDialog(user: user),
-    );
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return Scaffold(
-      appBar: AppBar(
-        title: const Text('Admin Dashboard'),
-        backgroundColor: const Color(0xFF123B70),
-        foregroundColor: Colors.white,
-      ),
-      body: Padding(
-        padding: const EdgeInsets.all(16),
-        child: Column(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text(
-              'Welcome Admin, ${user.name}',
-              style: const TextStyle(
-                fontSize: 22,
-                fontWeight: FontWeight.bold,
-              ),
-            ),
-            const SizedBox(height: 8),
-            const Text('Administration Control Panel'),
-
-            const SizedBox(height: 16),
-
-            Row(
-              children: [
-                Expanded(
-                  child: ElevatedButton.icon(
-                    onPressed: () => _openAddLecturer(context),
-                    icon: const Icon(Icons.person_add),
-                    label: const Text('Add Lecturer'),
-                    style: ElevatedButton.styleFrom(
-                      backgroundColor: const Color(0xFF123B70),
-                      foregroundColor: Colors.white,
-                      padding: const EdgeInsets.all(15),
-                    ),
-                  ),
-                ),
-                const SizedBox(width: 10),
-                Expanded(
-                  child: ElevatedButton.icon(
-                    onPressed: () => _openAssignSubjects(context),
-                    icon: const Icon(Icons.assignment_ind),
-                    label: const Text('Assign Subjects'),
-                    style: ElevatedButton.styleFrom(
-                      backgroundColor: Colors.green.shade700,
-                      foregroundColor: Colors.white,
-                      padding: const EdgeInsets.all(15),
-                    ),
-                  ),
-                ),
-              ],
-            ),
-
-            const SizedBox(height: 20),
-
-            Expanded(
-              child: ModuleScreen(
-                role: 'admin',
-                user: user,
-              ),
-            ),
-          ],
-        ),
-      ),
-    );
-  }
-}
-
-// ======================================================
-// ADD LECTURER DIALOG
-// ======================================================
-
-class AddLecturerDialog extends StatefulWidget {
-  final UserModel user;
-
-  const AddLecturerDialog({
-    super.key,
-    required this.user,
+    this.onLogout,
   });
 
   @override
-  State<AddLecturerDialog> createState() =>
-      _AddLecturerDialogState();
+  State<AdminDashboard> createState() => _AdminDashboardState();
 }
 
-class _AddLecturerDialogState extends State<AddLecturerDialog> {
-  final _formKey = GlobalKey<FormState>();
+class _AdminDashboardState extends State<AdminDashboard> {
+  static const Color background = Color(0xFFFFF3E8);
+  static const Color lightOrange = Color(0xFFFFE0C2);
+  static const Color primary = Color(0xFFE98236);
+  static const Color darkOrange = Color(0xFFB85C18);
+  static const Color textColor = Color(0xFF493629);
 
-  final nameController = TextEditingController();
-  final emailController = TextEditingController();
-  final mobileController = TextEditingController();
-  final passwordController = TextEditingController();
+  int selectedIndex = 0;
 
-  bool isSaving = false;
-
-  @override
-  void dispose() {
-    nameController.dispose();
-    emailController.dispose();
-    mobileController.dispose();
-    passwordController.dispose();
-    super.dispose();
-  }
-
-  Future<void> saveLecturer() async {
-    if (!_formKey.currentState!.validate()) return;
-
-    final token = widget.user.token;
-
-    if (token == null || token.isEmpty) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Admin login token not found. Please login again.'),
-        ),
-      );
-      return;
-    }
-
-    setState(() => isSaving = true);
-
-    try {
-      await ApiService.postData(
-        '/admin/lecturers',
-        {
-          'full_name': nameController.text.trim(),
-          'email': emailController.text.trim(),
-          'mobile': mobileController.text.trim(),
-          'password': passwordController.text,
-        },
-        token: token,
-      );
-
-      if (!mounted) return;
-
-      Navigator.pop(context);
-
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Lecturer registered successfully!'),
-          backgroundColor: Colors.green,
-        ),
-      );
-    } catch (e) {
-      if (!mounted) return;
-
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
-          content: Text('Registration failed: $e'),
-          backgroundColor: Colors.red,
-        ),
-      );
-    } finally {
-      if (mounted) {
-        setState(() => isSaving = false);
-      }
-    }
-  }
-
-  @override
-  Widget build(BuildContext context) {
-    return AlertDialog(
-      title: const Text('Add New Lecturer'),
-      content: SizedBox(
-        width: 400,
-        child: SingleChildScrollView(
-          child: Form(
-            key: _formKey,
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                TextFormField(
-                  controller: nameController,
-                  decoration: const InputDecoration(
-                    labelText: 'Lecturer Full Name',
-                    prefixIcon: Icon(Icons.person),
-                    border: OutlineInputBorder(),
-                  ),
-                  validator: (value) =>
-                      value == null || value.trim().isEmpty
-                          ? 'Enter lecturer name'
-                          : null,
-                ),
-                const SizedBox(height: 12),
-                TextFormField(
-                  controller: emailController,
-                  keyboardType: TextInputType.emailAddress,
-                  decoration: const InputDecoration(
-                    labelText: 'Email',
-                    prefixIcon: Icon(Icons.email),
-                    border: OutlineInputBorder(),
-                  ),
-                  validator: (value) {
-                    if (value == null ||
-                        !RegExp(r'^[^@]+@[^@]+\.[^@]+$')
-                            .hasMatch(value.trim())) {
-                      return 'Enter valid email';
-                    }
-                    return null;
-                  },
-                ),
-                const SizedBox(height: 12),
-                TextFormField(
-                  controller: mobileController,
-                  keyboardType: TextInputType.phone,
-                  maxLength: 10,
-                  decoration: const InputDecoration(
-                    labelText: 'Mobile Number',
-                    prefixIcon: Icon(Icons.phone),
-                    border: OutlineInputBorder(),
-                  ),
-                  validator: (value) =>
-                      value == null ||
-                      !RegExp(r'^[0-9]{10}$').hasMatch(value)
-                          ? 'Enter valid 10 digit mobile number'
-                          : null,
-                ),
-                const SizedBox(height: 12),
-                TextFormField(
-                  controller: passwordController,
-                  obscureText: true,
-                  decoration: const InputDecoration(
-                    labelText: 'Password',
-                    prefixIcon: Icon(Icons.lock),
-                    border: OutlineInputBorder(),
-                  ),
-                  validator: (value) =>
-                      value == null || value.length < 8
-                          ? 'Password must be at least 8 characters'
-                          : null,
-                ),
-              ],
-            ),
-          ),
-        ),
-      ),
-      actions: [
-        TextButton(
-          onPressed: isSaving ? null : () => Navigator.pop(context),
-          child: const Text('Cancel'),
-        ),
-        ElevatedButton(
-          onPressed: isSaving ? null : saveLecturer,
-          child: isSaving
-              ? const SizedBox(
-                  height: 20,
-                  width: 20,
-                  child: CircularProgressIndicator(strokeWidth: 2),
-                )
-              : const Text('Save Lecturer'),
-        ),
-      ],
-    );
-  }
-}
-
-// ======================================================
-// ASSIGN SUBJECTS DIALOG
-// ======================================================
-
-class AssignSubjectsDialog extends StatefulWidget {
-  final UserModel user;
-
-  const AssignSubjectsDialog({
-    super.key,
-    required this.user,
-  });
-
-  @override
-  State<AssignSubjectsDialog> createState() =>
-      _AssignSubjectsDialogState();
-}
-
-class _AssignSubjectsDialogState
-    extends State<AssignSubjectsDialog> {
   bool isLoading = true;
-  bool isSaving = false;
-
-  List<Map<String, dynamic>> lecturers = [];
-  List<Map<String, dynamic>> subjects = [];
-
-  int? selectedLecturerId;
-
-  Set<int> selectedSubjectIds = {};
-
-  String searchText = '';
-
   String? errorMessage;
+  String adminName = 'Admin';
 
-  final searchController = TextEditingController();
+  int totalStudents = 0;
+  int totalLecturers = 0;
+  int totalUsers = 0;
+  int totalAdmins = 0;
 
-  String get token => widget.user.token ?? '';
+  final List<Map<String, dynamic>> menuItems = [
+    {'title': 'Dashboard', 'icon': Icons.dashboard_outlined},
+    {'title': 'College Profile', 'icon': Icons.account_balance_outlined},
+    {'title': 'Program Management', 'icon': Icons.school_outlined},
+    {'title': 'Branch Management', 'icon': Icons.account_tree_outlined},
+    {'title': 'Course Management', 'icon': Icons.menu_book_outlined},
+    {'title': 'HOD Management', 'icon': Icons.supervisor_account_outlined},
+    {'title': 'Lecturer Management', 'icon': Icons.person_outline},
+    {'title': 'Student Management', 'icon': Icons.groups_outlined},
+    {'title': 'Subject Management', 'icon': Icons.library_books_outlined},
+    {'title': 'Syllabus Management', 'icon': Icons.description_outlined},
+    {'title': 'Learning Content', 'icon': Icons.school_outlined},
+    {'title': 'Reports & Analytics', 'icon': Icons.analytics_outlined},
+    {'title': 'Notifications', 'icon': Icons.notifications_outlined},
+    {'title': 'Settings & Security', 'icon': Icons.settings_outlined},
+  ];
 
   @override
   void initState() {
     super.initState();
-    loadInitialData();
+    loadDashboard();
   }
 
-  @override
-  void dispose() {
-    searchController.dispose();
-    super.dispose();
-  }
+  // ==========================================
+  // LOAD LIVE ADMIN DASHBOARD DATA
+  // ==========================================
 
-  // Handles both direct lists and common API wrapper formats.
-  List<dynamic> _extractList(dynamic response, List<String> keys) {
-    if (response is List) return response;
-
-    if (response is Map) {
-      for (final key in keys) {
-        final value = response[key];
-        if (value is List) return value;
-      }
-    }
-
-    return [];
-  }
-
-  int? _readId(Map item, List<String> keys) {
-    for (final key in keys) {
-      final value = item[key];
-      if (value != null) {
-        return int.tryParse(value.toString());
-      }
-    }
-    return null;
-  }
-
-  String _readText(Map item, List<String> keys,
-      {String fallback = ''}) {
-    for (final key in keys) {
-      final value = item[key];
-      if (value != null && value.toString().trim().isNotEmpty) {
-        return value.toString();
-      }
-    }
-    return fallback;
-  }
-
-  Future<void> loadInitialData() async {
-    if (token.isEmpty) {
-      setState(() {
-        isLoading = false;
-        errorMessage = 'Admin token not found. Please login again.';
-      });
-      return;
-    }
+  Future<void> loadDashboard() async {
+    if (!mounted) return;
 
     setState(() {
-      isLoading = true;
-      errorMessage = null;
-    });
-
-    try {
-      final results = await Future.wait([
-        ApiService.getData('/admin/lecturers', token: token),
-        ApiService.getData('/admin/subjects', token: token),
-      ]);
-
-      final lecturerData = _extractList(
-        results[0],
-        ['lecturers', 'data', 'items'],
-      );
-
-      final subjectData = _extractList(
-        results[1],
-        ['subjects', 'data', 'items'],
-      );
-
-      final loadedLecturers = lecturerData
-          .whereType<Map>()
-          .map((item) => Map<String, dynamic>.from(item))
-          .toList();
-
-      final loadedSubjects = subjectData
-          .whereType<Map>()
-          .map((item) => Map<String, dynamic>.from(item))
-          .toList();
-
-      if (!mounted) return;
-
-      setState(() {
-        lecturers = loadedLecturers;
-        subjects = loadedSubjects;
-        isLoading = false;
-      });
-
-      if (lecturers.isEmpty) {
-        setState(() {
-          errorMessage = 'No lecturers found. Please add a lecturer first.';
-        });
-      }
-    } catch (e) {
-      if (!mounted) return;
-
-      setState(() {
-        isLoading = false;
-        errorMessage = 'Unable to load data: $e';
-      });
-    }
-  }
-
-  Future<void> loadLecturerAssignments(int lecturerId) async {
-    setState(() {
-      selectedLecturerId = lecturerId;
-      selectedSubjectIds.clear();
       isLoading = true;
       errorMessage = null;
     });
 
     try {
       final response = await ApiService.getData(
-        '/admin/lecturers/$lecturerId/subjects',
-        token: token,
+        '/admin/dashboard',
+        token: widget.user.token ?? '',
       );
 
-      final assignedList = _extractList(
-        response,
-        ['subjects', 'assigned_subjects', 'data', 'items'],
-      );
-
-      final ids = <int>{};
-
-      if (response is Map) {
-        final rawIds = response['subject_ids'];
-        if (rawIds is List) {
-          for (final id in rawIds) {
-            final parsed = int.tryParse(id.toString());
-            if (parsed != null) ids.add(parsed);
-          }
-        }
-      }
-
-      for (final item in assignedList) {
-        if (item is Map) {
-          final id = _readId(
-            item,
-            ['subject_id', 'id'],
-          );
-          if (id != null) ids.add(id);
-        } else {
-          final id = int.tryParse(item.toString());
-          if (id != null) ids.add(id);
-        }
+      if (response is! Map) {
+        throw Exception('Invalid dashboard response');
       }
 
       if (!mounted) return;
 
       setState(() {
-        selectedSubjectIds = ids;
+        adminName = response['admin_name']?.toString() ?? 'Admin';
+
+        totalStudents =
+            int.tryParse(response['total_students'].toString()) ?? 0;
+
+        totalLecturers =
+            int.tryParse(response['total_lecturers'].toString()) ?? 0;
+
+        totalUsers = int.tryParse(response['total_users'].toString()) ?? 0;
+
+        totalAdmins = int.tryParse(response['total_admins'].toString()) ?? 0;
+
         isLoading = false;
       });
     } catch (e) {
@@ -486,346 +110,467 @@ class _AssignSubjectsDialogState
 
       setState(() {
         isLoading = false;
-        errorMessage = 'Unable to load lecturer subjects: $e';
+        errorMessage = e.toString();
       });
     }
   }
 
-  Future<void> saveAssignments() async {
-    final lecturerId = selectedLecturerId;
-
-    if (lecturerId == null) {
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(content: Text('Please select a lecturer')),
-      );
-      return;
-    }
-
-    setState(() => isSaving = true);
-
-    try {
-      await ApiService.putData(
-        '/admin/lecturers/$lecturerId/subjects',
+  List<Map<String, dynamic>> get statistics => [
         {
-          'subject_ids': selectedSubjectIds.toList(),
+          'title': 'Total Students',
+          'value': totalStudents,
+          'icon': Icons.groups,
         },
-        token: token,
-      );
-
-      if (!mounted) return;
-
-      ScaffoldMessenger.of(context).showSnackBar(
-        const SnackBar(
-          content: Text('Subjects assigned successfully!'),
-          backgroundColor: Colors.green,
-        ),
-      );
-
-      Navigator.pop(context);
-    } catch (e) {
-      if (!mounted) return;
-
-      ScaffoldMessenger.of(context).showSnackBar(
-        SnackBar(
-          content: Text('Assignment failed: $e'),
-          backgroundColor: Colors.red,
-        ),
-      );
-    } finally {
-      if (mounted) {
-        setState(() => isSaving = false);
-      }
-    }
-  }
-
-  String _lecturerName(Map lecturer) {
-    return _readText(
-      lecturer,
-      ['full_name', 'name', 'username'],
-      fallback: 'Lecturer',
-    );
-  }
-
-  String _lecturerEmail(Map lecturer) {
-    return _readText(lecturer, ['email']);
-  }
-
-  int? _lecturerId(Map lecturer) {
-    return _readId(
-      lecturer,
-      ['id', 'lecturer_id', 'user_id'],
-    );
-  }
-
-  int? _subjectId(Map subject) {
-    return _readId(subject, ['id', 'subject_id']);
-  }
-
-  String _subjectName(Map subject) {
-    return _readText(
-      subject,
-      ['name', 'subject_name'],
-      fallback: 'Unnamed Subject',
-    );
-  }
-
-  String _subjectDetails(Map subject) {
-    final branch = _readText(subject, ['branch_name', 'branch']);
-    final course = _readText(subject, ['course_name', 'course']);
-    final year = _readText(
-      subject,
-      ['academic_year', 'year'],
-    );
-    final semester = _readText(subject, ['semester']);
-    final code = _readText(subject, ['code', 'subject_code']);
-
-    final parts = <String>[];
-
-    if (branch.isNotEmpty) parts.add(branch);
-    if (course.isNotEmpty) parts.add(course);
-    if (year.isNotEmpty) parts.add('Year $year');
-    if (semester.isNotEmpty) parts.add('Sem $semester');
-    if (code.isNotEmpty) parts.add(code);
-
-    return parts.isEmpty ? 'Subject ID: ${_subjectId(subject) ?? '-'}' : parts.join(' • ');
-  }
-
-  List<Map<String, dynamic>> get filteredSubjects {
-    final query = searchText.trim().toLowerCase();
-
-    if (query.isEmpty) return subjects;
-
-    return subjects.where((subject) {
-      final searchable = [
-        _subjectName(subject),
-        _subjectDetails(subject),
-      ].join(' ').toLowerCase();
-
-      return searchable.contains(query);
-    }).toList();
-  }
+        {
+          'title': 'Total Lecturers',
+          'value': totalLecturers,
+          'icon': Icons.person,
+        },
+        {
+          'title': 'Total Users',
+          'value': totalUsers,
+          'icon': Icons.people_alt,
+        },
+        {
+          'title': 'Total Admins',
+          'value': totalAdmins,
+          'icon': Icons.admin_panel_settings,
+        },
+      ];
 
   @override
   Widget build(BuildContext context) {
-    final selectedLecturer = lecturers.where(
-      (lecturer) => _lecturerId(lecturer) == selectedLecturerId,
-    );
-
-    final lecturerName = selectedLecturer.isEmpty
-        ? ''
-        : _lecturerName(selectedLecturer.first);
-
-    return AlertDialog(
-      title: const Text('Assign Subjects to Lecturer'),
-      content: SizedBox(
-        width: 700,
-        height: 600,
-        child: isLoading && lecturers.isEmpty
-            ? const Center(child: CircularProgressIndicator())
-            : Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  if (errorMessage != null) ...[
-                    Text(
-                      errorMessage!,
-                      style: const TextStyle(color: Colors.red),
-                    ),
-                    const SizedBox(height: 10),
-                  ],
-
-                  const Text(
-                    '1. Select Lecturer',
-                    style: TextStyle(fontWeight: FontWeight.bold),
-                  ),
-                  const SizedBox(height: 8),
-
-                  DropdownButtonFormField<int>(
-                    value: selectedLecturerId,
-                    isExpanded: true,
-                    decoration: const InputDecoration(
-                      border: OutlineInputBorder(),
-                      prefixIcon: Icon(Icons.person),
-                      labelText: 'Choose Lecturer',
-                    ),
-                    items: lecturers.map((lecturer) {
-                      final id = _lecturerId(lecturer);
-
-                      if (id == null) return null;
-
-                      return DropdownMenuItem<int>(
-                        value: id,
-                        child: Text(
-                          '${_lecturerName(lecturer)}'
-                          '${_lecturerEmail(lecturer).isNotEmpty ? ' (${_lecturerEmail(lecturer)})' : ''}',
-                          overflow: TextOverflow.ellipsis,
-                        ),
-                      );
-                    }).whereType<DropdownMenuItem<int>>().toList(),
-                    onChanged: isSaving
-                        ? null
-                        : (id) {
-                            if (id != null) {
-                              loadLecturerAssignments(id);
-                            }
-                          },
-                  ),
-
-                  const SizedBox(height: 18),
-
-                  if (selectedLecturerId != null) ...[
-                    Text(
-                      '2. Assign Subjects to $lecturerName',
-                      style: const TextStyle(
-                        fontWeight: FontWeight.bold,
-                      ),
-                    ),
-                    const SizedBox(height: 8),
-
-                    TextField(
-                      controller: searchController,
-                      decoration: InputDecoration(
-                        hintText: 'Search subject, branch, course, year...',
-                        prefixIcon: const Icon(Icons.search),
-                        border: const OutlineInputBorder(),
-                        suffixIcon: IconButton(
-                          icon: const Icon(Icons.clear),
-                          onPressed: () {
-                            searchController.clear();
-                            setState(() => searchText = '');
-                          },
-                        ),
-                      ),
-                      onChanged: (value) {
-                        setState(() => searchText = value);
-                      },
-                    ),
-
-                    const SizedBox(height: 10),
-
-                    Row(
-                      children: [
-                        Text(
-                          'Selected: ${selectedSubjectIds.length}',
-                          style: const TextStyle(
-                            fontWeight: FontWeight.bold,
-                            color: Colors.green,
-                          ),
-                        ),
-                        const Spacer(),
-                        TextButton(
-                          onPressed: () {
-                            setState(() {
-                              selectedSubjectIds = subjects
-                                  .map(_subjectId)
-                                  .whereType<int>()
-                                  .toSet();
-                            });
-                          },
-                          child: const Text('Select All'),
-                        ),
-                        TextButton(
-                          onPressed: () {
-                            setState(() => selectedSubjectIds.clear());
-                          },
-                          child: const Text('Clear All'),
-                        ),
-                      ],
-                    ),
-
-                    const Divider(),
-
-                    Expanded(
-                      child: isLoading
-                          ? const Center(
-                              child: CircularProgressIndicator(),
-                            )
-                          : filteredSubjects.isEmpty
-                              ? const Center(
-                                  child: Text('No subjects found'),
-                                )
-                              : ListView.builder(
-                                  itemCount: filteredSubjects.length,
-                                  itemBuilder: (context, index) {
-                                    final subject = filteredSubjects[index];
-                                    final id = _subjectId(subject);
-
-                                    if (id == null) {
-                                      return const SizedBox.shrink();
-                                    }
-
-                                    final isSelected =
-                                        selectedSubjectIds.contains(id);
-
-                                    return Card(
-                                      margin: const EdgeInsets.symmetric(
-                                        vertical: 4,
-                                      ),
-                                      child: CheckboxListTile(
-                                        value: isSelected,
-                                        controlAffinity:
-                                            ListTileControlAffinity.leading,
-                                        title: Text(
-                                          _subjectName(subject),
-                                          style: const TextStyle(
-                                            fontWeight: FontWeight.w600,
-                                          ),
-                                        ),
-                                        subtitle: Text(
-                                          _subjectDetails(subject),
-                                          style: const TextStyle(fontSize: 12),
-                                        ),
-                                        onChanged: isSaving
-                                            ? null
-                                            : (checked) {
-                                                setState(() {
-                                                  if (checked == true) {
-                                                    selectedSubjectIds.add(id);
-                                                  } else {
-                                                    selectedSubjectIds.remove(id);
-                                                  }
-                                                });
-                                              },
-                                      ),
-                                    );
-                                  },
-                                ),
-                    ),
-                  ] else ...[
-                    const Expanded(
-                      child: Center(
-                        child: Text(
-                          'Select a lecturer to view and assign subjects.',
-                          textAlign: TextAlign.center,
-                        ),
-                      ),
-                    ),
-                  ],
-                ],
-              ),
-      ),
-      actions: [
-        TextButton(
-          onPressed: isSaving ? null : () => Navigator.pop(context),
-          child: const Text('Cancel'),
-        ),
-        ElevatedButton.icon(
-          onPressed: isSaving || selectedLecturerId == null
-              ? null
-              : saveAssignments,
-          icon: isSaving
-              ? const SizedBox(
-                  width: 16,
-                  height: 16,
-                  child: CircularProgressIndicator(strokeWidth: 2),
-                )
-              : const Icon(Icons.save),
-          label: Text(isSaving ? 'Saving...' : 'Save Assignments'),
-          style: ElevatedButton.styleFrom(
-            backgroundColor: const Color(0xFF123B70),
-            foregroundColor: Colors.white,
+    return Scaffold(
+      backgroundColor: background,
+      appBar: AppBar(
+        backgroundColor: Colors.white,
+        foregroundColor: textColor,
+        elevation: 1,
+        title: const Text(
+          'AI Technical Education Hub',
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+            fontSize: 18,
           ),
         ),
-      ],
+        actions: [
+          IconButton(
+            tooltip: 'Refresh Dashboard',
+            onPressed: isLoading ? null : loadDashboard,
+            icon: const Icon(Icons.refresh),
+          ),
+          const Padding(
+            padding: EdgeInsets.only(right: 16),
+            child: CircleAvatar(
+              backgroundColor: lightOrange,
+              child: Icon(Icons.person, color: darkOrange),
+            ),
+          ),
+        ],
+      ),
+      drawer: _buildDrawer(),
+      body: selectedIndex == 0
+          ? _buildDashboard()
+          : selectedIndex == 2
+              ? ProgramManagementScreen(user: widget.user)
+              : selectedIndex == 3
+                  ? BranchesScreen(user: widget.user)
+                  : selectedIndex == 4
+                      ? CoursesScreen(user: widget.user)
+                      : selectedIndex == 5
+                          ? HodManagementScreen(user: widget.user)
+                          : selectedIndex == 6
+                              ? LecturerManagementScreen(user: widget.user)
+                              : selectedIndex == 7
+                                  ? StudentManagementScreen(user: widget.user)
+                                  : selectedIndex == 8
+                                      ? AdminSubjectManagementScreen(
+                                          user: widget.user)
+                                      : selectedIndex == 11
+                                          ? ReportsAnalyticsScreen(user: widget.user)
+                                          : _buildModulePage(),
+    );
+  }
+
+  Widget _buildDrawer() {
+    return Drawer(
+      backgroundColor: Colors.white,
+      child: Column(
+        children: [
+          Container(
+            width: double.infinity,
+            padding: const EdgeInsets.fromLTRB(20, 45, 20, 25),
+            decoration: const BoxDecoration(color: lightOrange),
+            child: const Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                CircleAvatar(
+                  radius: 28,
+                  backgroundColor: Colors.white,
+                  child: Icon(Icons.school, size: 32, color: primary),
+                ),
+                SizedBox(height: 12),
+                Text(
+                  'AI TECHNICAL',
+                  style: TextStyle(
+                    fontWeight: FontWeight.bold,
+                    fontSize: 19,
+                    color: textColor,
+                  ),
+                ),
+                Text(
+                  'EDUCATION HUB',
+                  style: TextStyle(
+                    fontWeight: FontWeight.w600,
+                    color: darkOrange,
+                  ),
+                ),
+                SizedBox(height: 8),
+                Text(
+                  'College Administration',
+                  style: TextStyle(color: textColor),
+                ),
+              ],
+            ),
+          ),
+          Expanded(
+            child: ListView.builder(
+              padding: const EdgeInsets.symmetric(vertical: 10),
+              itemCount: menuItems.length,
+              itemBuilder: (context, index) {
+                final item = menuItems[index];
+                final selected = selectedIndex == index;
+
+                return Padding(
+                  padding: const EdgeInsets.symmetric(
+                    horizontal: 10,
+                    vertical: 3,
+                  ),
+                  child: ListTile(
+                    selected: selected,
+                    selectedTileColor: lightOrange,
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(10),
+                    ),
+                    leading: Icon(
+                      item['icon'] as IconData,
+                      color: selected ? darkOrange : Colors.grey[700],
+                    ),
+                    title: Text(
+                      item['title'] as String,
+                      style: TextStyle(
+                        color: selected ? darkOrange : textColor,
+                        fontWeight:
+                            selected ? FontWeight.bold : FontWeight.w500,
+                      ),
+                    ),
+                    onTap: () {
+                      setState(() => selectedIndex = index);
+                      Navigator.pop(context);
+                    },
+                  ),
+                );
+              },
+            ),
+          ),
+          const Divider(),
+          ListTile(
+            leading: const Icon(Icons.logout, color: Colors.red),
+            title: const Text(
+              'Logout',
+              style: TextStyle(color: Colors.red),
+            ),
+            onTap: () {
+              Navigator.pop(context);
+
+              if (widget.onLogout != null) {
+                widget.onLogout!();
+              } else {
+                ScaffoldMessenger.of(context).showSnackBar(
+                  const SnackBar(
+                    content: Text('Logout callback is not connected.'),
+                  ),
+                );
+              }
+            },
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildDashboard() {
+    if (isLoading) {
+      return const Center(
+        child: CircularProgressIndicator(color: primary),
+      );
+    }
+
+    if (errorMessage != null) {
+      return Center(
+        child: Padding(
+          padding: const EdgeInsets.all(24),
+          child: Column(
+            mainAxisAlignment: MainAxisAlignment.center,
+            children: [
+              const Icon(
+                Icons.cloud_off_outlined,
+                size: 55,
+                color: darkOrange,
+              ),
+              const SizedBox(height: 15),
+              const Text(
+                'Unable to load dashboard',
+                style: TextStyle(
+                  fontSize: 20,
+                  fontWeight: FontWeight.bold,
+                  color: textColor,
+                ),
+              ),
+              const SizedBox(height: 8),
+              Text(
+                errorMessage!,
+                textAlign: TextAlign.center,
+                style: const TextStyle(color: Colors.grey),
+              ),
+              const SizedBox(height: 20),
+              ElevatedButton.icon(
+                onPressed: loadDashboard,
+                icon: const Icon(Icons.refresh),
+                label: const Text('Try Again'),
+                style: ElevatedButton.styleFrom(
+                  backgroundColor: primary,
+                  foregroundColor: Colors.white,
+                ),
+              ),
+            ],
+          ),
+        ),
+      );
+    }
+
+    return SingleChildScrollView(
+      padding: const EdgeInsets.all(20),
+      child: Column(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          Text(
+             'Welcome, Admin!',
+            style: const TextStyle(
+              fontSize: 26,
+              fontWeight: FontWeight.bold,
+              color: textColor,
+            ),
+          ),
+          const SizedBox(height: 6),
+          const Text(
+            'Manage your college from one place.',
+            style: TextStyle(color: Colors.grey, fontSize: 14),
+          ),
+          const SizedBox(height: 24),
+          LayoutBuilder(
+            builder: (context, constraints) {
+              final columns = constraints.maxWidth > 900
+                  ? 4
+                  : constraints.maxWidth > 550
+                      ? 2
+                      : 1;
+
+              return GridView.builder(
+                shrinkWrap: true,
+                physics: const NeverScrollableScrollPhysics(),
+                itemCount: statistics.length,
+                gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                  crossAxisCount: columns,
+                  crossAxisSpacing: 15,
+                  mainAxisSpacing: 15,
+                  childAspectRatio: columns == 1 ? 3.0 : 1.8,
+                ),
+                itemBuilder: (context, index) {
+                  return _buildStatCard(statistics[index]);
+                },
+              );
+            },
+          ),
+          const SizedBox(height: 28),
+          const Text(
+            'College Administration',
+            style: TextStyle(
+              fontSize: 20,
+              fontWeight: FontWeight.bold,
+              color: textColor,
+            ),
+          ),
+          const SizedBox(height: 15),
+          LayoutBuilder(
+            builder: (context, constraints) {
+              final columns = constraints.maxWidth > 800 ? 3 : 2;
+
+              final items = [
+                [Icons.school, 'Program Management', 2],
+                [Icons.account_tree, 'Branch Management', 3],
+                [Icons.menu_book, 'Course Management', 4],
+                [Icons.supervisor_account, 'HOD Management', 5],
+                [Icons.person, 'Lecturer Management', 6],
+                [Icons.groups, 'Student Management', 7],
+                [Icons.menu_book, 'Subject Management', 8],
+                [Icons.analytics, 'Reports & Analytics', 11],
+              ];
+
+              return GridView.builder(
+                shrinkWrap: true,
+                physics: const NeverScrollableScrollPhysics(),
+                itemCount: items.length,
+                gridDelegate: SliverGridDelegateWithFixedCrossAxisCount(
+                  crossAxisCount: columns,
+                  crossAxisSpacing: 12,
+                  mainAxisSpacing: 12,
+                  childAspectRatio: 1.7,
+                ),
+                itemBuilder: (context, index) {
+                  final item = items[index];
+
+                  return InkWell(
+                    borderRadius: BorderRadius.circular(14),
+                    onTap: () {
+                      setState(() {
+                        selectedIndex = item[2] as int;
+                      });
+                    },
+                    child: Container(
+                      padding: const EdgeInsets.all(14),
+                      decoration: BoxDecoration(
+                        color: Colors.white,
+                        borderRadius: BorderRadius.circular(14),
+                        border: Border.all(color: lightOrange),
+                      ),
+                      child: Column(
+                        mainAxisAlignment: MainAxisAlignment.center,
+                        children: [
+                          Icon(
+                            item[0] as IconData,
+                            color: primary,
+                            size: 30,
+                          ),
+                          const SizedBox(height: 9),
+                          Text(
+                            item[1] as String,
+                            textAlign: TextAlign.center,
+                            style: const TextStyle(
+                              color: textColor,
+                              fontWeight: FontWeight.w600,
+                            ),
+                          ),
+                        ],
+                      ),
+                    ),
+                  );
+                },
+              );
+            },
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildStatCard(Map<String, dynamic> item) {
+    return Container(
+      padding: const EdgeInsets.all(16),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: lightOrange),
+        boxShadow: [
+          BoxShadow(
+            color: Colors.orange.withValues(alpha: 0.05),
+            blurRadius: 8,
+            offset: const Offset(0, 3),
+          ),
+        ],
+      ),
+      child: Row(
+        children: [
+          CircleAvatar(
+            backgroundColor: lightOrange,
+            child: Icon(item['icon'] as IconData, color: darkOrange),
+          ),
+          const SizedBox(width: 12),
+          Expanded(
+            child: Column(
+              mainAxisAlignment: MainAxisAlignment.center,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Text(
+                  item['title'] as String,
+                  style: const TextStyle(
+                    color: Colors.grey,
+                    fontSize: 12,
+                  ),
+                ),
+                const SizedBox(height: 5),
+                Text(
+                  '${item['value']}',
+                  style: const TextStyle(
+                    color: textColor,
+                    fontSize: 23,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+              ],
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
+  Widget _buildModulePage() {
+    final title = menuItems[selectedIndex]['title'] as String;
+
+    return Center(
+      child: Padding(
+        padding: const EdgeInsets.all(24),
+        child: Column(
+          mainAxisAlignment: MainAxisAlignment.center,
+          children: [
+            const Icon(
+              Icons.construction_outlined,
+              size: 60,
+              color: primary,
+            ),
+            const SizedBox(height: 16),
+            Text(
+              title,
+              textAlign: TextAlign.center,
+              style: const TextStyle(
+                fontSize: 23,
+                fontWeight: FontWeight.bold,
+                color: textColor,
+              ),
+            ),
+            const SizedBox(height: 10),
+            const Text(
+              'This management module will be connected '
+              'to its API in the next implementation step.',
+              textAlign: TextAlign.center,
+              style: TextStyle(color: Colors.grey),
+            ),
+            const SizedBox(height: 20),
+            ElevatedButton.icon(
+              style: ElevatedButton.styleFrom(
+                backgroundColor: primary,
+                foregroundColor: Colors.white,
+              ),
+              onPressed: () {
+                setState(() => selectedIndex = 0);
+              },
+              icon: const Icon(Icons.dashboard),
+              label: const Text('Back to Dashboard'),
+            ),
+          ],
+        ),
+      ),
     );
   }
 }

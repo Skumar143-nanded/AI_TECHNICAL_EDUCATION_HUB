@@ -13,7 +13,9 @@ from models import (
     LecturerSubjectAssignment,
     Subject,
     Course,
-    Branch
+    Branch,
+    Program,
+    HODBranchAssignment
 )
 
 from schemas import (
@@ -40,6 +42,32 @@ router = APIRouter(
     prefix="/admin",
     tags=["Admin Dashboard"]
 )
+
+# =====================================
+# ADMIN - GET ALL ACTIVE PROGRAMS
+# =====================================
+
+@router.get("/programs")
+def get_active_programs(
+    admin: User = Depends(require_roles("admin")),
+    db: Session = Depends(get_db)
+):
+    programs = (
+        db.query(Program)
+        .filter(Program.is_active == True)
+        .order_by(Program.name)
+        .all()
+    )
+
+    return [
+        {
+            "id": program.id,
+            "name": program.name,
+            "code": program.code,
+            "description": program.description
+        }
+        for program in programs
+    ]
 
 
 # =====================================
@@ -434,13 +462,20 @@ def get_all_subjects_for_assignment(
     db: Session = Depends(get_db)
 ):
     subjects = (
-        db.query(Subject, Course, Branch)
+        db.query(Subject, Course, Branch, Program)
         .join(Course, Subject.course_id == Course.id)
         .join(Branch, Course.branch_id == Branch.id)
+        .join(Program, Branch.program_id == Program.id)
+        .filter(
+            Subject.is_active == True,
+            Course.is_active == True,
+            Branch.is_active == True,
+            Program.is_active == True
+        )
         .order_by(
+            Program.name,
             Branch.name,
             Course.name,
-            Subject.academic_year,
             Subject.semester,
             Subject.name
         )
@@ -452,17 +487,21 @@ def get_all_subjects_for_assignment(
             "subject_id": subject.id,
             "subject_name": subject.name,
             "subject_code": subject.code,
-            "course_id": course.id,
-            "course_name": course.name,
+
+            "program_id": program.id,
+            "program_name": program.name,
+
             "branch_id": branch.id,
             "branch_name": branch.name,
+
+            "course_id": course.id,
+            "course_name": course.name,
+
             "academic_year": subject.academic_year,
             "semester": subject.semester
         }
-        for subject, course, branch in subjects
+        for subject, course, branch, program in subjects
     ]
-
-
 # =====================================
 # ADMIN - VIEW LECTURER ASSIGNED SUBJECTS
 # =====================================
@@ -669,3 +708,242 @@ def remove_lecturer_subject(
             status_code=500,
             detail="Unable to remove subject assignment"
         )
+
+
+# =====================================
+# ADMIN - HOD MANAGEMENT
+# One HOD = One Branch
+# One Branch = One HOD
+# =====================================
+
+@router.post("/hods")
+def register_hod(
+    data: dict,
+    admin: User = Depends(require_roles("admin")),
+    db: Session = Depends(get_db)
+):
+    full_name = str(data.get("full_name", "")).strip()
+    email = str(data.get("email", "")).strip().lower()
+    mobile = str(data.get("mobile") or "").strip() or None
+    password = data.get("password")
+
+    if not full_name or not email or not password:
+        raise HTTPException(
+            status_code=400,
+            detail="Full name, email and password are required"
+        )
+
+    if len(full_name) < 2 or len(full_name) > 120:
+        raise HTTPException(status_code=400, detail="Invalid full name")
+
+    if "@" not in email or len(email) > 180:
+        raise HTTPException(status_code=400, detail="Invalid email address")
+
+    if not isinstance(password, str) or len(password) < 8 or len(password) > 128:
+        raise HTTPException(
+            status_code=400,
+            detail="Password must contain 8 to 128 characters"
+        )
+
+    if mobile and len(mobile) > 20:
+        raise HTTPException(status_code=400, detail="Invalid mobile number")
+
+    existing_email = db.query(User).filter(
+        User.email.ilike(email)
+    ).first()
+
+    if existing_email:
+        raise HTTPException(status_code=409, detail="Email already registered")
+
+    if mobile:
+        existing_mobile = db.query(User).filter(
+            User.mobile == mobile
+        ).first()
+
+        if existing_mobile:
+            raise HTTPException(
+                status_code=409,
+                detail="Mobile number already registered"
+            )
+
+    hod = User(
+        full_name=full_name,
+        email=email,
+        mobile=mobile,
+        password_hash=hash_password(password),
+        role="hod",
+        is_active=True
+    )
+
+    try:
+        db.add(hod)
+        db.commit()
+        db.refresh(hod)
+    except Exception:
+        db.rollback()
+        logger.exception("HOD REGISTRATION ERROR")
+        raise HTTPException(
+            status_code=500,
+            detail="HOD registration failed"
+        )
+
+    return {
+        "message": "HOD registered successfully. Assign a branch to activate branch-level access.",
+        "hod_id": hod.id,
+        "name": hod.full_name,
+        "email": hod.email,
+        "mobile": hod.mobile,
+        "role": hod.role,
+        "branch": None
+    }
+
+
+@router.get("/hods")
+def get_all_hods(
+    admin: User = Depends(require_roles("admin")),
+    db: Session = Depends(get_db)
+):
+    hods = db.query(User).filter(
+        User.role == "hod"
+    ).order_by(User.full_name).all()
+
+    result = []
+
+    for hod in hods:
+        assignment = db.query(HODBranchAssignment).filter(
+            HODBranchAssignment.hod_user_id == hod.id
+        ).first()
+
+        branch = db.query(Branch).filter(
+            Branch.id == assignment.branch_id
+        ).first() if assignment else None
+
+        result.append({
+            "hod_id": hod.id,
+            "name": hod.full_name,
+            "email": hod.email,
+            "mobile": hod.mobile,
+            "is_active": hod.is_active,
+            "branch_id": branch.id if branch else None,
+            "branch_name": branch.name if branch else None,
+            "assigned_at": assignment.assigned_at.isoformat() if assignment else None
+        })
+
+    return result
+
+
+@router.put("/hods/{hod_id}/branch")
+def assign_branch_to_hod(
+    hod_id: int,
+    data: dict,
+    admin: User = Depends(require_roles("admin")),
+    db: Session = Depends(get_db)
+):
+    hod = db.query(User).filter(
+        User.id == hod_id,
+        User.role == "hod"
+    ).first()
+
+    if not hod:
+        raise HTTPException(status_code=404, detail="HOD not found")
+
+    if not hod.is_active:
+        raise HTTPException(status_code=400, detail="HOD account is inactive")
+
+    try:
+        branch_id = int(data.get("branch_id"))
+    except (TypeError, ValueError):
+        raise HTTPException(status_code=400, detail="Valid branch_id is required")
+
+    branch = db.query(Branch).filter(
+        Branch.id == branch_id
+    ).first()
+
+    if not branch:
+        raise HTTPException(status_code=404, detail="Branch not found")
+
+    occupied = db.query(HODBranchAssignment).filter(
+        HODBranchAssignment.branch_id == branch_id,
+        HODBranchAssignment.hod_user_id != hod_id
+    ).first()
+
+    if occupied:
+        raise HTTPException(
+            status_code=409,
+            detail="This branch is already assigned to another HOD"
+        )
+
+    assignment = db.query(HODBranchAssignment).filter(
+        HODBranchAssignment.hod_user_id == hod_id
+    ).first()
+
+    try:
+        if assignment:
+            assignment.branch_id = branch_id
+            assignment.assigned_by = admin.id
+            assignment.assigned_at = datetime.utcnow()
+            message = "HOD branch assignment updated successfully"
+        else:
+            assignment = HODBranchAssignment(
+                hod_user_id=hod_id,
+                branch_id=branch_id,
+                assigned_by=admin.id,
+                assigned_at=datetime.utcnow()
+            )
+            db.add(assignment)
+            message = "Branch assigned to HOD successfully"
+
+        db.commit()
+        db.refresh(assignment)
+
+    except Exception:
+        db.rollback()
+        logger.exception("HOD BRANCH ASSIGNMENT ERROR")
+        raise HTTPException(
+            status_code=500,
+            detail="HOD branch assignment failed"
+        )
+
+    return {
+        "message": message,
+        "hod_id": hod.id,
+        "hod_name": hod.full_name,
+        "branch_id": branch.id,
+        "branch_name": branch.name,
+        "assigned_by": admin.id,
+        "assigned_at": assignment.assigned_at.isoformat()
+    }
+
+
+@router.get("/hods/{hod_id}")
+def get_hod_details(
+    hod_id: int,
+    admin: User = Depends(require_roles("admin")),
+    db: Session = Depends(get_db)
+):
+    hod = db.query(User).filter(
+        User.id == hod_id,
+        User.role == "hod"
+    ).first()
+
+    if not hod:
+        raise HTTPException(status_code=404, detail="HOD not found")
+
+    assignment = db.query(HODBranchAssignment).filter(
+        HODBranchAssignment.hod_user_id == hod.id
+    ).first()
+
+    branch = db.query(Branch).filter(
+        Branch.id == assignment.branch_id
+    ).first() if assignment else None
+
+    return {
+        "hod_id": hod.id,
+        "name": hod.full_name,
+        "email": hod.email,
+        "mobile": hod.mobile,
+        "is_active": hod.is_active,
+        "branch_id": branch.id if branch else None,
+        "branch_name": branch.name if branch else None,
+        "assigned_at": assignment.assigned_at.isoformat() if assignment else None
+    }

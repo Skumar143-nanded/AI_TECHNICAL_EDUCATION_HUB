@@ -1,6 +1,11 @@
 
 from fastapi import APIRouter, Depends, HTTPException
 from sqlalchemy.orm import Session
+import asyncio
+import base64
+import httpx
+
+from config import settings
 
 from database import get_db
 from models import (
@@ -20,7 +25,191 @@ router = APIRouter(
     prefix="/coding",
     tags=["Online Coding Lab"]
 )
+# =========================================
+# JUDGE0 LANGUAGE CONFIGURATION
+# =========================================
 
+JUDGE0_LANGUAGES = {
+    "c": 103,
+    "cpp": 105,
+    "java": 91,
+    "javascript": 102,
+    "python": 109,
+    "csharp": 51,
+    "php": 98,
+    "sql": 82,
+    "go": 107,
+    "kotlin": 111,
+    "typescript": 101,
+    "ruby": 72,
+}
+
+# Execution safety limits
+MAX_SOURCE_CODE_LENGTH = 20000
+MAX_STDIN_LENGTH = 10000
+
+CPU_TIME_LIMIT = 5
+WALL_TIME_LIMIT = 10
+MEMORY_LIMIT = 128000
+# =========================================
+# JUDGE0 EXECUTION HELPER
+# =========================================
+
+
+async def execute_with_judge0(
+    source_code: str,
+    language_id: int,
+    stdin: str = ""
+):
+    base_url = settings.JUDGE0_API_URL.rstrip("/")
+
+    encoded_code = base64.b64encode(
+        source_code.encode("utf-8")
+    ).decode("utf-8")
+
+    encoded_input = base64.b64encode(
+        stdin.encode("utf-8")
+    ).decode("utf-8")
+
+    payload = {
+        "source_code": encoded_code,
+        "language_id": language_id,
+        "stdin": encoded_input,
+        "cpu_time_limit": CPU_TIME_LIMIT,
+        "wall_time_limit": WALL_TIME_LIMIT,
+        "memory_limit": MEMORY_LIMIT,
+    }
+
+    phase = "submission creation"
+
+    try:
+        async with httpx.AsyncClient(
+            timeout=httpx.Timeout(30.0)
+        ) as client:
+
+            # STEP 1: Create submission
+            response = await client.post(
+                f"{base_url}/submissions",
+                params={
+                    "base64_encoded": "true",
+                    "wait": "false"
+                },
+                json=payload
+            )
+
+            response.raise_for_status()
+
+            submission = response.json()
+            token = submission.get("token")
+
+            if not token:
+                raise HTTPException(
+                    status_code=502,
+                    detail="Judge0 did not return submission token"
+                )
+
+            # STEP 2: Poll execution result
+            phase = "result polling"
+
+            result = None
+            completed = False
+            temporary_errors = 0
+
+            for _ in range(30):
+
+                await asyncio.sleep(1)
+
+                try:
+                    poll_response = await client.get(
+                        f"{base_url}/submissions/{token}",
+                        params={
+                            "base64_encoded": "true"
+                        }
+                    )
+
+                    poll_response.raise_for_status()
+
+                    temporary_errors = 0
+                    result = poll_response.json()
+
+                except httpx.HTTPStatusError as exc:
+                    if (
+                        exc.response.status_code in (502, 503, 504)
+                        and temporary_errors < 3
+                    ):
+                        temporary_errors += 1
+                        await asyncio.sleep(2)
+                        continue
+
+                    raise
+
+                status_id = result.get(
+                    "status", {}
+                ).get("id")
+
+                if status_id not in (1, 2):
+                    completed = True
+                    break
+
+            if not completed:
+                raise HTTPException(
+                    status_code=504,
+                    detail="Judge0 execution timed out. Please try again."
+                )
+
+            def decode_output(value):
+                if not value:
+                    return None
+
+                try:
+                    return base64.b64decode(
+                        value
+                    ).decode("utf-8", errors="replace")
+                except Exception:
+                    return None
+
+            return {
+                "token": token,
+                "status": result.get(
+                    "status", {}
+                ).get("description", "Unknown"),
+                "stdout": decode_output(result.get("stdout")),
+                "stderr": decode_output(result.get("stderr")),
+                "compile_output": decode_output(
+                    result.get("compile_output")
+                ),
+                "message": decode_output(result.get("message")),
+                "time": result.get("time"),
+                "memory": result.get("memory"),
+            }
+
+    except HTTPException:
+        raise
+
+    except httpx.TimeoutException:
+        raise HTTPException(
+            status_code=504,
+            detail=f"Judge0 timeout during {phase}"
+        )
+
+    except httpx.HTTPStatusError as exc:
+        error_body = exc.response.text[:500]
+
+        raise HTTPException(
+            status_code=502,
+            detail={
+                "message": "Judge0 server error",
+                "phase": phase,
+                "http_status": exc.response.status_code,
+                "response": error_body
+            }
+        )
+
+    except httpx.RequestError as exc:
+        raise HTTPException(
+            status_code=503,
+            detail=f"Unable to connect to Judge0: {str(exc)[:300]}"
+        )
 
 # =========================================
 # COMMON HELPERS
@@ -391,7 +580,65 @@ def delete_exercise(
     return {
         "message": "Coding exercise deleted successfully"
     }
+# =========================================
+# RUN STUDENT CODE
+# =========================================
 
+@router.post("/run")
+async def run_code(
+    data: dict,
+    student: User = Depends(
+        require_roles("student")
+    )
+):
+    source_code = data.get("source_code")
+    language = str(
+        data.get("language", "python")
+    ).lower().strip()
+
+    stdin = data.get("stdin", "")
+
+    if not isinstance(source_code, str) or not source_code.strip():
+        raise HTTPException(
+            status_code=400,
+            detail="Source code is required"
+        )
+
+    if not isinstance(stdin, str):
+        raise HTTPException(
+            status_code=400,
+            detail="Input must be text"
+        )
+
+    if len(source_code) > MAX_SOURCE_CODE_LENGTH:
+        raise HTTPException(
+            status_code=413,
+            detail="Source code exceeds the 20,000 character limit"
+        )
+
+    if len(stdin) > MAX_STDIN_LENGTH:
+        raise HTTPException(
+            status_code=413,
+            detail="Input exceeds the 10,000 character limit"
+        )
+
+    if language not in JUDGE0_LANGUAGES:
+        raise HTTPException(
+            status_code=400,
+            detail="Unsupported programming language"
+        )
+
+    result = await execute_with_judge0(
+        source_code=source_code,
+        language_id=JUDGE0_LANGUAGES[language],
+        stdin=stdin
+    )
+
+    return {
+        "message": "Code execution completed",
+        "language": language,
+        "result": result
+    }
 
 # =========================================
 # STUDENT CODE SUBMISSION

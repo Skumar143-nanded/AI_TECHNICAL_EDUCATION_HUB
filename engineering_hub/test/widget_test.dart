@@ -1,10 +1,10 @@
-import 'package:flutter_test/flutter_test.dart';
-import 'package:engineering_hub/main.dart';
+﻿import 'package:flutter_test/flutter_test.dart';
+import 'package:ai_technical_education_hub/main.dart';
 
 void main() {
   testWidgets('App starts successfully', (WidgetTester tester) async {
-    await tester.pumpWidget(const GraminAIHub());
+    await tester.pumpWidget(const AITechnicalEducationHub());
 
-    expect(find.byType(GraminAIHub), findsOneWidget);
+    expect(find.byType(AITechnicalEducationHub), findsOneWidget);
   });
 }

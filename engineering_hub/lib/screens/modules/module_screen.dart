@@ -10,6 +10,7 @@ import 'branches_screen.dart';
 import 'theory_notes_screen.dart';
 import 'practical_manuals_screen.dart';
 import 'online_coding_lab_screen.dart';
+import 'video_lectures_screen.dart';
 
 const Color _primaryColor = Color(0xFF123B70);
 
@@ -214,6 +215,18 @@ class ModuleScreen extends StatelessWidget {
       );
       return;
     }
+    if (module.title == 'Video Lectures') {
+  Navigator.push(
+    context,
+    MaterialPageRoute(
+      builder: (_) => VideoLecturesScreen(
+        user: user,
+        role: role,
+      ),
+    ),
+  );
+  return;
+}
 
     Navigator.push(
       context,
@@ -240,7 +253,9 @@ class ModuleScreen extends StatelessWidget {
   Widget build(BuildContext context) {
     final displayedModules = visibleModules;
 
-    return GridView.builder(
+   return GridView.builder(
+  shrinkWrap: true,
+  physics: const NeverScrollableScrollPhysics(),
       padding: const EdgeInsets.all(12),
       itemCount: displayedModules.length,
       gridDelegate:
@@ -265,6 +280,7 @@ class ModuleScreen extends StatelessWidget {
 // =====================================================
 // LECTURER ASSIGNED SUBJECTS SCREEN
 // =====================================================
+
 
 class LecturerAssignedSubjectsScreen extends StatefulWidget {
   final UserModel user;
@@ -343,6 +359,36 @@ class _LecturerAssignedSubjectsScreenState
     );
   }
 
+  Widget _subjectInfoRow(String label, String value) {
+    return Padding(
+      padding: const EdgeInsets.symmetric(vertical: 4),
+      child: Row(
+        crossAxisAlignment: CrossAxisAlignment.start,
+        children: [
+          SizedBox(
+            width: 115,
+            child: Text(
+              label,
+              style: const TextStyle(
+                color: Colors.grey,
+                fontWeight: FontWeight.w600,
+              ),
+            ),
+          ),
+          const Text(': '),
+          Expanded(
+            child: Text(
+              value,
+              style: const TextStyle(
+                fontWeight: FontWeight.w500,
+              ),
+            ),
+          ),
+        ],
+      ),
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     return Column(
@@ -369,7 +415,9 @@ class _LecturerAssignedSubjectsScreenState
         const SizedBox(height: 12),
         Expanded(
           child: isLoading
-              ? const Center(child: CircularProgressIndicator())
+              ? const Center(
+                  child: CircularProgressIndicator(),
+                )
               : errorMessage != null
                   ? Center(
                       child: Padding(
@@ -429,23 +477,38 @@ class _LecturerAssignedSubjectsScreenState
 
                               final subjectName =
                                   subject['subject_name']
-                                      ?.toString() ??
-                                  'Unnamed Subject';
+                                          ?.toString() ??
+                                      'Unnamed Subject';
 
                               final subjectCode =
                                   subject['subject_code']
-                                      ?.toString() ??
-                                  '';
+                                          ?.toString() ??
+                                      '';
+
+                              final programName =
+                                  subject['program_name']
+                                          ?.toString() ??
+                                      'Not available';
+
+                              final branchName =
+                                  subject['branch_name']
+                                          ?.toString() ??
+                                      'Not available';
+
+                              final courseName =
+                                  subject['course_name']
+                                          ?.toString() ??
+                                      'Not available';
 
                               final academicYear =
                                   subject['academic_year']
-                                      ?.toString() ??
-                                  '';
+                                          ?.toString() ??
+                                      '';
 
                               final semester =
                                   subject['semester']
-                                      ?.toString() ??
-                                  '';
+                                          ?.toString() ??
+                                      '';
 
                               return Card(
                                 elevation: 3,
@@ -454,37 +517,77 @@ class _LecturerAssignedSubjectsScreenState
                                 ),
                                 shape: RoundedRectangleBorder(
                                   borderRadius:
-                                      BorderRadius.circular(12),
+                                      BorderRadius.circular(14),
                                 ),
-                                child: ListTile(
-                                  contentPadding:
-                                      const EdgeInsets.all(14),
-                                  leading: const CircleAvatar(
-                                    backgroundColor: _primaryColor,
-                                    child: Icon(
-                                      Icons.menu_book,
-                                      color: Colors.white,
-                                    ),
-                                  ),
-                                  title: Text(
-                                    subjectName,
-                                    style: const TextStyle(
-                                      fontWeight: FontWeight.bold,
-                                    ),
-                                  ),
-                                  subtitle: Text([
-                                    if (subjectCode.isNotEmpty)
-                                      'Code: $subjectCode',
-                                    if (academicYear.isNotEmpty)
-                                      'Year: $academicYear',
-                                    if (semester.isNotEmpty)
-                                      'Semester: $semester',
-                                  ].join(' • ')),
-                                  trailing: const Icon(
-                                    Icons.arrow_forward_ios,
-                                    size: 18,
-                                  ),
+                                child: InkWell(
+                                  borderRadius:
+                                      BorderRadius.circular(14),
                                   onTap: () => openSubject(subject),
+                                  child: Padding(
+                                    padding: const EdgeInsets.all(16),
+                                    child: Column(
+                                      crossAxisAlignment:
+                                          CrossAxisAlignment.start,
+                                      children: [
+                                        Row(
+                                          children: [
+                                            const CircleAvatar(
+                                              backgroundColor:
+                                                  _primaryColor,
+                                              child: Icon(
+                                                Icons.menu_book,
+                                                color: Colors.white,
+                                              ),
+                                            ),
+                                            const SizedBox(width: 12),
+                                            Expanded(
+                                              child: Text(
+                                                subjectName,
+                                                style: const TextStyle(
+                                                  fontSize: 17,
+                                                  fontWeight:
+                                                      FontWeight.bold,
+                                                  color: _primaryColor,
+                                                ),
+                                              ),
+                                            ),
+                                            const Icon(
+                                              Icons.arrow_forward_ios,
+                                              size: 17,
+                                            ),
+                                          ],
+                                        ),
+                                        const Divider(height: 24),
+                                        _subjectInfoRow(
+                                          'Program',
+                                          programName,
+                                        ),
+                                        _subjectInfoRow(
+                                          'Branch',
+                                          branchName,
+                                        ),
+                                        _subjectInfoRow(
+                                          'Course',
+                                          courseName,
+                                        ),
+                                        if (subjectCode.isNotEmpty)
+                                          _subjectInfoRow(
+                                            'Subject Code',
+                                            subjectCode,
+                                          ),
+                                        if (academicYear.isNotEmpty)
+                                          _subjectInfoRow(
+                                            'Academic Year',
+                                            academicYear,
+                                          ),
+                                        if (semester.isNotEmpty)
+                                          _subjectInfoRow(
+                                            'Semester',
+                                            semester,
+                                          ),
+                                      ],
+                                    ),
+                                  ),
                                 ),
                               );
                             },
@@ -495,6 +598,7 @@ class _LecturerAssignedSubjectsScreenState
     );
   }
 }
+
 
 // =====================================================
 // LECTURER SUBJECT DETAILS SCREEN

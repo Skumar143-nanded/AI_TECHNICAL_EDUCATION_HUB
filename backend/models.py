@@ -38,6 +38,7 @@ class User(Base):
         nullable=False
     )
 
+
     is_active = Column(Boolean, default=True)
     created_at = Column(DateTime, default=datetime.utcnow)
 
@@ -72,8 +73,25 @@ class StudentProfile(Base):
     )
 
     enrollment_no = Column(String(60), unique=True, nullable=True)
+
+    # Legacy text fields retained for backward compatibility
     branch = Column(String(120), nullable=True)
     course = Column(String(120), nullable=True)
+
+    # Hierarchy links for Program -> Branch -> Course
+    branch_id = Column(
+        Integer,
+        ForeignKey("branches.id"),
+        nullable=True,
+        index=True
+    )
+    course_id = Column(
+        Integer,
+        ForeignKey("courses.id"),
+        nullable=True,
+        index=True
+    )
+
     academic_year = Column(Integer, nullable=True)
     semester = Column(Integer, nullable=True)
 
@@ -112,7 +130,26 @@ class LecturerProfile(Base):
         back_populates="lecturer_profile"
     )
 
+# =====================================
+# PROGRAM TABLE
+# =====================================
 
+class Program(Base):
+
+    __tablename__ = "programs"
+    __table_args__ = (
+        UniqueConstraint("name", name="uq_programs_name"),
+        UniqueConstraint("code", name="uq_programs_code"),
+    )
+
+    id = Column(Integer, primary_key=True, index=True)
+
+    name = Column(String(120), unique=True, nullable=False)
+    code = Column(String(30), unique=True, nullable=False)
+    description = Column(String(500), nullable=True)
+
+    is_active = Column(Boolean, default=True, nullable=False)
+    created_at = Column(DateTime, default=datetime.utcnow)
 # =====================================
 # BRANCH TABLE
 # =====================================
@@ -121,12 +158,44 @@ class Branch(Base):
 
     __tablename__ = "branches"
 
+    __table_args__ = (
+        UniqueConstraint(
+            "program_id",
+            "name",
+            name="uq_branches_program_name"
+        ),
+        UniqueConstraint(
+            "program_id",
+            "code",
+            name="uq_branches_program_code"
+        ),
+    )
+
     id = Column(Integer, primary_key=True, index=True)
-    name = Column(String(120), unique=True, nullable=False)
-    code = Column(String(30), unique=True, nullable=True)
+
+    name = Column(String(120), nullable=False)
+
+    code = Column(String(30), nullable=True)
+
     description = Column(String(500), nullable=True)
 
+    program_id = Column(
+    Integer,
+    ForeignKey(
+        "programs.id",
+        name="fk_branches_program_id_programs"
+    ),
+    nullable=False,
+    index=True
+)
 
+    is_active = Column(
+        Boolean,
+        default=True,
+        nullable=False
+    )
+
+    program = relationship("Program")
 # =====================================
 # COURSE TABLE
 # =====================================
@@ -140,6 +209,7 @@ class Course(Base):
     level = Column(String(50), default="BE")
     duration_years = Column(Integer, default=4)
     branch_id = Column(Integer, ForeignKey("branches.id"), nullable=True)
+    is_active = Column(Boolean, default=True, nullable=False)
 
 
 # =====================================
@@ -163,6 +233,7 @@ class Subject(Base):
     semester = Column(Integer, nullable=True)
     academic_year = Column(Integer, nullable=True)
     description = Column(Text, nullable=True)
+    is_active = Column(Boolean, default=True, nullable=False)
 
 
 # =====================================
@@ -478,6 +549,14 @@ class VideoLecture(Base):
     title = Column(String(200), nullable=False)
     description = Column(Text, nullable=True)
     video_url = Column(String(500), nullable=False)
+
+    subject_id = Column(
+        Integer,
+        ForeignKey("subjects.id"),
+        nullable=True,
+        index=True
+    )
+
     subject_name = Column(String(150), nullable=True)
     uploaded_by = Column(Integer, ForeignKey("users.id"), nullable=False)
 
@@ -674,4 +753,54 @@ class StudentReadingSession(Base):
     created_at = Column(
         DateTime,
         default=datetime.utcnow
+    )
+
+
+# =====================================
+# HOD BRANCH ASSIGNMENT TABLE
+# One HOD = One Branch
+# One Branch = One HOD
+# =====================================
+
+class HODBranchAssignment(Base):
+
+    __tablename__ = "hod_branch_assignments"
+
+    __table_args__ = (
+        UniqueConstraint(
+            "hod_user_id",
+            name="uq_hod_branch_hod"
+        ),
+        UniqueConstraint(
+            "branch_id",
+            name="uq_hod_branch_branch"
+        ),
+    )
+
+    id = Column(Integer, primary_key=True, index=True)
+
+    hod_user_id = Column(
+        Integer,
+        ForeignKey("users.id"),
+        nullable=False,
+        index=True
+    )
+
+    branch_id = Column(
+        Integer,
+        ForeignKey("branches.id"),
+        nullable=False,
+        index=True
+    )
+
+    assigned_by = Column(
+        Integer,
+        ForeignKey("users.id"),
+        nullable=False
+    )
+
+    assigned_at = Column(
+        DateTime,
+        default=datetime.utcnow,
+        nullable=False
     )

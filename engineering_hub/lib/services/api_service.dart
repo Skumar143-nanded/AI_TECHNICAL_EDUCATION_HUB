@@ -34,23 +34,23 @@ class ApiService {
     throw Exception(message);
   }
 
-  // LOGIN
-  static Future<Map<String, dynamic>> login(
-    String email,
-    String password,
-  ) async {
-    final response = await http.post(
-      Uri.parse('$baseUrl/auth/login'),
-      headers: _headers(null),
-      body: jsonEncode({
-        'email': email,
-        'password': password,
-      }),
-    );
+ // LOGIN - EMAIL OR MOBILE NUMBER
+static Future<Map<String, dynamic>> login(
+  String identifier,
+  String password,
+) async {
+  final response = await http.post(
+    Uri.parse('$baseUrl/auth/login'),
+    headers: _headers(null),
+    body: jsonEncode({
+      'identifier': identifier.trim(),
+      'password': password,
+    }),
+  );
 
-    final data = _handleResponse(response);
-    return Map<String, dynamic>.from(data);
-  }
+  final data = _handleResponse(response);
+  return Map<String, dynamic>.from(data);
+}
 
   // REGISTER
   static Future<Map<String, dynamic>> register(
