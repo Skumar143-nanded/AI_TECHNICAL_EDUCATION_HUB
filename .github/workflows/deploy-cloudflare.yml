@@ -1,0 +1,59 @@
+﻿name: Build and Deploy AI Technical Education Hub
+
+on:
+  push:
+    branches:
+      - master
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ai-hub-production-deploy
+  cancel-in-progress: false
+
+jobs:
+  build-and-deploy:
+    name: Flutter Web Build and Cloudflare Deploy
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v6
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          channel: stable
+          flutter-version: 3.47.9
+          cache: true
+
+      - name: Verify Flutter
+        run: flutter --version
+
+      - name: Install Flutter dependencies
+        working-directory: engineering_hub
+        run: flutter pub get
+
+      - name: Build production web
+        working-directory: engineering_hub
+        run: >
+          flutter build web --release
+          --dart-define=APP_ENV=production
+          --dart-define=API_BASE_URL=https://ai-technical-education-hub.onrender.com
+
+      - name: Verify Flutter assets
+        run: |
+          test -f engineering_hub/build/web/assets/FontManifest.json
+          test -f engineering_hub/build/web/assets/fonts/MaterialIcons-Regular.otf
+          test -f engineering_hub/build/web/main.dart.js
+          echo "Flutter Web assets verified successfully."
+
+      - name: Deploy to Cloudflare Worker
+        uses: cloudflare/wrangler-action@v4
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          wranglerVersion: "4.177.0"
+          command: deploy --config wrangler.jsonc

@@ -1,4 +1,4 @@
-﻿
+
 from pathlib import Path
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
@@ -38,7 +38,7 @@ class Settings(BaseSettings):
     GEMINI_API_KEY: str = ""
     JUDGE0_API_URL: str = "https://ce.judge0.com"
     JUDGE0_API_KEY: str = ""
-
+    CORS_ALLOW_LOCALHOST: bool = False
     CORS_ORIGINS: str = (
         "http://localhost:3000,"
         "http://localhost:5173,"

@@ -4,9 +4,10 @@ import 'dart:typed_data';
 
 import 'package:http/http.dart' as http;
 import 'package:file_picker/file_picker.dart';
+import '../core/config/app_config.dart';
 
 class ApiService {
-  static const String baseUrl = 'http://127.0.0.1:8000';
+  static const String baseUrl = AppConfig.apiBaseUrl;
 
   static Map<String, String> _headers(String? token) {
     return {

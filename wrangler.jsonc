@@ -1,0 +1,10 @@
+﻿{
+  "$schema": "https://developers.cloudflare.com/workers/wrangler/config-schema.json",
+  "name": "frosty-mountain-c26e",
+  "compatibility_date": "2026-12-27",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./engineering_hub/build/web",
+    "not_found_handling": "single-page-application"
+  }
+}
