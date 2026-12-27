@@ -1,7 +1,8 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 
 import '../../models/user_model.dart';
 import '../../services/api_service.dart';
+import '../../widgets/notification_bell.dart';
 
 class HodDashboard extends StatefulWidget {
   final UserModel user;
@@ -1153,7 +1154,7 @@ class _HodDashboardState extends State<HodDashboard>
                                   _stringValue(s['subject_name']),
                                 ),
                                 subtitle: Text(
-                                  '${_stringValue(s['subject_code'])} â€¢ ${_stringValue(s['course_name'])}',
+                                  '${_stringValue(s['subject_code'])} Ã¢â‚¬Â¢ ${_stringValue(s['course_name'])}',
                                 ),
                                 onChanged: (checked) {
                                   setDialogState(() {
@@ -1373,7 +1374,7 @@ class _HodDashboardState extends State<HodDashboard>
                               _stringValue(subject['subject_name']),
                             ),
                             subtitle: Text(
-                              '${_stringValue(subject['subject_code'])} â€¢ ${_stringValue(subject['course_name'])}',
+                              '${_stringValue(subject['subject_code'])} Ã¢â‚¬Â¢ ${_stringValue(subject['course_name'])}',
                             ),
                             onChanged: (checked) {
                               setDialogState(() {
@@ -1391,7 +1392,7 @@ class _HodDashboardState extends State<HodDashboard>
                   ),
                 ),
                 actions: [
-                  TextButton(
+                    TextButton(
                     onPressed: () => Navigator.pop(dialogContext),
                     child: const Text('Cancel'),
                   ),
@@ -1543,6 +1544,7 @@ class _HodDashboardState extends State<HodDashboard>
           ],
         ),
         actions: [
+          NotificationBell(user: widget.user),
           IconButton(
             tooltip: 'Refresh',
             onPressed: _loading ? null : _refresh,
@@ -1626,3 +1628,5 @@ class _HodDashboardState extends State<HodDashboard>
     );
   }
 }
+
+

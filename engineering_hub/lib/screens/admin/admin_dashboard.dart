@@ -1,7 +1,9 @@
-import 'package:flutter/material.dart';
+﻿import 'package:flutter/material.dart';
 
 import '../../models/user_model.dart';
 import '../../services/api_service.dart';
+import '../../widgets/notification_bell.dart';
+import '../modules/notifications_screen.dart';
 import 'hod_management_screen.dart';
 import 'lecturer_management_screen.dart';
 import 'student_management_screen.dart';
@@ -154,6 +156,7 @@ class _AdminDashboardState extends State<AdminDashboard> {
           ),
         ),
         actions: [
+          NotificationBell(user: widget.user),
           IconButton(
             tooltip: 'Refresh Dashboard',
             onPressed: isLoading ? null : loadDashboard,
@@ -188,7 +191,9 @@ class _AdminDashboardState extends State<AdminDashboard> {
                                           user: widget.user)
                                       : selectedIndex == 11
                                           ? ReportsAnalyticsScreen(user: widget.user)
-                                          : _buildModulePage(),
+                                          : selectedIndex == 12
+                                              ? NotificationsScreen(user: widget.user)
+                                              : _buildModulePage(),
     );
   }
 
@@ -574,3 +579,6 @@ class _AdminDashboardState extends State<AdminDashboard> {
     );
   }
 }
+
+
+

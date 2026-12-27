@@ -1,7 +1,8 @@
-
+﻿
 import 'package:flutter/material.dart';
 
 import '../../models/user_model.dart';
+import '../../widgets/notification_bell.dart';
 import '../modules/module_screen.dart';
 
 class LecturerDashboard extends StatefulWidget {
@@ -101,6 +102,7 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
           ),
         ),
         actions: [
+          NotificationBell(user: widget.user),
           Padding(
             padding: const EdgeInsets.only(right: 16),
             child: Tooltip(
@@ -508,3 +510,4 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
     );
   }
 }
+

@@ -2,6 +2,7 @@
 import 'package:flutter/material.dart';
 
 import '../../models/user_model.dart';
+import '../../widgets/notification_bell.dart';
 import '../modules/module_screen.dart';
 import 'student_profile_screen.dart';
 import '../modules/online_coding_lab_screen.dart';
@@ -173,7 +174,8 @@ class _StudentDashboardState extends State<StudentDashboard> {
             fontSize: 18,
           ),
         ),
-        actions: const [
+        actions: [
+          NotificationBell(user: widget.user),
           Padding(
             padding: EdgeInsets.only(right: 16),
             child: CircleAvatar(
@@ -495,3 +497,4 @@ class _StudentDashboardState extends State<StudentDashboard> {
     );
   }
 }
+
