@@ -30,14 +30,12 @@ from student_profile_routes import router as student_profile_router
 from upload_routes import router as upload_router
 from student_progress_routes import router as student_progress_router
 from hod_routes import router as hod_router
-
 # Create FastAPI application
 app = FastAPI(
     title=settings.APP_NAME,
     description="AI Technical Education Hub Backend API",
     version="1.0.0"
 )
-
 # CORS configuration
 app.add_middleware(
     CORSMiddleware,
@@ -80,7 +78,6 @@ app.include_router(subscription_router)
 app.include_router(notification_router)
 app.include_router(student_profile_router)
 app.include_router(student_progress_router)
-
 # Home API
 @app.get("/")
 def home():

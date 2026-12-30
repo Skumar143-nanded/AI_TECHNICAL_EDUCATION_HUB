@@ -7,8 +7,11 @@ from sqlalchemy import (
     String,
     Boolean,
     DateTime,
+     Date,
+     Time,
     ForeignKey,
     UniqueConstraint,
+     Index,
     Text,
     Float
 )
@@ -804,3 +807,5 @@ class HODBranchAssignment(Base):
         default=datetime.utcnow,
         nullable=False
     )
+
+# ============================================

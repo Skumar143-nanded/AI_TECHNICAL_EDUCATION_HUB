@@ -900,8 +900,6 @@ def assign_lecturer_subjects(
             detail="subject_ids must be a list"
         )
 
-    # An empty list is allowed here to remove all assignments
-    # from this branch, while retaining the lecturer account.
     if any(type(item) is not int for item in subject_ids):
         raise HTTPException(
             status_code=400,
@@ -939,6 +937,9 @@ def assign_lecturer_subjects(
 
         for assignment in existing:
             db.delete(assignment)
+
+        # Execute DELETE before inserting replacement assignments.
+        db.flush()
 
         for subject_id in subject_ids:
             db.add(

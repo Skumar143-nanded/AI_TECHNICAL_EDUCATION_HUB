@@ -45,6 +45,9 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
       context: context,
       builder: (dialogContext) => AlertDialog(
         backgroundColor: Colors.white,
+        shape: RoundedRectangleBorder(
+          borderRadius: BorderRadius.circular(16),
+        ),
         title: const Text(
           'Logout',
           style: TextStyle(
@@ -85,6 +88,14 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
     }
   }
 
+  void _selectMenu(int index) {
+    setState(() {
+      selectedIndex = index;
+    });
+
+    Navigator.pop(context);
+  }
+
   @override
   Widget build(BuildContext context) {
     return Scaffold(
@@ -94,17 +105,23 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
         backgroundColor: Colors.white,
         foregroundColor: textColor,
         elevation: 1,
+        surfaceTintColor: Colors.white,
+        titleSpacing: 18,
         title: const Text(
           'AI Technical Education Hub',
           style: TextStyle(
             fontWeight: FontWeight.bold,
             fontSize: 18,
+            color: textColor,
           ),
         ),
         actions: [
           NotificationBell(user: widget.user),
           Padding(
-            padding: const EdgeInsets.only(right: 16),
+            padding: const EdgeInsets.only(
+              left: 8,
+              right: 16,
+            ),
             child: Tooltip(
               message: widget.user.name,
               child: CircleAvatar(
@@ -156,9 +173,7 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
                     color: primary,
                   ),
                 ),
-
                 const SizedBox(height: 12),
-
                 const Text(
                   'AI TECHNICAL',
                   style: TextStyle(
@@ -167,7 +182,6 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
                     color: textColor,
                   ),
                 ),
-
                 const Text(
                   'EDUCATION HUB',
                   style: TextStyle(
@@ -175,16 +189,12 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
                     color: darkOrange,
                   ),
                 ),
-
                 const SizedBox(height: 8),
-
                 const Text(
                   'Lecturer Portal',
                   style: TextStyle(color: textColor),
                 ),
-
                 const SizedBox(height: 5),
-
                 Text(
                   widget.user.name,
                   style: const TextStyle(
@@ -196,10 +206,28 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
             ),
           ),
 
+          Padding(
+            padding: const EdgeInsets.fromLTRB(
+              18, 18, 18, 8,
+            ),
+            child: Align(
+              alignment: Alignment.centerLeft,
+              child: Text(
+                'MAIN MENU',
+                style: TextStyle(
+                  fontSize: 11,
+                  letterSpacing: 1.2,
+                  fontWeight: FontWeight.bold,
+                  color: Colors.grey.shade600,
+                ),
+              ),
+            ),
+          ),
+
           Expanded(
             child: ListView.builder(
               padding: const EdgeInsets.symmetric(
-                vertical: 10,
+                vertical: 5,
               ),
               itemCount: menuItems.length,
               itemBuilder: (context, index) {
@@ -221,7 +249,7 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
                       item['icon'] as IconData,
                       color: selected
                           ? darkOrange
-                          : Colors.grey[700],
+                          : Colors.grey.shade700,
                     ),
                     title: Text(
                       item['title'] as String,
@@ -234,13 +262,7 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
                             : FontWeight.w500,
                       ),
                     ),
-                    onTap: () {
-                      setState(() {
-                        selectedIndex = index;
-                      });
-
-                      Navigator.pop(context);
-                    },
+                    onTap: () => _selectMenu(index),
                   ),
                 );
               },
@@ -250,26 +272,34 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
           const Divider(),
 
           ListTile(
+            contentPadding: const EdgeInsets.symmetric(
+              horizontal: 20,
+            ),
             leading: const Icon(
               Icons.logout,
               color: Colors.red,
             ),
             title: const Text(
               'Logout',
-              style: TextStyle(color: Colors.red),
+              style: TextStyle(
+                color: Colors.red,
+                fontWeight: FontWeight.w600,
+              ),
             ),
             onTap: () {
               Navigator.pop(context);
               confirmLogout();
             },
           ),
+
+          const SizedBox(height: 12),
         ],
       ),
     );
   }
 
   // ==========================================
-  // LECTURER DASHBOARD HOME
+  // DASHBOARD HOME
   // ==========================================
 
   Widget _buildDashboard() {
@@ -278,26 +308,9 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
-            'Welcome, ${widget.user.name}!',
-            style: const TextStyle(
-              fontSize: 26,
-              fontWeight: FontWeight.bold,
-              color: textColor,
-            ),
-          ),
+          _buildWelcomeHeader(),
 
-          const SizedBox(height: 6),
-
-          const Text(
-            'Manage your teaching and learning resources.',
-            style: TextStyle(
-              color: Colors.grey,
-              fontSize: 14,
-            ),
-          ),
-
-          const SizedBox(height: 28),
+          const SizedBox(height: 26),
 
           const Text(
             'Teaching Workspace',
@@ -308,7 +321,17 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
             ),
           ),
 
-          const SizedBox(height: 15),
+          const SizedBox(height: 6),
+
+          Text(
+            'Access your teaching resources and modules.',
+            style: TextStyle(
+              fontSize: 13,
+              color: Colors.grey.shade700,
+            ),
+          ),
+
+          const SizedBox(height: 16),
 
           LayoutBuilder(
             builder: (context, constraints) {
@@ -318,37 +341,32 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
                       ? 2
                       : 1;
 
-              return GridView.builder(
+              return GridView.count(
+                crossAxisCount: columns,
                 shrinkWrap: true,
-                physics:
-                    const NeverScrollableScrollPhysics(),
-                itemCount: 1,
-                gridDelegate:
-                    SliverGridDelegateWithFixedCrossAxisCount(
-                  crossAxisCount: columns,
-                  crossAxisSpacing: 15,
-                  mainAxisSpacing: 15,
-                  childAspectRatio:
-                      columns == 1 ? 3.0 : 1.8,
-                ),
-                itemBuilder: (context, index) {
-                  return _buildMenuCard(
+                physics: const NeverScrollableScrollPhysics(),
+                crossAxisSpacing: 15,
+                mainAxisSpacing: 15,
+                childAspectRatio: columns == 1
+                    ? 3.0
+                    : 1.8,
+                children: [
+                  _buildMenuCard(
                     icon: Icons.school_outlined,
                     title: 'Learning Content',
-                    subtitle:
-                        'Access your teaching modules',
+                    subtitle: 'Access your teaching modules',
                     onTap: () {
                       setState(() {
                         selectedIndex = 1;
                       });
                     },
-                  );
-                },
+                  ),
+                ],
               );
             },
           ),
 
-          const SizedBox(height: 28),
+          const SizedBox(height: 26),
 
           const Text(
             'Teaching Modules',
@@ -359,16 +377,132 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
             ),
           ),
 
-          const SizedBox(height: 15),
+          const SizedBox(height: 6),
+
+          Text(
+            'Your available learning and teaching resources.',
+            style: TextStyle(
+              fontSize: 13,
+              color: Colors.grey.shade700,
+            ),
+          ),
+
+          const SizedBox(height: 16),
 
           _buildModuleContainer(),
+
+          const SizedBox(height: 24),
+
+          _buildProfileCard(),
         ],
       ),
     );
   }
 
   // ==========================================
-  // MENU CARD
+  // WELCOME HEADER
+  // ==========================================
+
+  Widget _buildWelcomeHeader() {
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(24),
+      decoration: BoxDecoration(
+        gradient: const LinearGradient(
+          colors: [
+            Color(0xFFE98236),
+            Color(0xFFB85C18),
+          ],
+          begin: Alignment.topLeft,
+          end: Alignment.bottomRight,
+        ),
+        borderRadius: BorderRadius.circular(18),
+        boxShadow: [
+          BoxShadow(
+            color: primary.withValues(alpha: 0.18),
+            blurRadius: 12,
+            offset: const Offset(0, 5),
+          ),
+        ],
+      ),
+      child: Row(
+        children: [
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Text(
+                  'LECTURER DASHBOARD',
+                  style: TextStyle(
+                    color: Colors.white70,
+                    fontSize: 12,
+                    fontWeight: FontWeight.bold,
+                    letterSpacing: 1.3,
+                  ),
+                ),
+                const SizedBox(height: 12),
+                Text(
+                  'Welcome, ${widget.user.name}!',
+                  style: const TextStyle(
+                    color: Colors.white,
+                    fontSize: 24,
+                    fontWeight: FontWeight.bold,
+                  ),
+                ),
+                const SizedBox(height: 8),
+                const Text(
+                  'Manage your teaching and learning resources.',
+                  style: TextStyle(
+                    color: Colors.white,
+                    fontSize: 13,
+                  ),
+                ),
+                const SizedBox(height: 18),
+                ElevatedButton.icon(
+                  style: ElevatedButton.styleFrom(
+                    backgroundColor: Colors.white,
+                    foregroundColor: darkOrange,
+                    elevation: 0,
+                    padding: const EdgeInsets.symmetric(
+                      horizontal: 16,
+                      vertical: 12,
+                    ),
+                    shape: RoundedRectangleBorder(
+                      borderRadius: BorderRadius.circular(9),
+                    ),
+                  ),
+                  onPressed: () {
+                    setState(() {
+                      selectedIndex = 1;
+                    });
+                  },
+                  icon: const Icon(
+                    Icons.menu_book_outlined,
+                    size: 18,
+                  ),
+                  label: const Text(
+                    'Open Learning Content',
+                    style: TextStyle(
+                      fontWeight: FontWeight.bold,
+                    ),
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const SizedBox(width: 12),
+          const Icon(
+            Icons.cast_for_education,
+            size: 75,
+            color: Colors.white70,
+          ),
+        ],
+      ),
+    );
+  }
+
+  // ==========================================
+  // DASHBOARD MENU CARD
   // ==========================================
 
   Widget _buildMenuCard({
@@ -403,9 +537,7 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
                 color: darkOrange,
               ),
             ),
-
             const SizedBox(width: 14),
-
             Expanded(
               child: Column(
                 mainAxisAlignment: MainAxisAlignment.center,
@@ -418,9 +550,7 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
                       color: textColor,
                     ),
                   ),
-
                   const SizedBox(height: 5),
-
                   Text(
                     subtitle,
                     style: const TextStyle(
@@ -431,7 +561,6 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
                 ],
               ),
             ),
-
             const Icon(
               Icons.arrow_forward_ios,
               color: primary,
@@ -439,6 +568,71 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
             ),
           ],
         ),
+      ),
+    );
+  }
+
+  // ==========================================
+  // PROFILE CARD
+  // ==========================================
+
+  Widget _buildProfileCard() {
+    return Container(
+      width: double.infinity,
+      padding: const EdgeInsets.all(18),
+      decoration: BoxDecoration(
+        color: Colors.white,
+        borderRadius: BorderRadius.circular(14),
+        border: Border.all(color: lightOrange),
+      ),
+      child: Row(
+        children: [
+          const CircleAvatar(
+            radius: 25,
+            backgroundColor: lightOrange,
+            child: Icon(
+              Icons.person_outline,
+              color: darkOrange,
+              size: 28,
+            ),
+          ),
+          const SizedBox(width: 14),
+          Expanded(
+            child: Column(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                const Text(
+                  'Lecturer Profile',
+                  style: TextStyle(
+                    color: textColor,
+                    fontWeight: FontWeight.bold,
+                    fontSize: 16,
+                  ),
+                ),
+                const SizedBox(height: 5),
+                Text(
+                  widget.user.name,
+                  style: const TextStyle(
+                    color: darkOrange,
+                    fontWeight: FontWeight.w600,
+                  ),
+                ),
+                const SizedBox(height: 3),
+                const Text(
+                  'Teaching Portal',
+                  style: TextStyle(
+                    color: Colors.grey,
+                    fontSize: 12,
+                  ),
+                ),
+              ],
+            ),
+          ),
+          const Icon(
+            Icons.verified_user_outlined,
+            color: primary,
+          ),
+        ],
       ),
     );
   }
@@ -464,10 +658,10 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
 
           const SizedBox(height: 6),
 
-          const Text(
+          Text(
             'Access your teaching and learning modules.',
             style: TextStyle(
-              color: Colors.grey,
+              color: Colors.grey.shade700,
               fontSize: 14,
             ),
           ),
@@ -510,4 +704,3 @@ class _LecturerDashboardState extends State<LecturerDashboard> {
     );
   }
 }
-
